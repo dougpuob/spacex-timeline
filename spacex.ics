@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[官
  方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、年
  底）會放在估算日期，詳見事件說明。最後核對：2026-12-
- 02（Asia/Taipei）。
+ 03（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -723,9 +723,9 @@ SUMMARY:[SPCX] [官方] 2027 年 Starship 持續部署 Starlink V3；Starmi
  nd 首批太空運算衛星發射（Elon：約 2027 第三季）
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
-DTSTAMP:20261201T003000Z
+DTSTAMP:20261203T001500Z
 UID:starmind-starlink-v3-2027@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -758,27 +758,33 @@ DESCRIPTION:Shotwell 在 2026-10-20 財報會表示，2027 年 Starship 將
  ，而完全重複使用的 Starship 會把進入太空成本降 100 倍
  以上。Starmind 衛星將在德州 Bastrop 製造、由 Starship 發射
  。日曆日期由 2027-06-15（年度計畫標記）改為 2027-08-15（
- 「2027 第三季」估算，非官方發射日）。\n可信度：預計
- （公司公開計畫）／首發時間為 Elon 說法（他自稱是猜
- 測）。\n參考來源：\nhttps://arstechnica.com/space/2026/10/spacex-w
- ill-attempt-to-reach-weekly-starship-launches-by-early-2027/\nhttps://spac
- eflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-millio
- n-starmind-data-center-satellites/\nhttps://www.investmentnews.com/equitie
- s/elon-musk-touts-data-centers-in-space-at-baron-investment-conference/268
- 925\nhttps://www.bbc.co.uk/news/articles/cwp836l8n1jgo\nhttps://x.com/elon
- musk/status/2121501324663832873\nhttps://x.com/elonmusk/status/21216405412
- 21785669\nhttps://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6
- /blt3284fad4ee39d97e/6b071287af911015536d731d/FCC_Authorizes_1_Million_Sat
- ellites_for_Data_Centers_in_Space_PR_11-25-2026.pdf\nhttps://eu-assets.con
- tentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f55
- 06bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11
- -25-2026.pdf\nhttps://x.com/BrendanCarrFCC/status/2125623026918002860\nhtt
- ps://x.com/elonmusk/status/2125630856140308743\nhttps://techcrunch.com/202
- 6/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/\nhttps:/
- /www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-mil
- lion-satellite-orbital-data-center-constellation/\n最後核對：2026-12-
- 01（Asia/Taipei）
-LAST-MODIFIED:20261201T003000Z
+ 「2027 第三季」估算，非官方發射日）。\n補充（2026-12-03
+  核對）：朝鮮日報英文版 12-03 報導，Nvidia 在 12-01 華盛
+ 頓 GTC 發表與 SpaceX 共同設計的太空 AI 伺服器「Kyber Galaxy
+ 」（約 500 公斤，由 Vera Rubin NVL72 改裝），計畫明年首度
+ 搭載於 Starmind 衛星發射；呼應 Elon 所稱 2027 第三季首批 
+ Starmind 運算衛星。日曆日期不變。\n可信度：預計（公司
+ 公開計畫）／首發時間為 Elon 說法（他自稱是猜測）。\n
+ 參考來源：\nhttps://arstechnica.com/space/2026/10/spacex-will-attempt
+ -to-reach-weekly-starship-launches-by-early-2027/\nhttps://spaceflightnow.
+ com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-
+ data-center-satellites/\nhttps://www.investmentnews.com/equities/elon-musk
+ -touts-data-centers-in-space-at-baron-investment-conference/268925\nhttps:
+ //www.bbc.co.uk/news/articles/cwp836l8n1jgo\nhttps://x.com/elonmusk/status
+ /2121501324663832873\nhttps://x.com/elonmusk/status/2121640541221785669\nh
+ ttps://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3284fad
+ 4ee39d97e/6b071287af911015536d731d/FCC_Authorizes_1_Million_Satellites_for
+ _Data_Centers_in_Space_PR_11-25-2026.pdf\nhttps://eu-assets.contentstack.c
+ om/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b
+ 0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pd
+ f\nhttps://x.com/BrendanCarrFCC/status/2125623026918002860\nhttps://x.com/
+ elonmusk/status/2125630856140308743\nhttps://techcrunch.com/2026/11/25/fcc
+ -approves-spacex-plan-to-put-ai-data-centers-in-space/\nhttps://www.satell
+ itetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satell
+ ite-orbital-data-center-constellation/\nhttps://www.chosun.com/english/ind
+ ustry-en/2026/12/03/X3VCJNRHIBHRNOHMRRJC77F5VE/\n最後核對：2026-12-03
+ （Asia/Taipei）
+LAST-MODIFIED:20261203T001500Z
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-week
@@ -986,9 +992,9 @@ BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 NROL-132（范登堡）
 DTSTART:20261204T200200Z
 DTEND:20261204T230200Z
-DTSTAMP:20261202T001500Z
+DTSTAMP:20261203T001500Z
 UID:nrol-132-2026-12@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1020,16 +1026,23 @@ DESCRIPTION:國家偵察局 NROL-132 任務：Falcon 9 自范登堡 SLC-4E
  官網內文同時寫目標 12-03 12:16 PT、備份 12-04 12:02 PT，與
  頁首不一致，日曆以頁首與 Launch Library 一致的 12-04 窗口
  為準。原定 12-02 12:30 PT 窗口未發射，官方未說明延後原
- 因。前一版：台北 12-03 04:30–07:30。\n可信度：確定（官
- 方已公布發射窗口，實際升空時刻仍可能滑移）。\n參考
- 來源：\nhttps://www.spacex.com/launches/nrol132\nhttps://nextspacefligh
- t.com/launches/details/8476/\nhttps://www.orbitalcurrent.com/launches/nrol
- -132-5591cfa3-6336-41ab-a37a-7c57aa28ab5f\nhttps://ll.thespacedevs.com/2.3
- .0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/\nhttps://nextliftoff.com
- /launch/nrol-132-5591cfa3\nhttps://805.life/launches/articles/preview-falc
- on-9-block-5-nrol-132-2026-12-02-eb8878a1\nhttps://orbitalradar.com/launch
- /falcon-9-nrol-132\n最後核對：2026-12-02（Asia/Taipei）
-LAST-MODIFIED:20261202T001500Z
+ 因。前一版：台北 12-03 04:30–07:30。\n補充（2026-12-03 核
+ 對）：開窗時刻不變（12-04 15:02–18:02 ET＝12:02–15:02 PT，
+ UTC 20:02–23:02，台北 12-05 04:02–07:02），Launch Library 仍為 
+ Go。SpaceX 官網任務頁另列備份機會 12-05（週六）11:48 p.m. 
+ PT（UTC 12-06 07:48，台北 12-06 15:48）；一級為第 21 次飛行
+ ，降落 OCISLY，可能有聲爆。Space Right Now 彙整顯示本任務
+ 自 12-02 起累計延後 2 天（兩次更動）。\n可信度：確定
+ （官方已公布發射窗口，實際升空時刻仍可能滑移）。\n
+ 參考來源：\nhttps://www.spacex.com/launches/nrol132\nhttps://nextspac
+ eflight.com/launches/details/8476/\nhttps://www.orbitalcurrent.com/launche
+ s/nrol-132-5591cfa3-6336-41ab-a37a-7c57aa28ab5f\nhttps://ll.thespacedevs.c
+ om/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/\nhttps://nextlifto
+ ff.com/launch/nrol-132-5591cfa3\nhttps://805.life/launches/articles/previe
+ w-falcon-9-block-5-nrol-132-2026-12-02-eb8878a1\nhttps://orbitalradar.com/
+ launch/falcon-9-nrol-132\nhttps://spacerightnow.com/launches/falcon-9-bloc
+ k-5-nrol-132\n最後核對：2026-12-03（Asia/Taipei）
+LAST-MODIFIED:20261203T001500Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1138,9 +1151,9 @@ SUMMARY:[SPCX] [媒體/傳聞] Tesla 與 SpaceX 合併案：最快 2026 年
   12 月宣布（傳聞）
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261201T003000Z
+DTSTAMP:20261203T001500Z
 UID:tesla-spacex-merger-2026-12@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1177,23 +1190,29 @@ DESCRIPTION:Reuters 2026-11-24 引述金融時報：Tesla 與 SpaceX 已指
  有許多障礙。交易仍需雙方董事會、股東與美、歐、中
  監管審查。仍無正式宣布，日曆日期不變。\n日曆日期 20
  26-12-31 代表「12 月／年底前」的傳聞時間窗，不是官方
- 日期；即使宣布，仍需股東批准並面臨監管審查。\n可信
- 度：傳聞（媒體引述知情人士，公司未正式宣布時程）
- 。\n參考來源：\nhttps://www.investing.com/news/stock-market-news/spa
- cex-and-tesla-entrusts-five-directors-for-merger-talks-ft-reports-5047055\
- nhttps://finance.yahoo.com/technology/article/tesla-and-spacex-assemble-de
- al-teams-for-a-merger-that-could-give-musk-majority-control-144555932.html
- \nhttps://www.investing.com/news/stock-market-news/possible-tesla-merger-c
- ould-aid-spacexs-sp-500-entry-jp-morgan-says-5048726\nhttps://electrek.co/
- 2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/\nhttps://en
- .asiatoday.co.kr/view.php?key=20261127000902454\nhttps://www.tipranks.com/
- news/the-fly/spacex-tesla-close-to-all-stock-merger-wsj-says-thefly-news\n
- https://www.ajupress.com/view/20261130072613459\nhttps://www.g-enews.com/a
- rticle/Global-Biz/2026/11/2026113008355685589a1f309431_1\nhttps://www.cnbc
- .com/2026/11/30/tesla-spacex-merger-investors.html\nhttps://www.cnbc.com/2
- 026/11/30/tesla-spacex-merger-clsa-upgrade.html\n最後核對：2026-12-01
- （Asia/Taipei）
-LAST-MODIFIED:20261201T003000Z
+ 日期；即使宣布，仍需股東批准並面臨監管審查。\n補充
+ （2026-12-03 核對）：Fortune 12-01 引述 WSJ（11-29）稱合併可
+ 能在年底前或稍後公布、也可能談更久，並重申 Elon 所
+ 言需 Tesla 全部流通股過半數支持（他稱「相當高的門檻
+ 」）；交易價值估約 3.4 兆美元。截至 12-03 搜尋結果仍
+ 未見雙方正式宣布，日曆日期不變。\n可信度：傳聞（媒
+ 體引述知情人士，公司未正式宣布時程）。\n參考來源：
+ \nhttps://www.investing.com/news/stock-market-news/spacex-and-tesla-entrus
+ ts-five-directors-for-merger-talks-ft-reports-5047055\nhttps://finance.yah
+ oo.com/technology/article/tesla-and-spacex-assemble-deal-teams-for-a-merge
+ r-that-could-give-musk-majority-control-144555932.html\nhttps://www.invest
+ ing.com/news/stock-market-news/possible-tesla-merger-could-aid-spacexs-sp-
+ 500-entry-jp-morgan-says-5048726\nhttps://electrek.co/2026/11/24/tesla-spa
+ cex-merger-year-end-deadline-new-congress/\nhttps://en.asiatoday.co.kr/vie
+ w.php?key=20261127000902454\nhttps://www.tipranks.com/news/the-fly/spacex-
+ tesla-close-to-all-stock-merger-wsj-says-thefly-news\nhttps://www.ajupress
+ .com/view/20261130072613459\nhttps://www.g-enews.com/article/Global-Biz/20
+ 26/11/2026113008355685589a1f309431_1\nhttps://www.cnbc.com/2026/11/30/tesl
+ a-spacex-merger-investors.html\nhttps://www.cnbc.com/2026/11/30/tesla-spac
+ ex-merger-clsa-upgrade.html\nhttps://www.fortune.com/2026/12/01/one-roof-e
+ lon-musk-empire-bailout-tesla-shareholders/\n最後核對：2026-12-03（A
+ sia/Taipei）
+LAST-MODIFIED:20261203T001500Z
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.investing.com/news/stock-market-news/spacex-and-tesla-entru
@@ -1357,5 +1376,63 @@ LOCATION:48491 State Highway 4\, Starbase\, Texas 78521
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.starbase.texas.gov/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 NROL-53（范登堡，NET 2026-12-10）
+DTSTART:20261210T135000Z
+DTEND:20261210T155300Z
+DTSTAMP:20261203T001500Z
+UID:nrol-53-2026-12@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261203T001500Z
+DESCRIPTION:美國國家偵察局（NRO）機密任務 NROL-53：Falcon 9 
+ 自范登堡 SLC-4E 發射，目前列 NET 2026-12-10 13:50 UTC（台北 1
+ 2-10 21:50），窗口 13:50–15:53 UTC（台北 21:50–23:53）。Launc
+ h Library 描述其可能是下一代雷達成像衛星（依逆行軌道
+ 方位推測，非官方說明）。Launch Library 於 2026-12-02 新增
+ ，狀態「待確認（TBC）」；SpaceX 官網核對時尚未列出本
+ 任務。\n可信度：預計（追蹤網站依 Launch Library 資料，
+ 尚未經 SpaceX／NRO 官方確認）。\n參考來源：\nhttps://ll.the
+ spacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/\nhttps:
+ //orbitalradar.com/launch/falcon-9-nrol-53\nhttps://www.spacelaunchschedul
+ e.com/launch/falcon-9-block-5-nrol-53/\nhttps://spacenexus.us/launches/spa
+ cex/2026-12\n最後核對：2026-12-03（Asia/Taipei）
+LAST-MODIFIED:20261203T001500Z
+LOCATION:SLC-4E\, Vandenberg SFB\, California
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://orbitalradar.com/launch/falcon-9-nrol-53
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 USSF-xxx "TH-4"（范登堡，NET 2026-12-
+ 13）
+DTSTART:20261213T002000Z
+DTEND:20261213T042000Z
+DTSTAMP:20261203T001500Z
+UID:ussf-th-4-2026-12@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261203T001500Z
+DESCRIPTION:美國太空軍機密任務 USSF-xxx（"TH-4"，正式編號未
+ 定）：Falcon 9 自范登堡 SLC-4E 發射至極軌道，目前列 NET 2
+ 026-12-13 00:20 UTC（台北 12-13 08:20），窗口 00:20–04:20 UTC（
+ 台北 08:20–12:20）。Launch Library 稱可能載運一批 Starshield 
+ 衛星，用於 SB-AMTI（太空空中目標指示）計畫，此為推測
+ 、非官方確認。Launch Library 於 2026-12-02 新增，狀態「待
+ 確認（TBC）」；SpaceX 官網核對時尚未列出本任務。\n可
+ 信度：預計（追蹤網站依 Launch Library 資料，尚未經官方
+ 確認，酬載內容僅為推測）。\n參考來源：\nhttps://ll.thesp
+ acedevs.com/2.0.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/\nhttps://or
+ bitalradar.com/launch/falcon-9-ussf-xxx-th-4\nhttps://www.spacelaunchsched
+ ule.com/launch/falcon-9-block-5-ussf-xxx-th-4/\nhttps://spacenexus.us/laun
+ ch/cmx6keoor24uqnlw36o78rzex\n最後核對：2026-12-03（Asia/Taipei）
+LAST-MODIFIED:20261203T001500Z
+LOCATION:SLC-4E\, Vandenberg SFB\, California
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://orbitalradar.com/launch/falcon-9-ussf-xxx-th-4
 END:VEVENT
 END:VCALENDAR
