@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-04（Asia/Taipei）。
+ 12-05（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -184,11 +184,11 @@ URL:https://api.nextspaceflight.com/launches/agency/upcoming/1/?search=
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 OneWeb #21（范登堡）
-DTSTART:20261206T155400Z
-DTEND:20261206T162400Z
-DTSTAMP:20261204T003000Z
+DTSTART:20261207T155000Z
+DTEND:20261207T162000Z
+DTSTAMP:20261205T003000Z
 UID:oneweb-21-2026-11@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -211,27 +211,38 @@ DESCRIPTION:Eutelsat OneWeb 第 21 次組網任務，Falcon 9 自范登堡
  登堡 Landing Zone 4。Launch Library 12-03 改為 Go。日曆時段由
  追蹤網站的 15:44–16:48 UTC（台北 23:44–00:48）改為官方 15
  :54 起 30 分鐘（台北 12-06 23:54–12-07 00:24），來源標籤由 
- [媒體] 改為 [官方]。\n可信度：確定（官方已公布發射時
- 刻，實際升空時刻仍可能滑移）。\n參考來源：\nhttps://ww
- w.spacex.com/launches/oneweblaunch21\nhttps://nextspaceflight.com/launches
- /details/8211/\nhttps://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423
- f-81b6-6b0fbe7cc17c/\nhttps://spacerightnow.com/launches/falcon-9-block-5-
- oneweb-21\nhttps://api.nextspaceflight.com/launches/agency/upcoming/1/?sea
- rch=\nhttps://nextliftoff.com/launch/oneweb-21-b0dc988c\n最後核對：20
- 26-12-04（Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ [媒體] 改為 [官方]。\n改期（2026-12-05 核對，延後 23 小時
+  56 分）：SpaceX 於 12-04 20:15 UTC 改用原備份機會，官方任
+ 務頁現為 2026-12-07（週一）07:50 PT 發射（10:50 ET，UTC 15:50
+ ，台北 12-07 23:50），瞬時窗口；未說明原因（同日同發
+ 射台 SLC-4E 的 NROL-132 改到 12-05）。一級 B1095 第 9 次飛行
+ ，降落 LZ-4；本任務為 Eutelsat 首批 32 顆第二代 OneWeb 衛
+ 星（Airbus 製造）。Launch Library 仍為 Go。前一版：12-06 07:5
+ 4 PT（台北 12-06 23:54）。\n可信度：確定（官方已公布發
+ 射時刻，實際升空時刻仍可能滑移）。\n參考來源：\nhttp
+ s://www.spacex.com/launches/oneweblaunch21\nhttps://nextspaceflight.com/la
+ unches/details/8211/\nhttps://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea
+ 4a-423f-81b6-6b0fbe7cc17c/\nhttps://spacerightnow.com/launches/falcon-9-bl
+ ock-5-oneweb-21\nhttps://api.nextspaceflight.com/launches/agency/upcoming/
+ 1/?search=\nhttps://nextliftoff.com/launch/oneweb-21-b0dc988c\nhttps://ll.
+ thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/\nhtt
+ ps://www.ispreview.co.uk/index.php/2026/12/eutelsat-set-to-launch-first-ba
+ tch-of-32-next-gen-oneweb-broadband-satellites.html\n最後核對：2026-1
+ 2-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/oneweblaunch21
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 MDA CHORUS（卡納維爾角 SLC-40）
+SUMMARY:[SPCX] [官方] Falcon 9 MDA CHORUS（卡納維爾角 SLC-40）（
+ 已發射）
 DTSTART:20261204T125500Z
-DTEND:20261204T132400Z
-DTSTAMP:20261204T003000Z
+DTEND:20261204T132500Z
+DTSTAMP:20261205T003000Z
 UID:chorus-2026-12@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -253,18 +264,31 @@ DESCRIPTION:MDA Space 的 CHORUS 地球觀測衛星任務，Falcon 9 自
  t 列為 NET 2026 年 12 月，日曆放在 12-15 全日（估算）。\n
  核對（2026-12-04）：官方任務頁窗口不變（12-04 07:55 ET 開
  窗、29 分鐘，台北 12-04 20:55–21:24；備份 12-05 同窗口）
- ；Launch Library 仍為 Go。\n可信度：確定（官方已公布發射
- 窗口，實際升空時刻仍可能滑移）。\n參考來源：\nhttps:/
- /www.spacex.com/launches/\nhttps://www.spacex.com/launches/mdachorus\nhttp
- s://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beeba
- b/\nhttps://www.launchphotography.com/Launch_Viewing_Guide.html\nhttps://a
- pi.nextspaceflight.com/launches/agency/upcoming/1/?search=\n最後核對
- ：2026-12-04（Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ ；Launch Library 仍為 Go。\n已發射（2026-12-05 核對）：Falcon 
+ 9 於 2026-12-04 07:55 EST（UTC 12:55，台北 12-04 20:55）準時自 SL
+ C-40 升空。一級 B1090 第 15 次飛行，約 7.5 分鐘後降落 LZ-4
+ 0（該場第 10 次降落）。二級約 51 分鐘後部署 MDA CHORUS C 
+ 波段衛星、約 5 分鐘後部署 Rose，第三次點火後約 2 小時
+ 部署 ICEYE 提供的 X 波段 CHORUS 衛星與 ICEYE-1、ICEYE-2，共 5
+  顆。MDA Space 確認兩顆主衛星已分離並建立首次聯繫，進
+ 入在軌測試，預計 2027 年開始商業營運。日曆時段由 29 
+ 分鐘窗口（台北 20:55–21:24）改為實際升空起 30 分鐘。
+ 本事件將於約 7 天後移除。\n可信度：確定（已發射，官
+ 方確認）。\n參考來源：\nhttps://www.spacex.com/launches/\nhttps:
+ //www.spacex.com/launches/mdachorus\nhttps://ll.thespacedevs.com/2.3.0/lau
+ nches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/\nhttps://www.launchphotography
+ .com/Launch_Viewing_Guide.html\nhttps://api.nextspaceflight.com/launches/a
+ gency/upcoming/1/?search=\nhttps://mda.space/article/mda-space-successfull
+ y-launches-satellites-for-mda-chorus-constellation\nhttps://spaceflightnow
+ .com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cap
+ e-canaveral/\nhttps://x.com/mda_space/status/2128921261606858870\nhttps://
+ x.com/SpaceX/status/2128885257378099676\n最後核對：2026-12-05（Asia/
+ Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.spacex.com/launches/
+URL:https://www.spacex.com/launches/mdachorus
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Falcon 9 Globalstar 2-R Mission 2（卡納維爾
@@ -352,13 +376,13 @@ URL:https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f3
  50a2b89ee/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [媒體] Starship Ship 43 靜態點火（Starbase，約 202
- 6年12月中）
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261204T003000Z
+SUMMARY:[SPCX] [媒體] Starship Ship 43 靜態點火（Starbase Massey's
+ ，12-04 已推出，預計 12/5–12/7 數日內）
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261205T003000Z
 UID:ship43-static-fire-2026-12@spacex-timeline
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -384,29 +408,41 @@ DESCRIPTION:媒體與追蹤來源認為，預備擔任 Flight 16 的 Ship
  使用 Ship 43；若要趕上，Ship 43 須在此之前完成靜態點火
  。NSF 12-03 Starship Update 稱 B23 與 S43 仍在測試，Flight 16 可
  能滑到 2027 年初。尚無 Ship 43 推出或點火的報導，日曆
- 日期（12 月中估算）不變。\n可信度：預計（非 SpaceX 官
- 方宣布的日期）。Starbase Events 頁面註明核對至 2026-11-10
- 。\n參考來源：\nhttps://www.starbaseevents.com/flights/16\nhttps://w
- ww.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/\nhttps://ww
- w.nasaspaceflight.com/2026/11/ship-42-catch-future/\nhttps://visit-starbas
- e.com/launch\nhttps://starshipdesk.com/week/2026-W48/\nhttps://starshipdes
- k.com/flights/F16/\nhttps://x.com/NASASpaceflight/status/21285116301663275
- 34\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\n最後核對：2026-12-04
- （Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ 日期（12 月中估算）不變。\n改期（2026-12-05 核對，提前
+ ）：Ship 43 已於 12-04（美國中部時間）夜間推出至 Massey's
+  測試場，比前幾艘船早幾天就緒。NASASpaceflight 12-04 報導
+ ：SpaceX 將在「未來幾天」對 Ship 43 進行兩次靜態點火—
+ —單引擎（可能模擬離軌點火）與 6 具引擎 60 秒點火，
+ 之後推回 Mega Bay 2 做最後檢查並裝載 V3 Starlink。NSF 12-04 2
+ 1:10 UTC 在 X 稱 Ship 43 正在 Massey's 進行靜態點火測試；截
+ 至核對時尚無點火完成的確認。日曆由 12-15（12 月中估
+ 算）改為 12-05～12-07（「未來幾天」估算，非官方日期）
+ 。\n可信度：預計（非 SpaceX 官方宣布的日期）。Starbase E
+ vents 頁面註明核對至 2026-11-10。\n參考來源：\nhttps://www.st
+ arbaseevents.com/flights/16\nhttps://www.nasaspaceflight.com/2026/10/space
+ x-flight-15-16-milestones/\nhttps://www.nasaspaceflight.com/2026/11/ship-4
+ 2-catch-future/\nhttps://visit-starbase.com/launch\nhttps://starshipdesk.c
+ om/week/2026-W48/\nhttps://starshipdesk.com/flights/F16/\nhttps://x.com/NA
+ SASpaceflight/status/2128511630166327534\nhttps://www.youtube.com/watch?v=
+ x_rFxgcgM6U\nhttps://www.nasaspaceflight.com/2026/12/ship-43-static-fire-b
+ ooster-24-ksc/\nhttps://x.com/NASASpaceflight/status/2128960149943615834\n
+ https://x.com/NASASpaceflight/status/2128826592583651387\nhttps://starship
+ desk.com/week/2026-W49/\n最後核對：2026-12-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:Starbase\, Texas
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://www.starbaseevents.com/flights/16
+URL:https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24
+ -ksc/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Starship Flight 16（Starbase Pad 2，FAA 規劃 N
  ET 2026-12-16，官方未宣布）
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261204T003000Z
+DTSTAMP:20261205T003000Z
 UID:starship-flight-16@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -457,23 +493,30 @@ DESCRIPTION:Starship 第 16 次飛行。SpaceX 官網截至 2026-11-15 尚
  light 16（公告內任務名稱誤植）。日曆由 2027-01-31（「2027
   年初」估算）改為 2026-12-16 全日（美國當地 NET 日期；
  若當天發射，台北時間多半已是 12-17 清晨）。SpaceX 與 El
- on 均未宣布日期。\n可信度：預計（FAA 規劃投影片的 NET 
- 日期與追蹤來源，非 SpaceX 官方發射日，仍可能延至 2027 
- 年初）。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/shi
- p-42-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://www.sta
- rbaseevents.com/flights/16\nhttps://www.nasaspaceflight.com/2026/10/spacex
- -flight-15-16-milestones/\nhttps://thespaceroad.com/articles/when-is-stars
- hip-flight-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps://www.space
- x.com/launches/starship-flight-15/\nhttps://arstechnica.com/space/2026/11/
- nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/\nhttps:
- //compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72
- ef19-79ff-4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/status/212851
- 0909458899321\nhttps://x.com/NASASpaceflight/status/2128511630166327534\nh
- ttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespacedevs.com/2.
- 3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://teslanorth.com
- /2026/12/03/starship-flight-16-december-16-target/\n最後核對：2026-12
- -04（Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ on 均未宣布日期。\n補充（2026-12-05 核對）：NASASpaceflight 
+ 12-04 報導，Ship 43 已推出至 Massey's、未來幾天內進行單引
+ 擎與 6 引擎靜態點火，Booster 23 靜態點火排在下週；CADENA
+  簡報的 NET 仍為 12-16，但 SpaceX 仍須完成兩具載具點火、
+ 最後檢查與 FAA 發射許可修改（若軌道與任務剖面與 Fligh
+ t 15 相同，可能只是替換任務名稱）。SpaceX 與 Elon 仍未
+ 宣布日期，日曆日期 12-16 不變。\n可信度：預計（FAA 規
+ 劃投影片的 NET 日期與追蹤來源，非 SpaceX 官方發射日，
+ 仍可能延至 2027 年初）。\n參考來源：\nhttps://www.nasaspacef
+ light.com/2026/11/ship-42-catch-future/\nhttps://starshipdesk.com/flights/
+ F16/\nhttps://www.starbaseevents.com/flights/16\nhttps://www.nasaspaceflig
+ ht.com/2026/10/spacex-flight-15-16-milestones/\nhttps://thespaceroad.com/a
+ rticles/when-is-starship-flight-16/\nhttps://starshipdesk.com/week/2026-W4
+ 8/\nhttps://www.spacex.com/launches/starship-flight-15/\nhttps://arstechni
+ ca.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-ques
+ tions-remain/\nhttps://compass.atfm.aero/public_svcdynamic/getfile?downloa
+ d=false&fileuuid=0b72ef19-79ff-4246-9f6d-123e559d59ec\nhttps://x.com/Space
+ Notices/status/2128510909458899321\nhttps://x.com/NASASpaceflight/status/2
+ 128511630166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://l
+ l.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nh
+ ttps://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/\nh
+ ttps://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/
+ \n最後核對：2026-12-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:Starbase Pad 2\, Texas（媒體報導，未證實；原規劃 LC-
  39A）
 STATUS:TENTATIVE
@@ -1032,11 +1075,11 @@ URL:https://myspacebase.com/mars-window
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 NROL-132（范登堡）
-DTSTART:20261204T200200Z
-DTEND:20261204T230200Z
-DTSTAMP:20261204T003000Z
+DTSTART:20261205T194800Z
+DTEND:20261205T224800Z
+DTSTAMP:20261205T003000Z
 UID:nrol-132-2026-12@spacex-timeline
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1077,17 +1120,28 @@ DESCRIPTION:國家偵察局 NROL-132 任務：Falcon 9 自范登堡 SLC-4E
  自 12-02 起累計延後 2 天（兩次更動）。\n核對（2026-12-04
  ）：尚未發射；官方任務頁不變（12-04 12:02 PT 開窗、3 小
  時，台北 12-05 04:02–07:02；備份 12-05 23:48 PT，台北 12-06 15
- :48），Launch Library 仍為 Go。\n可信度：確定（官方已公布
- 發射窗口，實際升空時刻仍可能滑移）。\n參考來源：\nh
- ttps://www.spacex.com/launches/nrol132\nhttps://nextspaceflight.com/launch
- es/details/8476/\nhttps://www.orbitalcurrent.com/launches/nrol-132-5591cfa
- 3-6336-41ab-a37a-7c57aa28ab5f\nhttps://ll.thespacedevs.com/2.3.0/launches/
- 5591cfa3-6336-41ab-a37a-7c57aa28ab5f/\nhttps://nextliftoff.com/launch/nrol
- -132-5591cfa3\nhttps://805.life/launches/articles/preview-falcon-9-block-5
- -nrol-132-2026-12-02-eb8878a1\nhttps://orbitalradar.com/launch/falcon-9-nr
- ol-132\nhttps://spacerightnow.com/launches/falcon-9-block-5-nrol-132\n最
- 後核對：2026-12-04（Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ :48），Launch Library 仍為 Go。\n改期（2026-12-05 核對，延後
+ 約 23 小時 46 分）：12-04 未發射。SpaceX 先於 12-04 12:29 UTC 
+ 把開窗微調為 20:17 UTC，再於 18:06 UTC（開窗前）改到 12-05
+ ；官方任務頁現為 2026-12-05（週六）11:48 PT 開窗、3 小時
+ （14:48 ET，UTC 19:48–22:48，台北 12-06 03:48–06:48），備份 1
+ 2-06（週日）11:34 PT（UTC 19:34，台北 12-07 03:34）。KEYT 引述
+ 范登堡基地稱先前窗口本週兩度因天氣取消；官方未另
+ 行說明。Launch Library 仍為 Go；Orbital Radar 統計自 12-02 起
+ 累計延後 4 次。前一版：12-04 12:02–15:02 PT（台北 12-05 04:
+ 02–07:02）。\n可信度：確定（官方已公布發射窗口，實
+ 際升空時刻仍可能滑移）。\n參考來源：\nhttps://www.spacex.
+ com/launches/nrol132\nhttps://nextspaceflight.com/launches/details/8476/\n
+ https://www.orbitalcurrent.com/launches/nrol-132-5591cfa3-6336-41ab-a37a-7
+ c57aa28ab5f\nhttps://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab
+ -a37a-7c57aa28ab5f/\nhttps://nextliftoff.com/launch/nrol-132-5591cfa3\nhtt
+ ps://805.life/launches/articles/preview-falcon-9-block-5-nrol-132-2026-12-
+ 02-eb8878a1\nhttps://orbitalradar.com/launch/falcon-9-nrol-132\nhttps://sp
+ acerightnow.com/launches/falcon-9-block-5-nrol-132\nhttps://keyt.com/vande
+ nberg-space-base/2026/12/03/nrol-132-mission-scheduled-for-liftoff-from-va
+ ndenberg-space-force-base-friday/\n最後核對：2026-12-05（Asia/Taipei
+ ）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1095,12 +1149,12 @@ URL:https://www.spacex.com/launches/nrol132
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Starship Booster 23 靜態點火（Starbase Pad 2
- ，約 2026年12月上旬）
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DTSTAMP:20261204T003000Z
+ ，NSF：12/7–12/13 當週）
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261205T003000Z
 UID:booster23-static-fire-2026-12@spacex-timeline
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1125,14 +1179,22 @@ DESCRIPTION:預定用於 Flight 16 的 Super Heavy Booster 23 將在 Starb
  下維修，須先完成才能進行 B23 靜態點火。RGV Aerial Photogr
  aphy 12-01 照片（經 Starship Desk 彙整）顯示 B23 仍在 Mega Bay 
  1、尾段覆蓋防水布噴漆中。日曆日期 12-05（12 月上旬估
- 算）不變。\n可信度：預計（媒體／追蹤來源，官方未公
- 布）。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/ship-4
- 2-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://starshipde
- sk.com/week/2026-W48/\nhttps://8costinha8.github.io/starship-tracker/\nhtt
- ps://starshipdesk.com/v/B23/\nhttps://x.com/NASASpaceflight/status/2128511
- 630166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://starshi
- pdesk.com/week/2026-W49/\n最後核對：2026-12-04（Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ 算）不變。\n改期（2026-12-05 核對）：截至 12-04 仍未推出
+ 。NASASpaceflight 12-04 報導：發射台與筷子臂的額外工作可
+ 能略為延後 B23 推出，B23 應在「未來數天」推往 Pad 2，
+ 靜態點火「據了解排在下週」，只需一次約 15 秒的 33 具
+ 引擎點火（與前兩枚助推器相同）。日曆由 12-05 單日（1
+ 2 月上旬估算）改為 12-07～12-13 整週（美國當地「下週」
+ ，非官方日期）。\n可信度：預計（媒體／追蹤來源，官
+ 方未公布）。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/
+ 11/ship-42-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://s
+ tarshipdesk.com/week/2026-W48/\nhttps://8costinha8.github.io/starship-trac
+ ker/\nhttps://starshipdesk.com/v/B23/\nhttps://x.com/NASASpaceflight/statu
+ s/2128511630166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps:
+ //starshipdesk.com/week/2026-W49/\nhttps://www.nasaspaceflight.com/2026/12
+ /ship-43-static-fire-booster-24-ksc/\nhttps://x.com/NASASpaceflight/status
+ /2128960149943615834\n最後核對：2026-12-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:Starbase Pad 2\, Texas
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1143,9 +1205,9 @@ SUMMARY:[SPCX] [媒體] Starship 首次自佛羅里達 LC-39A 發射（可
  能改為 Flight 17／Booster 24＋Ship 44，不早於 2027年2月）
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261204T003000Z
+DTSTAMP:20261205T003000Z
 UID:starship-first-lc39a-launch@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1164,14 +1226,23 @@ DESCRIPTION:Starship 首次自甘迺迪太空中心 LC-39A 發射的里程
  hip 43 自 Starbase 執行（FAA 規劃 NET 12-16），Booster 24 也將
  於近日運往佛羅里達，與 LC-39A 首飛改由後續航班（B24／
  S44）擔任的判斷一致。日曆日期（不早於 2027-02 估算）
- 不變。\n可信度：預計／傳聞（媒體與追蹤來源，SpaceX 
- 未證實）。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/
- ship-42-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://arst
- echnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big
- -questions-remain/\nhttps://x.com/NASASpaceflight/status/21285116301663275
- 34\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\n最後核對：2026-12-04
- （Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ 不變。\n補充（2026-12-05 核對）：NASASpaceflight 12-04 報導，
+ Booster 24 已在 Gigabay 準備翻轉為水平，12-04 深夜至 12-05 
+ 清晨（美國中部時間）道路管制後運往布朗斯維爾港，
+ 由駁船 You'll Thank Me Later 運往甘迺迪太空中心（約 7 天）
+ ；搭檔 Ship 44 預計 2027 年 1 月初靜態點火。兩者在 LC-39A 
+ 堆疊後還需 1～2 次濕彩排，NSF 估計首次 LC-39A 發射「很
+ 可能推到 2 月中下旬甚至 3 月」。日曆日期（2027-02-15，
+ 不早於 2 月估算）不變。\n可信度：預計／傳聞（媒體與
+ 追蹤來源，SpaceX 未證實）。\n參考來源：\nhttps://www.nasasp
+ aceflight.com/2026/11/ship-42-catch-future/\nhttps://starshipdesk.com/flig
+ hts/F16/\nhttps://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-tak
+ ing-shape-but-some-big-questions-remain/\nhttps://x.com/NASASpaceflight/st
+ atus/2128511630166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhtt
+ ps://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/\n
+ https://x.com/NASASpaceflight/status/2128949538090025014\n最後核對：2
+ 026-12-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:LC-39A\, Kennedy Space Center\, Florida
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1206,13 +1277,13 @@ TRANSP:TRANSPARENT
 URL:https://x.com/elonmusk/status/2124673053246312848
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [媒體/傳聞] Tesla 與 SpaceX 合併案：最快 2026 
- 年 12 月宣布（傳聞）
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261204T003000Z
+SUMMARY:[SPCX] [媒體/傳聞] Tesla 與 SpaceX 合併案：傳目標聖
+ 誕節前宣布（傳聞）
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+DTSTAMP:20261205T003000Z
 UID:tesla-spacex-merger-2026-12@spacex-timeline
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1260,28 +1331,37 @@ DESCRIPTION:Reuters 2026-11-24 引述金融時報：Tesla 與 SpaceX 已
  議，也無法保證會達成」，並宣布當天不回答合併相關
  問題；Elon 演講未談合併。股東會未表決合併（不在議程
  ）。先前「股東會前宣布」的傳聞未實現；仍無正式宣
- 布，日曆日期（12 月／年底傳聞窗）不變。\n可信度：傳
- 聞（媒體引述知情人士，公司未正式宣布時程）。\n參考
- 來源：\nhttps://www.investing.com/news/stock-market-news/spacex-and-tes
- la-entrusts-five-directors-for-merger-talks-ft-reports-5047055\nhttps://fi
- nance.yahoo.com/technology/article/tesla-and-spacex-assemble-deal-teams-fo
- r-a-merger-that-could-give-musk-majority-control-144555932.html\nhttps://w
- ww.investing.com/news/stock-market-news/possible-tesla-merger-could-aid-sp
- acexs-sp-500-entry-jp-morgan-says-5048726\nhttps://electrek.co/2026/11/24/
- tesla-spacex-merger-year-end-deadline-new-congress/\nhttps://en.asiatoday.
- co.kr/view.php?key=20261127000902454\nhttps://www.tipranks.com/news/the-fl
- y/spacex-tesla-close-to-all-stock-merger-wsj-says-thefly-news\nhttps://www
- .ajupress.com/view/20261130072613459\nhttps://www.g-enews.com/article/Glob
- al-Biz/2026/11/2026113008355685589a1f309431_1\nhttps://www.cnbc.com/2026/1
- 1/30/tesla-spacex-merger-investors.html\nhttps://www.cnbc.com/2026/11/30/t
- esla-spacex-merger-clsa-upgrade.html\nhttps://www.fortune.com/2026/12/01/o
- ne-roof-elon-musk-empire-bailout-tesla-shareholders/\nhttps://techcrunch.c
- om/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-
- we-will/\nhttps://www.theverge.com/transportation/1049932/no-tesla-spacex-
- merger-talk-today-board-chair-says\nhttps://www.investing.com/news/stock-m
- arket-news/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom-5065
- 053\n最後核對：2026-12-04（Asia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ 布，日曆日期（12 月／年底傳聞窗）不變。\n改期（2026-1
+ 2-05 核對，傳聞時間窗收窄）：CNBC 12-03（美東）David Faber
+  引述知情人士：兩家公司特別委員會正「激烈談判」、
+ 進展快速，目標在聖誕節前談妥並宣布合併條款（CNBC 更
+ 正標題稱公司「目標宣布」）。同日 Tesla 董事長 Denholm 
+ 則表示尚未達成協議、無法保證。日曆由 12-31（「12 月
+ ／年底」）改為 12-24 全日（「聖誕節前」傳聞目標），
+ 仍非官方日期；即使宣布，仍需雙方股東（全部流通股
+ 過半）與監管審查。\n可信度：傳聞（媒體引述知情人士
+ ，公司未正式宣布時程）。\n參考來源：\nhttps://www.investi
+ ng.com/news/stock-market-news/spacex-and-tesla-entrusts-five-directors-for
+ -merger-talks-ft-reports-5047055\nhttps://finance.yahoo.com/technology/art
+ icle/tesla-and-spacex-assemble-deal-teams-for-a-merger-that-could-give-mus
+ k-majority-control-144555932.html\nhttps://www.investing.com/news/stock-ma
+ rket-news/possible-tesla-merger-could-aid-spacexs-sp-500-entry-jp-morgan-s
+ ays-5048726\nhttps://electrek.co/2026/11/24/tesla-spacex-merger-year-end-d
+ eadline-new-congress/\nhttps://en.asiatoday.co.kr/view.php?key=20261127000
+ 902454\nhttps://www.tipranks.com/news/the-fly/spacex-tesla-close-to-all-st
+ ock-merger-wsj-says-thefly-news\nhttps://www.ajupress.com/view/20261130072
+ 613459\nhttps://www.g-enews.com/article/Global-Biz/2026/11/202611300835568
+ 5589a1f309431_1\nhttps://www.cnbc.com/2026/11/30/tesla-spacex-merger-inves
+ tors.html\nhttps://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrad
+ e.html\nhttps://www.fortune.com/2026/12/01/one-roof-elon-musk-empire-bailo
+ ut-tesla-shareholders/\nhttps://techcrunch.com/2026/12/03/tesla-and-spacex
+ -arent-merging-yet-we-cannot-guarantee-that-we-will/\nhttps://www.theverge
+ .com/transportation/1049932/no-tesla-spacex-merger-talk-today-board-chair-
+ says\nhttps://www.investing.com/news/stock-market-news/tesla-shareholders-
+ set-to-meet-as-spacex-merger-talks-loom-5065053\nhttps://www.cnbc.com/2026
+ /12/03/tesla-spacex-merger-talk.html\n最後核對：2026-12-05（Asia/Tai
+ pei）
+LAST-MODIFIED:20261205T003000Z
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.investing.com/news/stock-market-news/spacex-and-tesla-entr
@@ -1364,9 +1444,9 @@ SUMMARY:[SPCX] [官方] SpaceX Colossus 3 超算園區：亞利桑那 Coch
  ise 郡規劃委員會公聽與表決（SU26-22）
 DTSTART:20261209T210000Z
 DTEND:20261210T030000Z
-DTSTAMP:20261204T003000Z
+DTSTAMP:20261205T003000Z
 UID:colossus-3-cochise-pz-hearing-2026-12-09@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1394,22 +1474,27 @@ DESCRIPTION:SpaceX（申請人為全資子公司 Tombstone Resources LLC
  聽仍為 12-09 14:00；Arizona Daily Star（tucson.com）12-03 報導郡
  開發服務處發布幕僚報告，建議規劃委員會附條件核准
  此特別使用許可（反對意見約 2\,700 頁、支持約 216 頁）
- 。日曆時段不變。\n可信度：確定（郡政府公告的會議時
- 間；表決結果與是否延期仍未知）。\n參考來源：\nhttps:/
- /www.cochise.az.gov/m/calendar/event/detail/2988\nhttps://content.spacex.c
- om/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%
- 20(letter%20only).pdf\nhttps://www.spacex.com/sites/cochise-county\nhttps:
- //x.com/SpaceX/status/2125637438710153247\nhttps://x.com/elonmusk/status/2
- 125667762324541673\nhttps://www.kjzz.org/business/2026-11-27/planned-mega-
- data-center-in-cochise-county-revealed-as-spacexs-colossus-3\nhttps://amer
- icanbuildout.com/cochise-county-supercompute-campus/\nhttps://www.azfamily
- .com/2026/11/28/spacex-data-center-campus-cochise-county-named-colossus-3/
- \nhttps://www.kvoa.com/news/cochisecounty/cochise-county-rejects-ag-mayes-
- request-to-delay-spacex-data-center-vote/article_cdbba10e-d290-4cba-8961-d
- b9cdc8aa744.html\nhttps://tucson.com/news/local/government-politics/articl
- e_b441a80f-a6ee-4573-b5a0-23779678d363.html\n最後核對：2026-12-04（A
- sia/Taipei）
-LAST-MODIFIED:20261204T003000Z
+ 。日曆時段不變。\n補充（2026-12-05 核對）：AZFamily 12-03 
+ 報導，亞利桑那州檢察長 Kris Mayes 12-03 在 Cochise 郡舉辦
+ 市民會議，數百人出席、多數發言者反對，Mayes 要求郡
+ 延後分區表決但遭郡拒絕；規劃委員會仍於 12-09 審議，
+ 郡預留約 6 小時會議時間。時段不變。\n可信度：確定（
+ 郡政府公告的會議時間；表決結果與是否延期仍未知）
+ 。\n參考來源：\nhttps://www.cochise.az.gov/m/calendar/event/detail/2
+ 988\nhttps://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20C
+ ommission%20SU26-22%20-Final%20(letter%20only).pdf\nhttps://www.spacex.com
+ /sites/cochise-county\nhttps://x.com/SpaceX/status/2125637438710153247\nht
+ tps://x.com/elonmusk/status/2125667762324541673\nhttps://www.kjzz.org/busi
+ ness/2026-11-27/planned-mega-data-center-in-cochise-county-revealed-as-spa
+ cexs-colossus-3\nhttps://americanbuildout.com/cochise-county-supercompute-
+ campus/\nhttps://www.azfamily.com/2026/11/28/spacex-data-center-campus-coc
+ hise-county-named-colossus-3/\nhttps://www.kvoa.com/news/cochisecounty/coc
+ hise-county-rejects-ag-mayes-request-to-delay-spacex-data-center-vote/arti
+ cle_cdbba10e-d290-4cba-8961-db9cdc8aa744.html\nhttps://tucson.com/news/loc
+ al/government-politics/article_b441a80f-a6ee-4573-b5a0-23779678d363.html\n
+ https://www.azfamily.com/2026/12/04/neighbors-challenge-spacex-promises-ma
+ ssive-arizona-data-center/\n最後核對：2026-12-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
 LOCATION:Cochise County Complex\, 1415 W. Melody Lane\, Building G\, Bisbe
  e\, Arizona（亦可線上參加）
 STATUS:CONFIRMED
@@ -1421,9 +1506,9 @@ SUMMARY:[SPCX] [官方] Starbase 市議會公聽：SpaceX 240 億美元燃
  氣電廠＋超算設施減稅協議
 DTSTART:20261210T010000Z
 DTEND:20261210T030000Z
-DTSTAMP:20261202T001500Z
+DTSTAMP:20261205T003000Z
 UID:starbase-compute-tax-abatement-hearing-2026-12-09@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261202T001500Z
@@ -1439,17 +1524,28 @@ DESCRIPTION:德州 Starbase 市議會（City Commission）將於 2026-12-0
  100% 減稅公聽；SpaceX 回應稱，此決定可能使運算設備折
  舊造成的稅率年度波動更大。\nElon X（2026-12-01 台北 14:21
  ）：回覆網友稱 Starbase 運算設施的總發電量「可能達到 
- 8 至 10 GW」。\n可信度：確定（市政府公告的公聽會時間
- ；表決結果未知）。\n參考來源：\nhttps://www.starbase.texas.g
- ov/\nhttps://curlyphries.net/pa-mi-gente/docs/ev/b33f315c065fac5bb02028693
- e41f0d3d700ef341e4819dab5ee279b08639d39.pdf\nhttps://myrgv.com/local-news/
- 2026/11/17/cameron-county-commissioners-reject-spacex-bid-for-data-center-
- tax-break/\nhttps://www.krgv.com/news/spacex-responds-after-cameron-county
- -rejects-tax-break-for-data-center-power-plant/\nhttps://www.politico.com/
- news/2026/11/10/musk-data-center-spacex-hometown-01157834\nhttps://x.com/e
- lonmusk/status/2127649296447418700\n最後核對：2026-12-02（Asia/Taipe
+ 8 至 10 GW」。\n補充（2026-12-05 核對）：Starbase 市府已公
+ 布 12-09（週三）19:00 例會議程：先就減稅準則舉行公聽
+ 、通過參與減稅資格決議與準則條例，再表決與 SpaceX 的
+  Chapter 312 財產稅減免及 Chapter 380 經濟發展協議（燃氣電
+ 廠＋超算設施，約 444 英畝、初期投資約 240 億美元）；
+ 另列不具約束力決議，宣示 2027 財年取消市財產稅。減
+ 稅年限與金額未列於議程（The 956 Report 12-04）。時段不變
+ 。\n可信度：確定（市政府公告的公聽會時間；表決結果
+ 未知）。\n參考來源：\nhttps://www.starbase.texas.gov/\nhttps://cu
+ rlyphries.net/pa-mi-gente/docs/ev/b33f315c065fac5bb02028693e41f0d3d700ef34
+ 1e4819dab5ee279b08639d39.pdf\nhttps://myrgv.com/local-news/2026/11/17/came
+ ron-county-commissioners-reject-spacex-bid-for-data-center-tax-break/\nhtt
+ ps://www.krgv.com/news/spacex-responds-after-cameron-county-rejects-tax-br
+ eak-for-data-center-power-plant/\nhttps://www.politico.com/news/2026/11/10
+ /musk-data-center-spacex-hometown-01157834\nhttps://x.com/elonmusk/status/
+ 2127649296447418700\nhttps://www.the956report.com/post/starbase-city-commi
+ ssion-dec-9-2026-agenda-spacex-tax-abatement-property-taxes\nhttps://cdn.p
+ rod.website-files.com/67fcab04e05680343de9ea4e/6b11f03021cc35dc72b622ed_Ci
+ ty_Commission_Regular_Meeting_Agenda_2026-12-09.pdf\nhttps://www.starbase.
+ texas.gov/city-commission-meetings\n最後核對：2026-12-05（Asia/Taipe
  i）
-LAST-MODIFIED:20261202T001500Z
+LAST-MODIFIED:20261205T003000Z
 LOCATION:48491 State Highway 4\, Starbase\, Texas 78521
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
