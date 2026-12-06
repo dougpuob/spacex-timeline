@@ -1,4 +1,691 @@
-[... earlier output omitted: 688 lines, 28362 characters dropped from the start ...]
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//spacex-timeline//SpaceX 時間表//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
+ 官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
+ 年底）會放在估算日期，詳見事件說明。最後核對：2026-
+ 12-06（Asia/Taipei）。
+X-WR-CALNAME:SpaceX 時間表
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+X-LIC-LOCATION:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:CST
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[SPCX] [官方] Falcon 9 USSF-380（范登堡）（已發射）
+DTSTART:20261130T042205Z
+DTEND:20261130T045205Z
+DTSTAMP:20261201T003000Z
+UID:ussf-380-2026@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:美國太空軍 USSF-380 任務：Falcon 9 自范登堡 SLC-4E
+  發射，一級（第 27 次飛行）計畫降落太平洋無人船 Of Co
+ urse I Still Love You。屬機密載荷，發射窗口長 4 小時。\n已
+ 發射（2026-12-01 核對）：Falcon 9 於 2026-11-29 20:22 PST（11-29 
+ 23:22 EST；UTC 11-30 04:22:05，台北 11-30 12:22:05）自 SLC-4E 升空
+ ，即窗口開啟時刻；一級 B1082 第 27 次飛行，約 8.5 分鐘
+ 後成功降落 OCISLY（該船第 237 次、Falcon 第 682 次回收）
+ 。范登堡基地稱這是該基地 2026 年第 80 次發射；Space.com 
+ 指出這是 SpaceX 不到 13 小時內的第二次發射（前一次為 N
+ G-25）。依慣例，國安任務直播在一級降落後即結束，未
+ 播出衛星部署。日曆時段由 4 小時窗口（台北 11-30 12:22
+ –16:22）改為實際升空起 30 分鐘。本事件將於約 7 天後
+ 移除。\n改期（2026-11-30 核對，再延後約 23 小時 43 分）
+ ：11-28（PT）晚間嘗試已取消（scrub），SpaceX 與范登堡基
+ 地均未說明原因。官方任務頁現為 2026-11-29（週日）20:22 
+ PT 開窗、4 小時（11-29 23:22 ET，UTC 11-30 04:22–08:22，台北 1
+ 1-30 12:22–16:22）；備份機會 11-30 19:57 PT（UTC 12-01 03:57，
+ 台北 12-01 11:57）。前一版：11-28 20:39 PT 開窗（台北 11-29 1
+ 2:39–16:39）。過程中官方曾先改為 11-29 18:26 PT 開窗（台
+ 北 11-30 10:26，范登堡 Space Launch Delta 30 11-28 18:38 PT 公告與
+  Spaceflight Now 報導），後再調為 20:22 PT。Launch Library 已標
+ 為 Go。\n任務背景（Spaceflight Now 11-28）：這是太空軍「R
+ 」代號系列第 7 次任務，為太空軍 Space Data Network（SDN）
+ 骨幹星座發射衛星（SpaceX 獲 22.9 億美元合約，目標 2027 
+ 年底建立全球能力）。一級 B1082 第 27 次飛行，預計約 8.
+ 5 分鐘後降落 OCISLY（若成功為該船第 237 次、Falcon 第 682 
+ 次回收）。\n較早紀錄（官方，2026-11-21 核對時延後一天
+ ）：2026-11-28 20:39 PT 開窗、4 小時（11-28 23:39 ET，UTC 11-29 0
+ 4:39–08:39，台北 11-29 12:39–16:39）。備份機會：11-29 18:26 
+ PT（UTC 11-30 02:26，台北 11-30 10:26）。\n前一版（2026-11-19 
+ 首次列入）：2026-11-27 20:53 PT 開窗（23:53 ET–11-28 03:53 ET
+ ，UTC 11-28 04:53–08:53，台北 11-28 12:53–16:53）。官方另列
+ 備份機會 11-28 08:39 a.m. PT（依官網原文）。\n核對（2026-11
+ -25）：SpaceX 官網窗口不變，仍為 11-28 20:39 PT 開窗、4 小
+ 時（台北 11-29 12:39–16:39），備份 11-29 18:26 PT。\n可信度
+ ：確定（已發射，官方確認）。\n參考來源：\nhttps://www.s
+ pacex.com/launches/ussf380\nhttps://www.vandenberg.spaceforce.mil/News/Art
+ icle/4660736/vsfb-launches-80th-launch-of-2026/\nhttps://www.space.com/spa
+ ce-exploration/launches-spacecraft/spacex-launches-classified-space-force-
+ mission-on-2nd-leg-of-spaceflight-doubleheader-video\nhttps://nextspacefli
+ ght.com/launches/details/8336/\nhttps://www.spacex.com/launches/Launches\n
+ https://nextliftoff.com/launch/ussf-380-b0d27def\nhttps://spaceflightnow.c
+ om/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forc
+ es-data-network/\nhttps://santabarbaratimes.com/news/ussf-380-launch-delay
+ ed-sunday-evening-window-vandenberg/\nhttps://www.edhat.com/news/vandenber
+ g-space-force-base-spacex-falcon-9-ussf-380-launch/\nhttps://ll.thespacede
+ vs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/\n最後核對
+ ：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SLC-4E\, Vandenberg SFB\, California
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.spacex.com/launches/ussf380
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [官方] Falcon 9 Cygnus XL NG-25（卡納維爾角）（
+ 已發射）
+DTSTART:20261129T154723Z
+DTEND:20261129T161723Z
+DTSTAMP:20261201T003000Z
+UID:cygnus-ng-25-2026@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Northrop Grumman Cygnus NG-25 國際太空站貨運補給任
+ 務，由 Falcon 9 自佛羅里達 SLC-40 發射。一級計畫降落 LZ-4
+ 0。此時刻來自 Next Spaceflight／Launch Library 彙整，SpaceX 官
+ 網「即將發射」列表（核對當日）尚未列出本任務。\n已
+ 發射（2026-11-30 核對）：Falcon 9 於 2026-11-29 10:47 EST（UTC 15
+ :47:23，台北 11-29 23:47）準時自 SLC-40 升空；一級 B1096 第 9
+  次飛行，約 7.5 分鐘後成功降落 LZ-40；Cygnus XL（S.S. James 
+ "Jim" A. Lovell，約 11\,000 磅貨物）約 14 分 39 秒後分離，太
+ 陽能板已展開。NASA：預計 12-01 02:35 EST（UTC 07:35，台北 12
+ -01 15:35）由 Jessica Watkins 與 Luke Delaney 以 Canadarm2 捕獲並
+ 停靠 Unity 艙對地埠，留站至 2027 年 5 月。日曆時段由原 
+ 20 分鐘窗口（台北 23:40–00:00）改為實際升空起 30 分鐘
+ 。本事件將於約 7 天後移除。\n更新（2026-11-21 核對）：S
+ paceX 官網已正式列出本任務（Cygnus XL），目標 2026-11-29（
+ 週日）10:50 ET（UTC 15:50，台北 11-29 23:50）；備份機會 11-30
+  10:24 ET（UTC 15:24，台北 11-30 23:24）。前一版為媒體彙整 U
+ TC 15:47（台北 23:47），故來源標籤由 [媒體] 改為 [官方]
+ 。\n更新（2026-11-23 核對）：SpaceX 官網現列出發射窗口 20
+ 26-11-29 10:40–11:00 ET（UTC 15:40–16:00，台北 11-29 23:40–11-30
+  00:00），目標升空仍為 10:50 ET（台北 23:50）；備份 11-30 1
+ 0:24 ET。NASA 11-18 公告則寫 NET 10:47 EST（UTC 15:47，台北 23:47
+ ），預計 12-01 02:35 EST（UTC 07:35，台北 12-01 15:35）由 Canada
+ rm2 捕獲，NASA 另於 11-23 舉行發射前電話記者會。一級為
+ 第 9 次飛行，降落 LZ-40。日曆時段由前一版「UTC 15:50 起 
+ 1 小時」改為官方 20 分鐘窗口。\n更新（2026-11-25 核對）
+ ：SpaceX 官網目標升空時刻由 10:50 ET 改為 10:47 ET（UTC 15:47
+ ，台北 11-29 23:47），與 NASA 公告一致；窗口 10:40–11:00 ET
+ （台北 23:40–00:00）與備份 11-30 10:24 ET 不變，故日曆時
+ 段不變。NASASpaceflight 11-23 報導發射前記者會：Cygnus XL 命
+ 名為 S.S. James "Jim" A. Lovell，載約 11\,000 磅貨物，12-01 由 J
+ essica Watkins 與 Luke Delaney 以 Canadarm2 捕獲並停靠 Unity 艙；
+ 一級 B1096 第 9 次飛行、降落 LZ-40；Northrop Grumman 另宣布
+ 再加購第 6 次 Falcon 9 發射 Cygnus（Antares 330 尚未就緒）。
+ \n補充（2026-11-28 核對）：NASA 11-27 部落格：太空站任務
+ 管理團隊 11-27（週五）評估後同意繼續發射準備；目標
+ 仍為 11-29 10:47 EST（台北 23:47），初步氣象預報 60% 適合
+ 發射，主要顧慮為厚雲層規則；下一個機會 11-30 10:24 EST
+ （台北 23:24）。SpaceX 預計 11-28 將 Falcon 9 推上發射台。
+ 日曆時段不變。\n可信度：確定（已發射，官方確認）。
+ \n參考來源：\nhttps://www.spacex.com/launches/ng25\nhttps://www.nasa.
+ gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/
+ \nhttps://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft
+ -launches-atop-falcon-9-rocket-to-resupply-crew/\nhttps://www.nasa.gov/blo
+ gs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth
+ -toward-station/\nhttps://www.space.com/space-exploration/launches-spacecr
+ aft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25\nhttps://s
+ pacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/
+ \nhttps://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-o
+ n-track-for-sunday-space-station-cargo-launch/\nhttps://www.nasaspacefligh
+ t.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/\nhttps://www.nasa.go
+ v/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prela
+ unch/\nhttps://nextliftoff.com/launch/cygnus-crs-2-ng-25-d74afbc7\nhttps:/
+ /nextspaceflight.com/launches/details/7076/\n最後核對：2026-12-01（A
+ sia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.spacex.com/launches/ng25
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 NROL-195（范登堡，NET 2026年12月
+ ）
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261201T003000Z
+UID:nrol-195-2026-11@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:國家偵察局 NROL-195 任務，Falcon 9 自范登堡發射
+ 。尚無精確時刻。\n更新（2026-11-21 核對）：Launch Library
+ ／NextLiftoff 於 2026-11-20 把本任務由 NET 2026 年 11 月改為 NE
+ T 2026 年 12 月；日曆日期由 11-30 移到 12-31，僅表示「不
+ 早於 12 月、日期未定」，實際可能更晚。\n可信度：預
+ 計。\n參考來源：\nhttps://api.nextspaceflight.com/launches/agency/u
+ pcoming/1/?search=\nhttps://nextspaceflight.com/launches/?search=SpaceX\nh
+ ttps://nextliftoff.com/launch/nrol-195-56ca6058\n最後核對：2026-12-01
+ （Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SLC-4E\, Vandenberg SFB\, California
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://api.nextspaceflight.com/launches/agency/upcoming/1/?search=
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [官方] Falcon 9 OneWeb #21（范登堡）
+DTSTART:20261207T155000Z
+DTEND:20261207T162000Z
+DTSTAMP:20261205T003000Z
+UID:oneweb-21-2026-11@spacex-timeline
+SEQUENCE:2
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Eutelsat OneWeb 第 21 次組網任務，Falcon 9 自范登堡
+  SLC-4E 發射 32 枚 OneWeb 衛星至極地軌道，一級計畫返回陸
+ 上 Landing Zone 4。\n改期（2026-12-01 核對，由月份估算改為
+ 精確窗口）：Launch Library 於 2026-11-30 依 FAA 飛航公告（NOT
+ AM）改為 NET 2026-12-06，隨後更新窗口為 15:44–16:48 UTC（12-
+ 06 07:44–08:48 PST，台北 12-06 23:44–12-07 00:48），狀態「待
+ 確認（TBC）」；Next Spaceflight 亦列 12-06 15:44 UTC。SpaceX 官
+ 網核對時尚未列出本任務。前一版：NET 2026 年 12 月，日
+ 曆放在 12-31 全日（月份估算）。\n更新（2026-11-21 核對）
+ ：Launch Library／NextLiftoff 於 2026-11-20 把本任務由 NET 2026 
+ 年 11 月改為 NET 2026 年 12 月；日曆日期由 11-30 移到 12-31
+ ，僅為月份估算。\n官方公布（2026-12-04 核對）：SpaceX 官
+ 網已上架任務頁，目標 2026-12-06（週日）07:54 PT（UTC 15:54
+ ，台北 12-06 23:54）發射，為瞬時窗口；備份機會 12-07（
+ 週一）07:50 PT（UTC 15:50，台北 12-07 23:50）。一級為第 9 次
+ 飛行（曾發射 GPS III-8、USSF-432 與 6 次 Starlink），降落范
+ 登堡 Landing Zone 4。Launch Library 12-03 改為 Go。日曆時段由
+ 追蹤網站的 15:44–16:48 UTC（台北 23:44–00:48）改為官方 15
+ :54 起 30 分鐘（台北 12-06 23:54–12-07 00:24），來源標籤由 
+ [媒體] 改為 [官方]。\n改期（2026-12-05 核對，延後 23 小時
+  56 分）：SpaceX 於 12-04 20:15 UTC 改用原備份機會，官方任
+ 務頁現為 2026-12-07（週一）07:50 PT 發射（10:50 ET，UTC 15:50
+ ，台北 12-07 23:50），瞬時窗口；未說明原因（同日同發
+ 射台 SLC-4E 的 NROL-132 改到 12-05）。一級 B1095 第 9 次飛行
+ ，降落 LZ-4；本任務為 Eutelsat 首批 32 顆第二代 OneWeb 衛
+ 星（Airbus 製造）。Launch Library 仍為 Go。前一版：12-06 07:5
+ 4 PT（台北 12-06 23:54）。\n可信度：確定（官方已公布發
+ 射時刻，實際升空時刻仍可能滑移）。\n參考來源：\nhttp
+ s://www.spacex.com/launches/oneweblaunch21\nhttps://nextspaceflight.com/la
+ unches/details/8211/\nhttps://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea
+ 4a-423f-81b6-6b0fbe7cc17c/\nhttps://spacerightnow.com/launches/falcon-9-bl
+ ock-5-oneweb-21\nhttps://api.nextspaceflight.com/launches/agency/upcoming/
+ 1/?search=\nhttps://nextliftoff.com/launch/oneweb-21-b0dc988c\nhttps://ll.
+ thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/\nhtt
+ ps://www.ispreview.co.uk/index.php/2026/12/eutelsat-set-to-launch-first-ba
+ tch-of-32-next-gen-oneweb-broadband-satellites.html\n最後核對：2026-1
+ 2-05（Asia/Taipei）
+LAST-MODIFIED:20261205T003000Z
+LOCATION:SLC-4E\, Vandenberg SFB\, California
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.spacex.com/launches/oneweblaunch21
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [官方] Falcon 9 MDA CHORUS（卡納維爾角 SLC-40）（
+ 已發射）
+DTSTART:20261204T125500Z
+DTEND:20261204T132500Z
+DTSTAMP:20261205T003000Z
+UID:chorus-2026-12@spacex-timeline
+SEQUENCE:1
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:MDA Space 的 CHORUS 地球觀測衛星任務，Falcon 9 自
+ 卡納維爾角 SLC-40 發射，一級降落陸上 Landing Zone。\n改期
+ （2026-11-26 核對，官方公布窗口）：SpaceX 官網發射列表
+ 列出 2026-12-04 07:55–08:24 ET（UTC 12:55–13:24，台北 12-04 20:5
+ 5–21:24）；Launch Library 2026-11-25 同步改為 Go、NET 12-04 12:55
+  UTC。日曆由原本「NET 12 月」的 12-15 全日估算，改為實
+ 際發射窗口，來源標籤由 [媒體] 改為 [官方]。\n補充（20
+ 26-11-28 核對）：SpaceX 官網任務頁窗口不變（12-04 07:55 ET 
+ 開窗、29 分鐘），並列出備份機會 2026-12-05（週六）同一
+ 窗口（台北 12-05 20:55–21:24）；一級為第 15 次飛行，降
+ 落 LZ-40。\n補充（2026-11-30 核對）：官方任務頁窗口與備
+ 份不變（12-04 07:55 ET，台北 20:55；備份 12-05），並新增說
+ 明本任務另搭載 ICEYE 的 ICEYE-1、ICEYE-2 與 SEOPS 安排的 Rose
+ 。Launch Photography 發射觀看指南亦列 12-04 07:55–08:24 EST、
+ 一級約 8 分鐘後返回卡納維爾角。\n前一版：Next Spacefligh
+ t 列為 NET 2026 年 12 月，日曆放在 12-15 全日（估算）。\n
+ 核對（2026-12-04）：官方任務頁窗口不變（12-04 07:55 ET 開
+ 窗、29 分鐘，台北 12-04 20:55–21:24；備份 12-05 同窗口）
+ ；Launch Library 仍為 Go。\n已發射（2026-12-05 核對）：Falcon 
+ 9 於 2026-12-04 07:55 EST（UTC 12:55，台北 12-04 20:55）準時自 SL
+ C-40 升空。一級 B1090 第 15 次飛行，約 7.5 分鐘後降落 LZ-4
+ 0（該場第 10 次降落）。二級約 51 分鐘後部署 MDA CHORUS C 
+ 波段衛星、約 5 分鐘後部署 Rose，第三次點火後約 2 小時
+ 部署 ICEYE 提供的 X 波段 CHORUS 衛星與 ICEYE-1、ICEYE-2，共 5
+  顆。MDA Space 確認兩顆主衛星已分離並建立首次聯繫，進
+ 入在軌測試，預計 2027 年開始商業營運。日曆時段由 29 
+ 分鐘窗口（台北 20:55–21:24）改為實際升空起 30 分鐘。
+ 本事件將於約 7 天後移除。\n可信度：確定（已發射，官
+ 方確認）。\n參考來源：\nhttps://www.spacex.com/launches/\nhttps:
+ //www.spacex.com/launches/mdachorus\nhttps://ll.thespacedevs.com/2.3.0/lau
+ nches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/\nhttps://www.launchphotography
+ .com/Launch_Viewing_Guide.html\nhttps://api.nextspaceflight.com/launches/a
+ gency/upcoming/1/?search=\nhttps://mda.space/article/mda-space-successfull
+ y-launches-satellites-for-mda-chorus-constellation\nhttps://spaceflightnow
+ .com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cap
+ e-canaveral/\nhttps://x.com/mda_space/status/2128921261606858870\nhttps://
+ x.com/SpaceX/status/2128885257378099676\n最後核對：2026-12-05（Asia/
+ Taipei）
+LAST-MODIFIED:20261205T003000Z
+LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.spacex.com/launches/mdachorus
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 Globalstar 2-R Mission 2（卡納維爾
+ 角，NET 2026年12月）
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261201T003000Z
+UID:globalstar-2r-m2-2026-12@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Globalstar 第二代補充衛星（2-R）第二次發射，Fal
+ con 9 自卡納維爾角發射。Next Spaceflight 列為 NET 2026 年 12 
+ 月。日曆日期 12-15 為月份估算。\n可信度：預計。\n參考
+ 來源：\nhttps://api.nextspaceflight.com/launches/agency/upcoming/1/?sea
+ rch=\n最後核對：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://api.nextspaceflight.com/launches/agency/upcoming/1/?search=
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 Amazon Leo LF-04（卡納維爾角，NET 
+ 2026年12月）
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261201T003000Z
+UID:amazon-leo-lf-04-2026-12@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Amazon Leo（原 Project Kuiper）衛星組網任務 LF-04，
+ 由 Falcon 9 自卡納維爾角 SLC-40 發射。\n時程（2026-11-26 首
+ 次列入）：Launch Library／NextLiftoff 於 2026-11-24 更新為 NET 2
+ 026 年 12 月（月份精度，狀態 TBD）；Next Spaceflight 亦列 NE
+ T 2026 年 12 月。尚無精確時刻，日曆日期 12-31 僅為月份
+ 估算，不是發射日。Ars Technica 2026-11 報導 Amazon 因 ULA 交
+ 付不足而加重使用 Falcon 9 與 Ariane 6。\n核對（2026-11-30）
+ ：Launch Photography 發射觀看指南仍寫「12 月 TBA」，並列出
+ 下一批 Amazon Leo（LF-05）為 2027 年 1 月 TBA（另列為獨立事
+ 件）。日曆日期不變。\n可信度：預計。\n參考來源：\nht
+ tps://nextliftoff.com/launch/amazon-leo-lf-04-9b9db235\nhttps://www.launch
+ photography.com/Launch_Viewing_Guide.html\nhttps://www.nextspaceflight.com
+ /launches/details/8149/\nhttps://ll.thespacedevs.com/2.3.0/launches/9b9db2
+ 35-8ffb-4569-b09b-0e852ad231a0/\nhttps://arstechnica.com/space/2026/11/ama
+ zon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/\n最後
+ 核對：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://nextliftoff.com/launch/amazon-leo-lf-04-9b9db235
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 Amazon Leo LF-05（卡納維爾角，NET 
+ 2027年1月）
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261201T003000Z
+UID:amazon-leo-lf-05-2027-01@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Amazon Leo（原 Project Kuiper）衛星組網任務 LF-05，
+ 由 Falcon 9 發射（Amazon 2026-06 加購 10 次 Falcon 9 發射之一
+ ）。接續 LF-04（NET 2026 年 12 月）。\n時程（2026-11-30 首次
+ 列入）：Launch Library 於 2026-11-29 更新為 NET 2027 年 1 月（
+ 月份精度，狀態 TBD），依據 Launch Photography 發射觀看指
+ 南「Upcoming launches include more Amazon Leo internet satellites on Jan
+ uary TBA」。尚無精確日期與時刻，日曆日期 2027-01-31 僅為
+ 月份估算，不是發射日。\n可信度：預計（追蹤／媒體來
+ 源，官方未公布）。\n參考來源：\nhttps://ll.thespacedevs.com/
+ 2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/\nhttps://www.launchph
+ otography.com/Launch_Viewing_Guide.html\nhttps://spacenews.com/amazon-buys
+ -10-more-falcon-9-launches/\n最後核對：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:Cape Canaveral\, Florida（媒體彙整）
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f3
+ 50a2b89ee/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Starship Ship 43 靜態點火（Starbase Massey's
+ ）（已完成：單引擎＋6 引擎 60 秒）
+DTSTART:20261205T181400Z
+DTEND:20261205T191400Z
+DTSTAMP:20261206T003000Z
+UID:ship43-static-fire-2026-12@spacex-timeline
+SEQUENCE:4
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:媒體與追蹤來源認為，預備擔任 Flight 16 的 Ship 
+ 43 預計於 2026 年 12 月中在 Starbase 進行靜態點火，之後才
+ 可能運往佛羅里達。這不是發射，而是為首次 LC-39A Starsh
+ ip 發射做準備的地面測試。日曆日期為「12 月中」估算
+ 。\n補充（2026-11-25 核對）：NASASpaceflight 2026-11-20 報導，S
+ hip 43 仍預計 12 月中具備靜態點火條件、1 月可飛；Visit S
+ tarbase 追蹤頁亦寫 Ship 43 11 月初開始裝引擎、尚未點火，
+ 地面點火仍約在 12 月中。另據 NSF，Flight 16 可能改在 Star
+ base 發射，若如此 Ship 43 不需再運往佛羅里達。日曆日期
+ 不變。\n補充（2026-11-28 核對）：NASASpaceflight 11-26 Starship 
+ 更新（經 Starship Desk 彙整）：Ship 43 仍在 Mega Bay 2 安裝引
+ 擎，為 Flight 16／17 做準備，尚未點火；SpaceX 未公布。日
+ 曆日期不變。\n補充（2026-12-02 核對）：Starship Desk 12-01 
+ 彙整 NASASpaceflight 建造時程分析，推估 Ship 43（10-21～25 
+ 間完成低溫耐壓測試）約 12-11 前後可推出進行引擎測試
+ （NSF 推估，非 SpaceX 日期）；與「12 月中靜態點火」一
+ 致，日曆日期不變。另 FAA CADENA 11-19、11-25 簡報已不再列
+ 出原訂 12-10 的 Flight 16。\n補充（2026-12-04 核對）：FAA CADE
+ NA 12-03 簡報把 Flight 16 列為 NET 12-16，NASASpaceflight 確認將
+ 使用 Ship 43；若要趕上，Ship 43 須在此之前完成靜態點火
+ 。NSF 12-03 Starship Update 稱 B23 與 S43 仍在測試，Flight 16 可
+ 能滑到 2027 年初。尚無 Ship 43 推出或點火的報導，日曆
+ 日期（12 月中估算）不變。\n改期（2026-12-05 核對，提前
+ ）：Ship 43 已於 12-04（美國中部時間）夜間推出至 Massey's
+  測試場，比前幾艘船早幾天就緒。NASASpaceflight 12-04 報導
+ ：SpaceX 將在「未來幾天」對 Ship 43 進行兩次靜態點火—
+ —單引擎（可能模擬離軌點火）與 6 具引擎 60 秒點火，
+ 之後推回 Mega Bay 2 做最後檢查並裝載 V3 Starlink。NSF 12-04 2
+ 1:10 UTC 在 X 稱 Ship 43 正在 Massey's 進行靜態點火測試；截
+ 至核對時尚無點火完成的確認。日曆由 12-15（12 月中估
+ 算）改為 12-05～12-07（「未來幾天」估算，非官方日期）
+ 。\n已完成（2026-12-06 核對）：Ship 43 於 2026-12-05 在 Massey'
+ s 完成兩次靜態點火：先是模擬離軌點火的單引擎測試（
+ Elon Musk 12-05 03:26 UTC 在 X 貼出影片「Testing Starship deorbit bu
+ rn」），隨後於 12-05 18:14 UTC（台北 12-06 02:14）完成 6 具 R
+ aptor 約 60 秒的全時長點火。下一步為推回 Mega Bay 2 做最
+ 後檢查並裝載 V3 Starlink；Flight 16 仍待 Booster 23 靜態點火
+ 與 FAA 執照修改。日曆由 12-05～12-07 估算區間改為 6 引擎
+ 點火時刻起 1 小時。本事件將於約 7 天後移除。\n可信度
+ ：確定（已完成；Elon X 與多個追蹤來源確認，SpaceX 未發
+ 新聞稿）。\n參考來源：\nhttps://www.starbaseevents.com/flights/1
+ 6\nhttps://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/
+ \nhttps://www.nasaspaceflight.com/2026/11/ship-42-catch-future/\nhttps://v
+ isit-starbase.com/launch\nhttps://starshipdesk.com/week/2026-W48/\nhttps:/
+ /starshipdesk.com/flights/F16/\nhttps://x.com/NASASpaceflight/status/21285
+ 11630166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://www.n
+ asaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/\nhttps://x.
+ com/NASASpaceflight/status/2128960149943615834\nhttps://x.com/NASASpacefli
+ ght/status/2128826592583651387\nhttps://starshipdesk.com/week/2026-W49/\nh
+ ttps://x.com/elonmusk/status/2129054886444621999\nhttps://nextspaceflight.
+ com/starship/hardware/84/?testId=418\nhttps://starshipdesk.com/v/S43/\nhtt
+ ps://www.spacexfrance.com/ship-43-static-fire-six-moteurs-starship-16/\n
+ 最後核對：2026-12-06（Asia/Taipei）
+LAST-MODIFIED:20261206T003000Z
+LOCATION:Starbase\, Texas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24
+ -ksc/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Starship Flight 16（Starbase Pad 2，FAA 規劃 N
+ ET 2026-12-16，官方未宣布）
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261206T003000Z
+UID:starship-flight-16@spacex-timeline
+SEQUENCE:3
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Starship 第 16 次飛行。SpaceX 官網截至 2026-11-15 尚
+ 未公布 Flight 16 日期或載具。媒體普遍認為此行計畫成為
+  Starship 首次自甘迺迪太空中心 LC-39A 發射，載具可能為 B
+ ooster 23 與 Ship 43，並可能部署 Starlink。\n時程說明：10 月
+ 曾有 FAA 空域規劃投影片列出 2026-12-10；NASASpaceflight 與 St
+ arbase Events 在 11 月指出，因 Ship 43 靜態點火要到 12 月中
+ ，再運往佛羅里達並完成台架啟用，2027 年初更為可能。
+ 日曆日期 2027-01-31 僅為「2027 年初」估算，不是官方發射
+ 日。\n補充（2026-11-21 核對）：Ars Technica 2026-11-20 報導，S
+ paceX 計畫在「明年年初」啟用甘迺迪太空中心的第二個 S
+ tarship 發射場，與「2027 年初」估算一致；官方仍未公布 
+ Flight 16 日期。日曆日期不變。\n重要更新（2026-11-25 核對
+ ，發射場可能改變）：NASASpaceflight 2026-11-20 報導，因 Flig
+ ht 15 的 Booster 22 未能被塔架捕獲（自動轉往外海濺落並
+ 終止），SpaceX 可能改用 Booster 23 與 Ship 43 自 Starbase 執行
+  Flight 16，以先證明助推器捕獲並再次捕獲飛船；如此 LC-
+ 39A 首飛將延到至少 2027 年 2 月，改由 Booster 24／Ship 44 擔
+ 任。NSF 指出 Booster 23 預計 11 月底或 12 月初在 Pad 2 靜態
+ 點火、聖誕節前可飛，Ship 43 則 12 月中靜態點火、1 月可
+ 飛。Starship Desk 追蹤頁（11-23）彙整：FCC 申請 2050-EX-ST-202
+ 6 把 Flight 16 列在 Starbase\, Texas（授權期 2026-11-25 至 2027-05
+ -25，這不是發射日）；追蹤紀錄 NET 仍為 10 月空域公告
+ 的 2026-12-10；TrackingTheSB 稱年底前仍有機會再飛一次。Spac
+ eX 與 Elon 均未公布發射場。因 Ship 43 預計 1 月才可飛，
+ 日曆日期 2027-01-31 暫不變（僅為估算），標題與地點改
+ 為 Starbase Pad 2（未證實）。\n補充（2026-11-28 核對）：Star
+ ship Desk 彙整 FAA 空管 CADENA 規劃會議簡報：11-25（及 11-19
+ ）簡報的「近期重點任務」已不再列出 Flight 16（Starlink 3
+ 0-1）的 12-10（10-08 至 11-05 簡報均有列），未說明原因也
+ 無新日期，與日曆採用的 2027 年初估算一致。NSF 11-26：Sh
+ ip 43 仍在 Mega Bay 2 裝引擎。日曆日期不變。\n背景：Flight
+  15 已於 2026-11-13 自 Starbase Pad 2 升空，並於 11-14 完成飛
+ 船回收相關操作。\n改期（2026-12-04 核對）：FAA 空管 ATO S
+ pace Operations（AJR-1800）在 2026-12-03 15:00 UTC CADENA 規劃會議
+ 簡報的「Upcoming High-Profile Missions」重新列入「SpaceX Starshi
+ p FLT 16 NET 12/16」（11-19、11-25 簡報曾移除，原列 12-10）；
+ Launch Library 同日新增 Starlink Group 31-3（Flight 16）自 Starbase
+  Pad 2 發射、NET 2026 年 12 月。NASASpaceflight 12-03 在 X 表示 F
+ light 16 為 NET 12-16、使用 Booster 23 與 Ship 43，Booster 23 可望
+ 數日內推往 Pad 2 靜態點火；但 NSF 同日 Starship Update 影片
+ 也提醒，因 B23／S43 仍在測試、Pad 2 筷子臂穩定桿維修須
+ 先完成，Flight 16 仍可能滑到 2027 年初。另有美國海岸防
+ 衛隊航行公告（LNM）列 12-16 22:17 UTC–12-17 01:44 UTC 太平洋
+  Starship 再入區（台北 12-17 06:17–09:44），追蹤者解讀為 F
+ light 16（公告內任務名稱誤植）。日曆由 2027-01-31（「2027
+  年初」估算）改為 2026-12-16 全日（美國當地 NET 日期；
+ 若當天發射，台北時間多半已是 12-17 清晨）。SpaceX 與 El
+ on 均未宣布日期。\n補充（2026-12-05 核對）：NASASpaceflight 
+ 12-04 報導，Ship 43 已推出至 Massey's、未來幾天內進行單引
+ 擎與 6 引擎靜態點火，Booster 23 靜態點火排在下週；CADENA
+  簡報的 NET 仍為 12-16，但 SpaceX 仍須完成兩具載具點火、
+ 最後檢查與 FAA 發射許可修改（若軌道與任務剖面與 Fligh
+ t 15 相同，可能只是替換任務名稱）。SpaceX 與 Elon 仍未
+ 宣布日期，日曆日期 12-16 不變。\n補充（2026-12-06 核對）
+ ：Ship 43 已於 12-05 完成單引擎與 6 引擎靜態點火；Booster 
+ 23 預計下週（12-07 當週）在 Pad 2 進行 33 引擎約 15 秒靜
+ 態點火，之後仍需 FAA 執照修改。Starship Desk 12-05 自估最
+ 佳 12-20、一般 2027-01-01（非 SpaceX 日期）。日曆日期（NET 
+ 12-16）不變。\n可信度：預計（FAA 規劃投影片的 NET 日期
+ 與追蹤來源，非 SpaceX 官方發射日，仍可能延至 2027 年初
+ ）。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/ship-42-c
+ atch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://www.starbasee
+ vents.com/flights/16\nhttps://www.nasaspaceflight.com/2026/10/spacex-fligh
+ t-15-16-milestones/\nhttps://thespaceroad.com/articles/when-is-starship-fl
+ ight-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps://www.spacex.com/
+ launches/starship-flight-15/\nhttps://arstechnica.com/space/2026/11/nasas-
+ new-moon-plan-is-taking-shape-but-some-big-questions-remain/\nhttps://comp
+ ass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72ef19-7
+ 9ff-4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/status/212851090945
+ 8899321\nhttps://x.com/NASASpaceflight/status/2128511630166327534\nhttps:/
+ /www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespacedevs.com/2.3.0/la
+ unches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://teslanorth.com/2026/
+ 12/03/starship-flight-16-december-16-target/\nhttps://www.nasaspaceflight.
+ com/2026/12/ship-43-static-fire-booster-24-ksc/\nhttps://spacewiredaily.co
+ m/article/2026-12-05-ship-43-set-for-static-fire-as-booster-2/\n最後核
+ 對：2026-12-06（Asia/Taipei）
+LAST-MODIFIED:20261206T003000Z
+LOCATION:Starbase Pad 2\, Texas（媒體報導，未證實；原規劃 LC-
+ 39A）
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://starshipdesk.com/flights/F16/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon Heavy Griffin Mission One（NET 2027-01-06
+ ）
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261201T003000Z
+UID:griffin-mission-one-2027@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Astrobotic Griffin 月球著陸器（NASA CLPS）由 Falcon He
+ avy 自 LC-39A 發射，進入地月轉移軌道。Next Spaceflight 註記
+ 此任務預計嘗試自 2019 年 STP-2 以來首次回收 Falcon Heavy 
+ 核心級。原規劃的 VIPER 已取消，改為搭載 Astrolab FLIP 等
+ 載荷。\n目標：不早於 2027-01-06（NET）。日曆日期即此 NET
+  日，實際可能延後。\n可信度：預計。\n參考來源：\nhttp
+ s://www.nextspaceflight.com/launches/details/6759/\n最後核對：2026-12
+ -01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:LC-39A\, Kennedy Space Center\, Florida
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.nextspaceflight.com/launches/details/6759/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Crew Dragon Axiom Mission 5（Ax-5，NET 2027年1
+ 月）
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DTSTAMP:20261201T003000Z
+UID:axiom-ax-5-2027-01@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Axiom Space 第五次私人載人任務，Crew Dragon／Falcon
+  9 自卡納維爾角飛往國際太空站。NASA 已選定 Axiom 執行
+ 第五次私人太空人任務；Next Spaceflight 列為 NET 2027 年 1 
+ 月，精確日期視太空站交通而定。日曆日期 01-15 為「1 
+ 月」估算。\n可信度：預計。\n參考來源：\nhttps://www.nexts
+ paceflight.com/launches/details/8159/\nhttps://www.nasa.gov/news-release/n
+ asa-selects-axiom-space-for-fifth-private-mission-to-space-station/\n最
+ 後核對：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.nextspaceflight.com/launches/details/8159/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 發射 Vast Haven-1 商業太空站（目
+ 標 2027 年年初／第一季）
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20261201T003000Z
+UID:haven-1-2027-q1@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Vast 的 Haven-1 計畫成為首座商業太空站，由 Space
+ X Falcon 9 發射（無人），再以 Crew Dragon 運送四人乘組。Va
+ st 官網寫「targeted to launch in 2027」。2026-09-18 Aviation Week 
+ 引述執行長 Max Haot，稱時程仍為 2027 年第一季／年初。
+ 日曆日期 02-15 為「年初／Q1」估算。\n可信度：預計。\n
+ 參考來源：\nhttps://www.vastspace.com/haven-1\nhttps://aviationweek.c
+ om/space/space-exploration/vast-maintains-early-2027-haven-1-launch\n最
+ 後核對：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:Cape Canaveral\, Florida（媒體彙整）
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.vastspace.com/haven-1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [官方] Starship 上層級（飛船）首次再飛（目
+ 標 2027 年年初）
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20261201T003000Z
+UID:starship-ship-reflight-2027@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:SpaceX 總裁 Gwynne Shotwell 在 2026-10-20 財報電話會
+ 表示，公司將在「明年年初」（early 2027）嘗試讓一枚已
+ 飛過的 Starship 上層級再飛。這是完全重複使用的關鍵步
+ 驟。日曆日期 02-15 為「年初」估算，官方未給精確日。
+ \n補充（Elon X，2026-11-15 UTC）：Elon 檢查 Flight 15 回收的 Sh
+ ip 42 後表示，隔熱罩與引擎狀況良好，Ship 42「大概只需
+ 幾週翻修就能再飛」，但要達成「立即再使用」仍需許
+ 多小修正。這是說法，非排定日期；日曆日期不變。\n更
+ 新（2026-11-18 TomorrowX Summit 視訊發言，Elon 11-19 於 X 轉貼
+ ）：Elon 改口表示 Ship 42 因具歷史意義「大概不冒險再飛
+ ，而是留作公開展示」；他強調接住飛船是「拼圖的最
+ 後一塊」，證明 Starship 兩級都能回收再用，完全重複使
+ 用可讓進入太空成本降約 100 倍。因此首次飛船再飛將需
+ 另一艘回收的飛船；展示地點與時間未公布。Shotwell 的
+ 「2027 年初」目標未見官方更改，日曆日期暫不變。\n補
+ 充（2026-11-22 核對）：Space.com 2026-11-21 報導引述同一場 To
+ morrowX 發言，確認 Ship 42 將退役供公開展示（地點未說明
+ ，最可能在 Starbase）；Elon 並重申 2030 年約每年 10\,000 次
+  Starship 發射的長期目標。首次飛船再飛日期仍未公布，
+ 日曆日期不變。\n可信度：預計（公司高層公開目標，非
+ 正式發射時間表）。\n參考來源：\nhttps://arstechnica.com/spac
+ e/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2
+ 027/\nhttps://x.com/elonmusk/status/2122092374016806969\nhttps://x.com/elo
+ nmusk/status/2123220899264679988\nhttps://starlust.org/musk-says-spacex-wi
+ ll-likely-put-starships-historic-flight-15-upper-stage-on-public-display/
+ \nhttps://www.spacexfrance.com/ship-42-exposition/\nhttps://www.space.com/
+ space-exploration/launches-spacecraft/spacex-will-retire-1st-starship-uppe
+ r-stage-ever-caught-by-chopsticks-elon-musk-says\n最後核對：2026-12-0
+ 1（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:SpaceX（發射場待公布）
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-wee
+ kly-starship-launches-by-early-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Falcon 9 Intuitive Machines IM-3（Nova-C，NET 20
+ 27 第一季）
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20261201T003000Z
+UID:im-3-2027-q1@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261201T003000Z
+DESCRIPTION:Intuitive Machines 第三次 Nova-C 月球著陸任務（IM-3
+ ），由 Falcon 9 發射。Next Spaceflight 列為 NET 2027 年第一季
+ 。日曆日期 03-01 為季度估算，並非鎖定發射日。\n可信
+ 度：預計。\n參考來源：\nhttps://www.nextspaceflight.com/launches
+ /details/6826/\n最後核對：2026-12-01（Asia/Taipei）
+LAST-MODIFIED:20261201T003000Z
+LOCATION:Florida（媒體彙整）
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.nextspaceflight.com/launches/details/6826/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] Crew Dragon Crew-14（NET 2027年3月）
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 DTSTAMP:20261201T003000Z
