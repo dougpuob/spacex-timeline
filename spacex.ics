@@ -1399,9 +1399,9 @@ SUMMARY:[SPCX] [Elon X] SpaceX 公司股份轉入美國兒童 Trump Accoun
  ts（每戶 1 股，Elon：2026 年 12 月轉移）
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261201T003000Z
+DTSTAMP:20261207T003000Z
 UID:spacex-trump-accounts-share-2026-12@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1422,17 +1422,23 @@ DESCRIPTION:SpaceX 2026-11-25（美東）投資人公告：承諾向每一
  」（Elon 說法，未給確切日期），不是官方轉移日。Elon 
  個人配捐另列為 2027 年 6 月事件。\n可信度：Elon 說法（
  捐股承諾為官方公告；12 月轉移時間僅 Elon 在 X 表示）
- 。\n參考來源：\nhttps://x.com/elonmusk/status/2125832205301878841\nh
- ttps://x.com/elonmusk/status/2125797463047258119\nhttps://x.com/elonmusk/s
- tatus/2126064597039997254\nhttps://x.com/SpaceX/status/2125671356339499494
- \nhttps://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-
- the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx\nhttps://www
- .axios.com/2026/11/26/musk-spacex-shares-trump-accounts\nhttps://www.cnbc.
- com/2026/11/25/spacex-musk-trump-account-stock.html\nhttps://www.cnbc.com/
- 2026/11/27/spacex-shares-musk-donations.html\nhttps://indianexpress.com/ar
- ticle/world/us-news/elon-musk-2-spacex-shares-every-us-child-trump-account
- -dateline-10979085/\n最後核對：2026-12-01（Asia/Taipei）
-LAST-MODIFIED:20261201T003000Z
+ 。\n補充（2026-12-07 核對）：Elon X（台北 12-07 06:36）：「
+ 希望大約一週內就能發出第一批 SpaceX 股份」，並提醒家
+ 長認領孩子的帳戶；他個人那一股則待明年 6 月禁售期
+ 結束後發出。依此推估首批約在 12-13～12-14 前後，日曆
+ 日期 12-15（12 月估算）暫不變。\n參考來源：\nhttps://x.com
+ /elonmusk/status/2125832205301878841\nhttps://x.com/elonmusk/status/212579
+ 7463047258119\nhttps://x.com/elonmusk/status/2126064597039997254\nhttps://
+ x.com/SpaceX/status/2125671356339499494\nhttps://ir.spacex.com/updates/rel
+ eases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-20
+ 26-r_LYQ5cH94/default.aspx\nhttps://www.axios.com/2026/11/26/musk-spacex-s
+ hares-trump-accounts\nhttps://www.cnbc.com/2026/11/25/spacex-musk-trump-ac
+ count-stock.html\nhttps://www.cnbc.com/2026/11/27/spacex-shares-musk-donat
+ ions.html\nhttps://indianexpress.com/article/world/us-news/elon-musk-2-spa
+ cex-shares-every-us-child-trump-account-dateline-10979085/\nhttps://x.com/
+ elonmusk/status/2129706654359036267\n最後核對：2026-12-07（Asia/Taip
+ ei）
+LAST-MODIFIED:20261207T003000Z
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://x.com/elonmusk/status/2125832205301878841
@@ -1442,9 +1448,9 @@ SUMMARY:[SPCX] [Elon X] Elon 個人配捐 SpaceX 股份轉入美國兒童
  Trump Accounts（禁售期屆滿，約 2027 年 6 月）
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-DTSTAMP:20261201T003000Z
+DTSTAMP:20261207T003000Z
 UID:musk-trump-accounts-share-2027-06@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1454,14 +1460,17 @@ DESCRIPTION:Elon Musk 承諾以個人持股等量配捐 SpaceX 對每個
  移。」SpaceX 於 2026-06-12 在 Nasdaq 上市，Elon 的 IPO 禁售期
  約於 2027 年 6 月屆滿。\n日曆日期 2027-06-15 為「2027 年 6 
  月」估算，不是確切轉移日。公司那一股另列為 2026 年 1
- 2 月事件。\n可信度：Elon 說法。\n參考來源：\nhttps://x.com
- /elonmusk/status/2125832205301878841\nhttps://ir.spacex.com/updates/releas
- es-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-
- r_LYQ5cH94/default.aspx\nhttps://www.axios.com/2026/11/26/musk-spacex-shar
- es-trump-accounts\nhttps://indianexpress.com/article/world/us-news/elon-mu
- sk-2-spacex-shares-every-us-child-trump-account-dateline-10979085/\n最後
- 核對：2026-12-01（Asia/Taipei）
-LAST-MODIFIED:20261201T003000Z
+ 2 月事件。\n可信度：Elon 說法。\n補充（2026-12-07 核對）
+ ：Elon X（台北 12-07 06:36）再次表示，他個人的那一股會
+ 在「明年 6 月我的禁售期一到」就發出。日曆日期不變
+ 。\n參考來源：\nhttps://x.com/elonmusk/status/2125832205301878841\nh
+ ttps://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the
+ -Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx\nhttps://www.ax
+ ios.com/2026/11/26/musk-spacex-shares-trump-accounts\nhttps://indianexpres
+ s.com/article/world/us-news/elon-musk-2-spacex-shares-every-us-child-trump
+ -account-dateline-10979085/\nhttps://x.com/elonmusk/status/212970665435903
+ 6267\n最後核對：2026-12-07（Asia/Taipei）
+LAST-MODIFIED:20261207T003000Z
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://x.com/elonmusk/status/2125832205301878841
@@ -1683,5 +1692,35 @@ LOCATION:Texas Parks and Wildlife Department\, Austin\, Texas
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/updates/boca-chica-beach
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SPCX] [媒體] SpaceX IPO 180 天禁售期屆滿（最多 7.976 
+ 億股解禁）
+DTSTART:20261208T210000Z
+DTEND:20261208T220000Z
+DTSTAMP:20261207T003000Z
+UID:spacex-ipo-lockup-expiry-2026-12-08@spacex-timeline
+SEQUENCE:0
+CATEGORIES:SpaceX,時間表
+CLASS:PUBLIC
+CREATED:20261207T003000Z
+DESCRIPTION:SpaceX（股票代號 SPCX）IPO 的最後一批 180 天禁售
+ 股，於美東 12-08（週二）收盤後解禁（台北 12-09 05:00）
+ ，12-09 為首個完整交易日。據 Motley Fool 引述公開說明書
+ ：因 8 月未觸發提前解禁條件，本批上限為 7.976 億股，
+ 約占流通在外 136 億股的 6%，以 12-04 收盤價 132.01 美元（
+ 低於 135 美元 IPO 價）計約值 1\,050 億美元。另約 78 億股
+ （含 Elon Musk 全部持股）仍鎖定至 2027 年。日曆時間以美
+ 東收盤 16:00 ET 標示。\n可信度：確定（日期出自公開說
+ 明書，經媒體報導；本日曆未直接核對說明書原文）。\n
+ 參考來源：\nhttps://www.fool.com/investing/2026/12/06/spacex-s-180-da
+ y-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-b
+ uy/\n最後核對：2026-12-07（Asia/Taipei）
+LAST-MODIFIED:20261207T003000Z
+LOCATION:Nasdaq（SPCX）
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-
+ ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/
 END:VEVENT
 END:VCALENDAR
