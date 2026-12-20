@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-19（Asia/Taipei）。
+ 12-20（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -64,12 +64,12 @@ URL:https://nextspaceflight.com/launches/details/8442/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Falcon 9 Globalstar 2-R Mission 2（卡納維爾
- 角，NET 2026年12月，日期未定）
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261214T003000Z
+ 角 SLC-40，NET 2027年第一季，日期未定）
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20261220T001000Z
 UID:globalstar-2r-m2-2026-12@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -83,26 +83,32 @@ DESCRIPTION:Globalstar 第二代補充衛星（2-R）第二次發射，Fal
  o LF-04，之後為 1 月的 Amazon Leo，已未列出 Globalstar，顯示
   12-15 前後不會發射、可能延至 12 月底或 2027 年。日曆由
   12-15（月份估算）移到 12-31 全日，仍僅代表「NET 12 月、
- 日期未定」。前一版：12-15 全日。\n可信度：預計。\n參
- 考來源：\nhttps://api.nextspaceflight.com/launches/agency/upcoming/1/?
- search=\nhttps://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-818
- 4-0fab187231e6/\nhttps://nextspaceflight.com/launches/details/7896/\nhttps
- ://www.launchphotography.com/Launch_Viewing_Guide.html\n最後核對：202
- 6-12-17（Asia/Taipei）
-LAST-MODIFIED:20261214T003000Z
+ 日期未定」。前一版：12-15 全日。\n改期（2026-12-20 核對
+ ）：Next Spaceflight 已將任務由 NET 2026 年 12 月調整為 NET 20
+ 27 年第一季（SLC-40 發射、LZ-40 著陸，搭載 9 顆 Globalstar 
+ 二代補充衛星）。日曆由 2026-12-31 移至 2027-03-31 全日作
+ 為第一季占位，仍為估算日期、非正式發射日。前一版
+ ：2026-12-31 全日（NET 2026 年 12 月）。\n可信度：預計。\n
+ 參考來源：\nhttps://api.nextspaceflight.com/launches/agency/upcoming/
+ 1/?search=\nhttps://ll.thespacedevs.com/2.3.0/launches/e61d353c-db55-4a57-
+ 8184-0fab187231e6/\nhttps://nextspaceflight.com/launches/details/7896/\nht
+ tps://www.launchphotography.com/Launch_Viewing_Guide.html\nhttps://www.nex
+ tspaceflight.com/launches/details/7896/\n最後核對：2026-12-20（Asia/
+ Taipei）
+LAST-MODIFIED:20261220T001000Z
 LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://api.nextspaceflight.com/launches/agency/upcoming/1/?search=
+URL:https://www.nextspaceflight.com/launches/details/7896/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 Amazon Leo LF-04（卡納維爾角 SLC-40
- ）
-DTSTART:20261219T085300Z
-DTEND:20261219T111800Z
-DTSTAMP:20261210T003000Z
+ ）（已發射）
+DTSTART:20261219T111800Z
+DTEND:20261219T114800Z
+DTSTAMP:20261220T001000Z
 UID:amazon-leo-lf-04-2026-12@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -124,16 +130,24 @@ DESCRIPTION:Amazon Leo（原 Project Kuiper）衛星組網任務 LF-04，
  大西洋無人船 A Shortfall of Gravitas。Launch Library 12-09 更新
  為 NET 12-19 08:53 UTC、狀態 Go；Amazon 亦公告下一次任務定
  於 12-19。前一版：NET 2026 年 12 月（日曆 12-31 為月份估算
- ）。來源標籤 [媒體] → [官方]。\n可信度：確定（官方
- 已公布發射窗口，實際升空時刻仍可能滑移）。\n參考來
- 源：\nhttps://nextliftoff.com/launch/amazon-leo-lf-04-9b9db235\nhttps://
- www.launchphotography.com/Launch_Viewing_Guide.html\nhttps://www.nextspace
- flight.com/launches/details/8149/\nhttps://ll.thespacedevs.com/2.3.0/launc
- hes/9b9db235-8ffb-4569-b09b-0e852ad231a0/\nhttps://arstechnica.com/space/2
- 026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver
- /\nhttps://www.spacex.com/launches/lf-04\nhttps://pubt.io/view/3D685350213
- 99405D1D463E60F8ACCB565BE45FD\n最後核對：2026-12-17（Asia/Taipei）
-LAST-MODIFIED:20261210T003000Z
+ ）。來源標籤 [媒體] → [官方]。\n已發射（2026-12-20 核對
+ ）：受天候延後至窗口尾端，Falcon 9（B1080-30，第 30 次飛
+ 行）已於美東 2026-12-19 06:18 ET（UTC 11:18，台北 2026-12-19 19:
+ 18）自卡納維爾角 SLC-40 成功升空，一級助推器降落大西
+ 洋無人船 A Shortfall of Gravitas，24 顆 Amazon Leo 衛星於 12:24 U
+ TC 確認全數成功部署。事件時間更新為實際升空時刻。\n
+ 可信度：確定（SpaceX 官方已確認發射與衛星部署完成）
+ 。\n參考來源：\nhttps://nextliftoff.com/launch/amazon-leo-lf-04-9b9d
+ b235\nhttps://www.launchphotography.com/Launch_Viewing_Guide.html\nhttps:/
+ /www.nextspaceflight.com/launches/details/8149/\nhttps://ll.thespacedevs.c
+ om/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/\nhttps://arstechni
+ ca.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fa
+ ils-to-deliver/\nhttps://www.spacex.com/launches/lf-04\nhttps://pubt.io/vi
+ ew/3D68535021399405D1D463E60F8ACCB565BE45FD\nhttps://x.com/SpaceX/status/2
+ 134247092012929032\nhttps://x.com/SpaceX/status/2134263723246211419\nhttps
+ ://x.com/SpaceX/status/2134284318491251151\n最後核對：2026-12-20（As
+ ia/Taipei）
+LAST-MODIFIED:20261220T001000Z
 LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -170,13 +184,13 @@ URL:https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f3
  50a2b89ee/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Starship Flight 16（Starbase，12/20 15:00 CT 開
- 窗 75 分鐘，備份 12/21–22）
+SUMMARY:[SPCX] [官方] Starship Flight 16（Starbase Pad 2，官網 12/20
+  15:00 CT；Elon 稱主要準備 12/21、視天氣仍有機會 12/20）
 DTSTART:20261220T210000Z
 DTEND:20261220T221500Z
-DTSTAMP:20261219T001500Z
+DTSTAMP:20261220T001000Z
 UID:starship-flight-16@spacex-timeline
-SEQUENCE:12
+SEQUENCE:13
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -315,52 +329,63 @@ DESCRIPTION:Starship 第 16 次飛行。SpaceX 官網截至 2026-11-15 尚
  22:15，台北 12-21 05:00–06:15），備份 12-21、12-22，之後最
  快 2027-01-04 再嘗試；古巴 NOTAM A4607/26（12-14 取代 A4573/26
  ）列 12-20～22 及 2027-01-04～07 每日 21:00–22:55 UTC 危險區
- 。日曆時段不變。\n可信度：確定（SpaceX 官方公布窗口
- ，FAA 許可已於 12-14 生效；實際升空時刻仍可能因天候或
- 技術因素滑移至 12-21／12-22 或 2027-01-04 之後）。\n進度更
- 新（2026-12-19 核對）：SpaceX 於 2026-12-18 宣布 Super Heavy 助
- 推器已運抵 Starbase 發射台，發射窗口仍維持美中 12/20 15:
- 00 CT 開窗 75 分鐘（台北 12/21 05:00–06:15），備份日 12/21
- –22。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/ship-42
- -catch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://www.starbas
- eevents.com/flights/16\nhttps://www.nasaspaceflight.com/2026/10/spacex-fli
- ght-15-16-milestones/\nhttps://thespaceroad.com/articles/when-is-starship-
- flight-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps://www.spacex.co
- m/launches/starship-flight-15/\nhttps://arstechnica.com/space/2026/11/nasa
- s-new-moon-plan-is-taking-shape-but-some-big-questions-remain/\nhttps://co
- mpass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72ef19
- -79ff-4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/status/2128510909
- 458899321\nhttps://x.com/NASASpaceflight/status/2128511630166327534\nhttps
- ://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespacedevs.com/2.3.0/
- launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://teslanorth.com/202
- 6/12/03/starship-flight-16-december-16-target/\nhttps://www.nasaspacefligh
- t.com/2026/12/ship-43-static-fire-booster-24-ksc/\nhttps://spacewiredaily.
- com/article/2026-12-05-ship-43-set-for-static-fire-as-booster-2/\nhttps://
- starshipdesk.com/predictions/\nhttps://www.space.com/space-exploration/lau
- nches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-fu
- ll-duration-upper-stage-engine-test-video\nhttps://starshipdesk.com/week/2
- 026-W50/\nhttps://driveteslacanada.ca/news/starship-flight-16-hazard-windo
- ws/\nhttps://api.nextspaceflight.com/launches/agency/upcoming/1/?search=\n
- https://starshipdesk.com/v/B23/\nhttps://www.youtube.com/watch?v=SxKTwwmow
- ts\nhttps://x.com/NASASpaceflight/status/2131465522352975906\nhttps://x.co
- m/SpaceNotices/status/2131353491721650363\nhttps://x.com/SpaceNotices/stat
- us/2131458352462942714\nhttps://x.com/SpaceX/status/2131794819584491979\nh
- ttps://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrive
- s-ksc/\nhttps://x.com/SpaceNotices/status/2132051115382641035\nhttps://www
- .spacex.com/launches/starship-flight-16\nhttps://x.com/SpaceX/status/21325
- 51060375933140\nhttps://arstechnica.com/space/2026/12/spacex-sets-next-sta
- rship-flight-for-sunday-with-tweaks-to-catch-booster/\nhttps://www.space.c
- om/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welco
- mes-different-starship-booster-to-florida-for-1st-space-coast-launch-video
- -photos\nhttps://myrgv.com/local-news/2026/12/14/spacex-sets-target-date-f
- or-planned-launch-at-boca-chica-beach/\nhttps://x.com/NASASpaceflight/stat
- us/2132907746559164575\nhttps://x.com/SpaceNotices/status/2132907382389063
- 941\nhttps://driveteslacanada.ca/news/faa-starship-licence-flight-16-doubl
- e-catch/\nhttps://starshipdesk.com/filings/\nhttps://x.com/SpaceX/status/2
- 133995501670592889\n最後核對：2026-12-19（Asia/Taipei）
-LAST-MODIFIED:20261219T001500Z
-LOCATION:Starbase Pad 2\, Texas（媒體報導，未證實；原規劃 LC-
- 39A）
+ 。日曆時段不變。\n最新進度與天候（2026-12-20 核對）：S
+ paceX 於 12-19 將 Ship 運至 Starbase Pad 2 並完成合體（stacking
+ ）。SpaceX 官網仍列首波 75 分鐘發射窗口為美中 2026-12-20 
+ 15:00 CT（UTC 12-20 21:00–22:15，台北 12-21 05:00–06:15），備
+ 份日為 12-21 與 12-22（若未發射將於 2027-01-04 恢復嘗試）
+ 。不過 Elon Musk 於 UTC 12-19 22:28 發文稱「Starship Flight 16 pre
+ paring for launch on Monday」（美中 12-21，台北 12-22 05:00），
+ 隨後於 23:22 補充「There is some chance Starship will fly tomorrow i
+ f weather trends positive」（若天氣好轉 12-20 仍有機會升空）
+ 。日曆暫保留官網首波窗口以免錯過，請留意開窗前天
+ 候與官方公告。\n可信度：確定（SpaceX 官方公布窗口，FA
+ A 許可已於 12-14 生效；實際升空時刻仍可能因天候或技
+ 術因素滑移至 12-21／12-22 或 2027-01-04 之後）。\n進度更新
+ （2026-12-19 核對）：SpaceX 於 2026-12-18 宣布 Super Heavy 助推
+ 器已運抵 Starbase 發射台，發射窗口仍維持美中 12/20 15:00 
+ CT 開窗 75 分鐘（台北 12/21 05:00–06:15），備份日 12/21–22
+ 。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/ship-42-catc
+ h-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://www.starbaseeven
+ ts.com/flights/16\nhttps://www.nasaspaceflight.com/2026/10/spacex-flight-1
+ 5-16-milestones/\nhttps://thespaceroad.com/articles/when-is-starship-fligh
+ t-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps://www.spacex.com/lau
+ nches/starship-flight-15/\nhttps://arstechnica.com/space/2026/11/nasas-new
+ -moon-plan-is-taking-shape-but-some-big-questions-remain/\nhttps://compass
+ .atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72ef19-79ff
+ -4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/status/212851090945889
+ 9321\nhttps://x.com/NASASpaceflight/status/2128511630166327534\nhttps://ww
+ w.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespacedevs.com/2.3.0/launc
+ hes/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://teslanorth.com/2026/12/
+ 03/starship-flight-16-december-16-target/\nhttps://www.nasaspaceflight.com
+ /2026/12/ship-43-static-fire-booster-24-ksc/\nhttps://spacewiredaily.com/a
+ rticle/2026-12-05-ship-43-set-for-static-fire-as-booster-2/\nhttps://stars
+ hipdesk.com/predictions/\nhttps://www.space.com/space-exploration/launches
+ -spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-du
+ ration-upper-stage-engine-test-video\nhttps://starshipdesk.com/week/2026-W
+ 50/\nhttps://driveteslacanada.ca/news/starship-flight-16-hazard-windows/\n
+ https://api.nextspaceflight.com/launches/agency/upcoming/1/?search=\nhttps
+ ://starshipdesk.com/v/B23/\nhttps://www.youtube.com/watch?v=SxKTwwmowts\nh
+ ttps://x.com/NASASpaceflight/status/2131465522352975906\nhttps://x.com/Spa
+ ceNotices/status/2131353491721650363\nhttps://x.com/SpaceNotices/status/21
+ 31458352462942714\nhttps://x.com/SpaceX/status/2131794819584491979\nhttps:
+ //www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc
+ /\nhttps://x.com/SpaceNotices/status/2132051115382641035\nhttps://www.spac
+ ex.com/launches/starship-flight-16\nhttps://x.com/SpaceX/status/2132551060
+ 375933140\nhttps://arstechnica.com/space/2026/12/spacex-sets-next-starship
+ -flight-for-sunday-with-tweaks-to-catch-booster/\nhttps://www.space.com/sp
+ ace-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-d
+ ifferent-starship-booster-to-florida-for-1st-space-coast-launch-video-phot
+ os\nhttps://myrgv.com/local-news/2026/12/14/spacex-sets-target-date-for-pl
+ anned-launch-at-boca-chica-beach/\nhttps://x.com/NASASpaceflight/status/21
+ 32907746559164575\nhttps://x.com/SpaceNotices/status/2132907382389063941\n
+ https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-cat
+ ch/\nhttps://starshipdesk.com/filings/\nhttps://x.com/SpaceX/status/213399
+ 5501670592889\nhttps://x.com/SpaceX/status/2134363928826159404\nhttps://x.
+ com/elonmusk/status/2134415601892540529\nhttps://x.com/elonmusk/status/213
+ 4429297074925976\n最後核對：2026-12-20（Asia/Taipei）
+LAST-MODIFIED:20261220T001000Z
+LOCATION:Pad 2\, Starbase\, Texas
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/starship-flight-16
