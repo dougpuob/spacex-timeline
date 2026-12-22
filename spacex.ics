@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-21（Asia/Taipei）。
+ 12-22（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -184,13 +184,14 @@ URL:https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f3
  50a2b89ee/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Starship Flight 16（Starbase Pad 2，12/20 地面
- 端推進劑洩漏取消，改期 12/21 15:00 CT）
-DTSTART:20261221T210000Z
-DTEND:20261221T221500Z
-DTSTAMP:20261221T001500Z
+SUMMARY:[SPCX] [官方] Starship Flight 16（已發射：Booster 23 夾取
+ 成功、24 顆 Starlink V3 部署完成；Ship 43 擬 12/23 03:45 台北
+ 時間返場夾取）
+DTSTART:20261221T211400Z
+DTEND:20261222T200000Z
+DTSTAMP:20261222T001500Z
 UID:starship-flight-16@spacex-timeline
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -353,50 +354,69 @@ DESCRIPTION:Starship 第 16 次飛行。SpaceX 官網截至 2026-11-15 尚
  發射窗口：15:00–16:15 CT（美東 16:00–17:15 ET、UTC 12/21 21:0
  0–22:15、台北 12/22 05:00–06:15）；備用機會為 12/22，若仍
  無法發射將暫停並於 2027-01-04 重啟嘗試。前一版：12/20 21
- :00–22:15 UTC（台北 12/21 05:00–06:15）。\n參考來源：\nhttps
- ://www.nasaspaceflight.com/2026/11/ship-42-catch-future/\nhttps://starship
- desk.com/flights/F16/\nhttps://www.starbaseevents.com/flights/16\nhttps://
- www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/\nhttps://t
- hespaceroad.com/articles/when-is-starship-flight-16/\nhttps://starshipdesk
- .com/week/2026-W48/\nhttps://www.spacex.com/launches/starship-flight-15/\n
- https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-
- but-some-big-questions-remain/\nhttps://compass.atfm.aero/public_svcdynami
- c/getfile?download=false&fileuuid=0b72ef19-79ff-4246-9f6d-123e559d59ec\nht
- tps://x.com/SpaceNotices/status/2128510909458899321\nhttps://x.com/NASASpa
- ceflight/status/2128511630166327534\nhttps://www.youtube.com/watch?v=x_rFx
- gcgM6U\nhttps://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb
- -456a3871ed27/\nhttps://teslanorth.com/2026/12/03/starship-flight-16-decem
- ber-16-target/\nhttps://www.nasaspaceflight.com/2026/12/ship-43-static-fir
- e-booster-24-ksc/\nhttps://spacewiredaily.com/article/2026-12-05-ship-43-s
- et-for-static-fire-as-booster-2/\nhttps://starshipdesk.com/predictions/\nh
- ttps://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fir
- ed-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-t
- est-video\nhttps://starshipdesk.com/week/2026-W50/\nhttps://driveteslacana
- da.ca/news/starship-flight-16-hazard-windows/\nhttps://api.nextspaceflight
- .com/launches/agency/upcoming/1/?search=\nhttps://starshipdesk.com/v/B23/
- \nhttps://www.youtube.com/watch?v=SxKTwwmowts\nhttps://x.com/NASASpaceflig
- ht/status/2131465522352975906\nhttps://x.com/SpaceNotices/status/213135349
- 1721650363\nhttps://x.com/SpaceNotices/status/2131458352462942714\nhttps:/
- /x.com/SpaceX/status/2131794819584491979\nhttps://www.nasaspaceflight.com/
- 2026/12/flight-16-testing-booster-24-arrives-ksc/\nhttps://x.com/SpaceNoti
- ces/status/2132051115382641035\nhttps://www.spacex.com/launches/starship-f
- light-16\nhttps://x.com/SpaceX/status/2132551060375933140\nhttps://arstech
- nica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tw
- eaks-to-catch-booster/\nhttps://www.space.com/space-exploration/launches-s
- pacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-
- to-florida-for-1st-space-coast-launch-video-photos\nhttps://myrgv.com/loca
- l-news/2026/12/14/spacex-sets-target-date-for-planned-launch-at-boca-chica
- -beach/\nhttps://x.com/NASASpaceflight/status/2132907746559164575\nhttps:/
- /x.com/SpaceNotices/status/2132907382389063941\nhttps://driveteslacanada.c
- a/news/faa-starship-licence-flight-16-double-catch/\nhttps://starshipdesk.
- com/filings/\nhttps://x.com/SpaceX/status/2133995501670592889\nhttps://x.c
- om/SpaceX/status/2134363928826159404\nhttps://x.com/elonmusk/status/213441
- 5601892540529\nhttps://x.com/elonmusk/status/2134429297074925976\nhttps://
- x.com/SpaceX/status/2134754168870969669\nhttps://x.com/SpaceX/status/21347
- 62953823904135\nhttps://x.com/elonmusk/status/2134756778826990060\nhttps:/
- /www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/\n
- 最後核對：2026-12-21（Asia/Taipei）
-LAST-MODIFIED:20261221T001500Z
+ :00–22:15 UTC（台北 12/21 05:00–06:15）。\n發射與軌道進度
+ 更新（2026-12-22 核對）：Starship Flight 16（Booster 23＋Ship 43
+ ）已於 2026-12-21 21:14 UTC（美中 15:14 CST／台北 2026-12-22 05:1
+ 4）自 Starbase Pad 2 順利升空！約升空後 6.5 分鐘，Booster 23
+  成功由 Pad 2 Mechazilla 機械臂夾取回收（克服降落點火期
+ 間單一引擎熄火），成為 SpaceX 首度回收 V3／Block 3 超重
+ 型助推器，也是 Pad 2 首次夾取與史上第 4 次助推器夾取
+ 。Ship 43 順利進入約 275 公里近地軌道，並於 22:30 UTC（台
+ 北 12/22 06:30）確認完成部署全部 24 顆 Starlink V3 衛星。目
+ 前 Ship 43 進入約 21 小時軌道滑行階段，若健康檢查通過
+ ，預計於 2026-12-22 約 19:45 UTC（美東 14:45 EST／美中 13:45 CS
+ T／台北 2026-12-23 03:45）返回 Starbase 嘗試塔架夾取，挑戰
+ 史上首次軌道級火箭上下兩級同任務完全回收。日曆時
+ 段更新為 2026-12-21 21:14 UTC 至 2026-12-22 20:00 UTC（涵蓋升空
+ 至 Ship 43 返場夾取窗口）。可信度：已發射／進行中（
+ 官方即時更新）。\n參考來源：\nhttps://www.nasaspaceflight.com
+ /2026/11/ship-42-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhtt
+ ps://www.starbaseevents.com/flights/16\nhttps://www.nasaspaceflight.com/20
+ 26/10/spacex-flight-15-16-milestones/\nhttps://thespaceroad.com/articles/w
+ hen-is-starship-flight-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps
+ ://www.spacex.com/launches/starship-flight-15/\nhttps://arstechnica.com/sp
+ ace/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-rem
+ ain/\nhttps://compass.atfm.aero/public_svcdynamic/getfile?download=false&f
+ ileuuid=0b72ef19-79ff-4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/s
+ tatus/2128510909458899321\nhttps://x.com/NASASpaceflight/status/2128511630
+ 166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespac
+ edevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://te
+ slanorth.com/2026/12/03/starship-flight-16-december-16-target/\nhttps://ww
+ w.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/\nhttps:/
+ /spacewiredaily.com/article/2026-12-05-ship-43-set-for-static-fire-as-boos
+ ter-2/\nhttps://starshipdesk.com/predictions/\nhttps://www.space.com/space
+ -exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starshi
+ p-launch-with-full-duration-upper-stage-engine-test-video\nhttps://starshi
+ pdesk.com/week/2026-W50/\nhttps://driveteslacanada.ca/news/starship-flight
+ -16-hazard-windows/\nhttps://api.nextspaceflight.com/launches/agency/upcom
+ ing/1/?search=\nhttps://starshipdesk.com/v/B23/\nhttps://www.youtube.com/w
+ atch?v=SxKTwwmowts\nhttps://x.com/NASASpaceflight/status/21314655223529759
+ 06\nhttps://x.com/SpaceNotices/status/2131353491721650363\nhttps://x.com/S
+ paceNotices/status/2131458352462942714\nhttps://x.com/SpaceX/status/213179
+ 4819584491979\nhttps://www.nasaspaceflight.com/2026/12/flight-16-testing-b
+ ooster-24-arrives-ksc/\nhttps://x.com/SpaceNotices/status/2132051115382641
+ 035\nhttps://www.spacex.com/launches/starship-flight-16\nhttps://x.com/Spa
+ ceX/status/2132551060375933140\nhttps://arstechnica.com/space/2026/12/spac
+ ex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/\nhtt
+ ps://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-s
+ uper-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-co
+ ast-launch-video-photos\nhttps://myrgv.com/local-news/2026/12/14/spacex-se
+ ts-target-date-for-planned-launch-at-boca-chica-beach/\nhttps://x.com/NASA
+ Spaceflight/status/2132907746559164575\nhttps://x.com/SpaceNotices/status/
+ 2132907382389063941\nhttps://driveteslacanada.ca/news/faa-starship-licence
+ -flight-16-double-catch/\nhttps://starshipdesk.com/filings/\nhttps://x.com
+ /SpaceX/status/2133995501670592889\nhttps://x.com/SpaceX/status/2134363928
+ 826159404\nhttps://x.com/elonmusk/status/2134415601892540529\nhttps://x.co
+ m/elonmusk/status/2134429297074925976\nhttps://x.com/SpaceX/status/2134754
+ 168870969669\nhttps://x.com/SpaceX/status/2134762953823904135\nhttps://x.c
+ om/elonmusk/status/2134756778826990060\nhttps://www.nasaspaceflight.com/20
+ 26/12/starship-flight-16-catch-ship-booster/\nhttps://x.com/SpaceX/status/
+ 2135121847352004900\nhttps://x.com/SpaceX/status/2135123539711697034\nhttp
+ s://x.com/SpaceX/status/2135140756843069584\nhttps://x.com/SpaceX/status/2
+ 135141196024430752\nhttps://www.space.com/news/live/spacex-starship-flight
+ -16-live-updates-december-21-2026-starship-launch-double-landing-attempt\n
+ 最後核對：2026-12-22（Asia/Taipei）
+LAST-MODIFIED:20261222T001500Z
 LOCATION:Pad 2\, Starbase\, Texas
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1175,13 +1195,13 @@ TRANSP:TRANSPARENT
 URL:https://x.com/elonmusk/status/2124673053246312848
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [Elon X] SpaceX 股份轉入美國兒童 Trump Accounts（E
- lon：美國財政部最可能於 12/22 週二發放）
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-DTSTAMP:20261219T001500Z
+SUMMARY:[SPCX] [官方] SpaceX 與 Elon 配捐股份已轉入 920 萬個
+ 美國兒童 Trump Accounts（12/21 提前完成首批發放）
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+DTSTAMP:20261222T001500Z
 UID:spacex-trump-accounts-share-2026-12@spacex-timeline
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1239,33 +1259,47 @@ DESCRIPTION:SpaceX 2026-11-25（美東）投資人公告：承諾向每一
  為 2026-12-22（美國時間週二）。前一版：2026-12-16～2026-12-
  20。\n補充（2026-12-19 核對）：Elon Musk 於 2026-12-18 在 X 補
  充，隨著更多家長啟用子女的 Trump Accounts，SpaceX 與他本
- 人將每月持續追加捐贈股份；既有發放日預期不變。\n參
- 考來源：\nhttps://x.com/elonmusk/status/2125832205301878841\nhttps://x
- .com/elonmusk/status/2125797463047258119\nhttps://x.com/elonmusk/status/21
- 26064597039997254\nhttps://x.com/SpaceX/status/2125671356339499494\nhttps:
- //ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next
- -Generation-of-Americans-2026-r_LYQ5cH94/default.aspx\nhttps://www.axios.c
- om/2026/11/26/musk-spacex-shares-trump-accounts\nhttps://www.cnbc.com/2026
- /11/25/spacex-musk-trump-account-stock.html\nhttps://www.cnbc.com/2026/11/
- 27/spacex-shares-musk-donations.html\nhttps://indianexpress.com/article/wo
- rld/us-news/elon-musk-2-spacex-shares-every-us-child-trump-account-datelin
- e-10979085/\nhttps://x.com/elonmusk/status/2129706654359036267\nhttps://x.
- com/elonmusk/status/2130386278852198891\nhttps://x.com/michaeldell/status/
- 2130355739101180104\nhttps://www.fool.com/investing/2026/12/13/spacex-shar
- es-have-started-arriving-in-trump-accounts-here-s-when-to-expect-your-chil
- d-s/\nhttps://www.businessinsider.com/check-your-trump-account-a-spacex-sh
- are-may-be-waiting-2026-12\nhttps://trumpaccounts.gov/news/trump-accounts-
- receive-first-spacex-shares/\nhttps://www.cbsnews.com/news/spacex-shares-d
- eposited-trump-accounts/\nhttps://x.com/elonmusk/status/213297375830254801
- 4\nhttps://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html\nhttp
- s://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-e
- lon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html
- \nhttps://x.com/elonmusk/status/2133749787044540649\n最後核對：2026-1
- 2-19（Asia/Taipei）
-LAST-MODIFIED:20261219T001500Z
-STATUS:TENTATIVE
+ 人將每月持續追加捐贈股份；既有發放日預期不變。\n完
+ 成更新（2026-12-22 核對）：較 Elon 先前預期（12/22 週二）
+ 提前一天！SpaceX 投資人關係頁與美國財政部於 2026-12-21 
+ 正式公告，SpaceX 已完成首批 Class A 普通股發放，為截至 
+ 12/17 前已申領的 920 萬個美國兒童 Trump Accounts 各存入 1 
+ 股，Elon Musk 亦個人配捐 1 股（合計每帳戶 2 股）。SpaceX 
+ 與 Elon 表示後續將按月持續向新申領帳戶配發（凡於 2026
+ -12-31 前出生之符合資格兒童皆可領取，申領期限至 2028 
+ 年 12 月）。來源標籤由 [Elon X] 升格為 [官方]，日期由 20
+ 26-12-22 改為 2026-12-21。可信度：已完成（官方與美國財政
+ 部公告）。\n參考來源：\nhttps://x.com/elonmusk/status/2125832205
+ 301878841\nhttps://x.com/elonmusk/status/2125797463047258119\nhttps://x.co
+ m/elonmusk/status/2126064597039997254\nhttps://x.com/SpaceX/status/2125671
+ 356339499494\nhttps://ir.spacex.com/updates/releases-details/2026/SpaceX-t
+ o-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx
+ \nhttps://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts\nhttp
+ s://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html\nhttps://
+ www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html\nhttps://indiane
+ xpress.com/article/world/us-news/elon-musk-2-spacex-shares-every-us-child-
+ trump-account-dateline-10979085/\nhttps://x.com/elonmusk/status/2129706654
+ 359036267\nhttps://x.com/elonmusk/status/2130386278852198891\nhttps://x.co
+ m/michaeldell/status/2130355739101180104\nhttps://www.fool.com/investing/2
+ 026/12/13/spacex-shares-have-started-arriving-in-trump-accounts-here-s-whe
+ n-to-expect-your-child-s/\nhttps://www.businessinsider.com/check-your-trum
+ p-account-a-spacex-share-may-be-waiting-2026-12\nhttps://trumpaccounts.gov
+ /news/trump-accounts-receive-first-spacex-shares/\nhttps://www.cbsnews.com
+ /news/spacex-shares-deposited-trump-accounts/\nhttps://x.com/elonmusk/stat
+ us/2132973758302548014\nhttps://www.cnbc.com/2026/12/17/trump-accounts-spa
+ cex-shares.html\nhttps://www.prnewswire.com/news-releases/spacex-announces
+ -lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-acc
+ ounts-302970153.html\nhttps://x.com/elonmusk/status/2133749787044540649\nh
+ ttps://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-th
+ e-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/\nhttps://content
+ .govdelivery.com/accounts/USTREAS/bulletins/4373b9c\nhttps://x.com/elonmus
+ k/status/2135050659636400221\nhttps://www.cnbc.com/2026/12/21/spacex-trump
+ -accounts.html\n最後核對：2026-12-22（Asia/Taipei）
+LAST-MODIFIED:20261222T001500Z
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://x.com/elonmusk/status/2125832205301878841
+URL:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-
+ in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Elon 個人配捐 SpaceX 股份予美國兒童 Tru
@@ -1320,73 +1354,6 @@ TRANSP:TRANSPARENT
 URL:https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiv
  er-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-3029701
  53.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 USSF-321（原代號 "TH-4"，范登堡
- ）（已發射）
-DTSTART:20261214T021058Z
-DTEND:20261214T024058Z
-DTSTAMP:20261215T001500Z
-UID:ussf-th-4-2026-12@spacex-timeline
-SEQUENCE:5
-CATEGORIES:SpaceX,時間表
-CLASS:PUBLIC
-CREATED:20261203T001500Z
-DESCRIPTION:美國太空軍機密任務 USSF-xxx（"TH-4"，正式編號
- 未定）：Falcon 9 自范登堡 SLC-4E 發射至極軌道，目前列 NE
- T 2026-12-13 00:20 UTC（台北 12-13 08:20），窗口 00:20–04:20 UTC
- （台北 08:20–12:20）。Launch Library 稱可能載運一批 Starshie
- ld 衛星，用於 SB-AMTI（太空空中目標指示）計畫，此為推
- 測、非官方確認。Launch Library 於 2026-12-02 新增，狀態「
- 待確認（TBC）」；SpaceX 官網核對時尚未列出本任務。\n
- 官方公布（2026-12-08 核對）：本任務正式編號為 USSF-321。
- SpaceX 官網任務頁：目標 2026-12-12（週六）16:20 PT 開窗、
- 窗口 4 小時（UTC 12-13 00:20–04:20，台北 12-13 08:20–12:20）
- ，與先前追蹤時刻相同；備份機會 12-13（週日）16:11 PT（
- 台北 12-14 08:11）。一級 B1093 第 19 次飛行（曾發射 SDA-T1TL
- -B、SDA-T1TL-C、Transporter-16 與 15 次 Starlink），降落太平洋
- 無人船 OCISLY。Launch Library 12-07 改為 Go。酬載（可能為 SB-
- AMTI Starshield 衛星）仍屬推測。來源標籤由 [媒體] 改為 [
- 官方]。\n核對（2026-12-09）：SpaceX 官網仍為 12-12 16:20 PT 
- 開窗 4 小時（台北 12-13 08:20–12:20），備份 12-13 16:11 PT；
- Launch Library Go。時段不變。\n改期（2026-12-11 核對）：Space
- X 官網任務頁改為 12-13（週日）16:11 PT 開窗 4 小時（UTC 12
- -14 00:11–04:11，台北 12-14 08:11–12:11），備份 12-14（週一
- ）16:02 PT（台北 12-15 08:02）；Launch Library 12-10 亦更新為 NE
- T 12-14 00:11 UTC、狀態 Go。官方未說明原因（同一發射台 SL
- C-4E 的 NROL-53 已由 12-10 順延至 12-11）。前一版：12-12 16:20
-  PT（台北 12-13 08:20–12:20）。\n改期（2026-12-14 核對）：Sp
- aceX 官網任務頁改為 12-13（週日）18:10 PT 開窗、窗口 4 小
- 時（UTC 12-14 02:10–06:10，台北 12-14 10:10–14:10），備份 12-
- 14（週一）16:02 PT（台北 12-15 08:02）；Launch Library 12-13 12:3
- 0 UTC 註記「Now targeting Dec 14 at 02:10 UTC」，T-0 02:10:58 UTC、
- 狀態 Go。官方未說明延後約 2 小時的原因。另更正一級
- ：官網稱本任務一級為第 8 次飛行（曾發射 NROL-179、SDA-T
- 1TL-E、SDA-T1TL-A、USSF-627 與 3 次 Starlink），Launch Library 列
- 為 B1103，降落太平洋無人船 OCISLY；先前所記 B1093 現改派
-  USSF-491。核對時（台北 12-14 08:20）尚未發射。前一版：12
- -13 16:11 PT（台北 12-14 08:11–12:11）。\n已發射（2026-12-15 
- 核對）：Falcon 9 於 12-13 18:10 PT（UTC 12-14 02:10:58，台北 12-1
- 4 10:10）自范登堡 SLC-4E 發射 USSF-321，SpaceX 官網任務頁與 
- X 確認升空，一級（第 8 次飛行）降落太平洋無人船 OCISL
- Y；Launch Library 列為成功。日曆改為實際升空時刻。\n可
- 信度：確定（已發射，SpaceX 官方確認）。\n參考來源：\n
- https://ll.thespacedevs.com/2.0.0/launch/204d06d4-dc38-4551-9f8b-129db3050
- 4c5/\nhttps://orbitalradar.com/launch/falcon-9-ussf-xxx-th-4\nhttps://www.
- spacelaunchschedule.com/launch/falcon-9-block-5-ussf-xxx-th-4/\nhttps://sp
- acenexus.us/launch/cmx6keoor24uqnlw36o78rzex\nhttps://www.spacex.com/launc
- hes/ussf321\nhttps://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551
- -9f8b-129db30504c5/\nhttps://keyt.com/vandenberg-space-base/2026/12/11/uss
- f-321-mission-set-to-launch-from-vandenberg-space-force-base-sunday/\nhttp
- s://www.rocketrune.com/launches/ussf-321\nhttps://x.com/SpaceX/status/2132
- 297500321051126\nhttps://x.com/SpaceX/status/2132299574609957351\nhttps://
- x.com/SpaceX/status/2132379375354232869\n最後核對：2026-12-17（Asia/
- Taipei）
-LAST-MODIFIED:20261215T001500Z
-LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.spacex.com/launches/ussf321
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 USSF-491（"R-8"，SDN Backbone，范登
