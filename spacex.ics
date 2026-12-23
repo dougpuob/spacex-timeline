@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-22（Asia/Taipei）。
+ 12-23（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -184,14 +184,14 @@ URL:https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f3
  50a2b89ee/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Starship Flight 16（已發射：Booster 23 夾取
- 成功、24 顆 Starlink V3 部署完成；Ship 43 擬 12/23 03:45 台北
- 時間返場夾取）
+SUMMARY:[SPCX] [官方] Starship Flight 16（已完成：人類史上首
+ 度軌道火箭兩級皆由發射塔夾取回收 — Booster 23 與 Ship 4
+ 3 雙雙成功夾取，24 顆 Starlink V3 入軌）
 DTSTART:20261221T211400Z
-DTEND:20261222T200000Z
-DTSTAMP:20261222T001500Z
+DTEND:20261222T194700Z
+DTSTAMP:20261223T001200Z
 UID:starship-flight-16@spacex-timeline
-SEQUENCE:15
+SEQUENCE:16
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -340,83 +340,97 @@ DESCRIPTION:Starship 第 16 次飛行。SpaceX 官網截至 2026-11-15 尚
  隨後於 23:22 補充「There is some chance Starship will fly tomorrow i
  f weather trends positive」（若天氣好轉 12-20 仍有機會升空）
  。日曆暫保留官網首波窗口以免錯過，請留意開窗前天
- 候與官方公告。\n可信度：確定（SpaceX 官方公布窗口，FA
- A 許可已於 12-14 生效；實際升空時刻仍可能因天候或技
- 術因素滑移至 12-21／12-22 或 2027-01-04 之後）。\n進度更新
- （2026-12-19 核對）：SpaceX 於 2026-12-18 宣布 Super Heavy 助推
- 器已運抵 Starbase 發射台，發射窗口仍維持美中 12/20 15:00 
- CT 開窗 75 分鐘（台北 12/21 05:00–06:15），備份日 12/21–22
- 。\n改期（2026-12-21 核對）：美中 2026-12-20（週日）推進
- 劑加注期間因地面端推進劑系統發生明顯洩漏，發射控
- 制團隊宣布中止當日發射嘗試（Elon Musk 另提及天氣不佳
- 、船隻過近飛行路徑與發射台小故障）。SpaceX 官網與 X 
- 公布改期至美中 2026-12-21（週一），維持同一個 75 分鐘
- 發射窗口：15:00–16:15 CT（美東 16:00–17:15 ET、UTC 12/21 21:0
- 0–22:15、台北 12/22 05:00–06:15）；備用機會為 12/22，若仍
- 無法發射將暫停並於 2027-01-04 重啟嘗試。前一版：12/20 21
- :00–22:15 UTC（台北 12/21 05:00–06:15）。\n發射與軌道進度
- 更新（2026-12-22 核對）：Starship Flight 16（Booster 23＋Ship 43
- ）已於 2026-12-21 21:14 UTC（美中 15:14 CST／台北 2026-12-22 05:1
- 4）自 Starbase Pad 2 順利升空！約升空後 6.5 分鐘，Booster 23
-  成功由 Pad 2 Mechazilla 機械臂夾取回收（克服降落點火期
- 間單一引擎熄火），成為 SpaceX 首度回收 V3／Block 3 超重
- 型助推器，也是 Pad 2 首次夾取與史上第 4 次助推器夾取
- 。Ship 43 順利進入約 275 公里近地軌道，並於 22:30 UTC（台
- 北 12/22 06:30）確認完成部署全部 24 顆 Starlink V3 衛星。目
- 前 Ship 43 進入約 21 小時軌道滑行階段，若健康檢查通過
- ，預計於 2026-12-22 約 19:45 UTC（美東 14:45 EST／美中 13:45 CS
- T／台北 2026-12-23 03:45）返回 Starbase 嘗試塔架夾取，挑戰
- 史上首次軌道級火箭上下兩級同任務完全回收。日曆時
- 段更新為 2026-12-21 21:14 UTC 至 2026-12-22 20:00 UTC（涵蓋升空
- 至 Ship 43 返場夾取窗口）。可信度：已發射／進行中（
- 官方即時更新）。\n參考來源：\nhttps://www.nasaspaceflight.com
- /2026/11/ship-42-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhtt
- ps://www.starbaseevents.com/flights/16\nhttps://www.nasaspaceflight.com/20
- 26/10/spacex-flight-15-16-milestones/\nhttps://thespaceroad.com/articles/w
- hen-is-starship-flight-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps
- ://www.spacex.com/launches/starship-flight-15/\nhttps://arstechnica.com/sp
- ace/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-rem
- ain/\nhttps://compass.atfm.aero/public_svcdynamic/getfile?download=false&f
- ileuuid=0b72ef19-79ff-4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/s
- tatus/2128510909458899321\nhttps://x.com/NASASpaceflight/status/2128511630
- 166327534\nhttps://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespac
- edevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://te
- slanorth.com/2026/12/03/starship-flight-16-december-16-target/\nhttps://ww
- w.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/\nhttps:/
- /spacewiredaily.com/article/2026-12-05-ship-43-set-for-static-fire-as-boos
- ter-2/\nhttps://starshipdesk.com/predictions/\nhttps://www.space.com/space
- -exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starshi
- p-launch-with-full-duration-upper-stage-engine-test-video\nhttps://starshi
- pdesk.com/week/2026-W50/\nhttps://driveteslacanada.ca/news/starship-flight
- -16-hazard-windows/\nhttps://api.nextspaceflight.com/launches/agency/upcom
- ing/1/?search=\nhttps://starshipdesk.com/v/B23/\nhttps://www.youtube.com/w
- atch?v=SxKTwwmowts\nhttps://x.com/NASASpaceflight/status/21314655223529759
- 06\nhttps://x.com/SpaceNotices/status/2131353491721650363\nhttps://x.com/S
- paceNotices/status/2131458352462942714\nhttps://x.com/SpaceX/status/213179
- 4819584491979\nhttps://www.nasaspaceflight.com/2026/12/flight-16-testing-b
- ooster-24-arrives-ksc/\nhttps://x.com/SpaceNotices/status/2132051115382641
- 035\nhttps://www.spacex.com/launches/starship-flight-16\nhttps://x.com/Spa
- ceX/status/2132551060375933140\nhttps://arstechnica.com/space/2026/12/spac
- ex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/\nhtt
- ps://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-s
- uper-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-co
- ast-launch-video-photos\nhttps://myrgv.com/local-news/2026/12/14/spacex-se
- ts-target-date-for-planned-launch-at-boca-chica-beach/\nhttps://x.com/NASA
- Spaceflight/status/2132907746559164575\nhttps://x.com/SpaceNotices/status/
- 2132907382389063941\nhttps://driveteslacanada.ca/news/faa-starship-licence
- -flight-16-double-catch/\nhttps://starshipdesk.com/filings/\nhttps://x.com
- /SpaceX/status/2133995501670592889\nhttps://x.com/SpaceX/status/2134363928
- 826159404\nhttps://x.com/elonmusk/status/2134415601892540529\nhttps://x.co
- m/elonmusk/status/2134429297074925976\nhttps://x.com/SpaceX/status/2134754
- 168870969669\nhttps://x.com/SpaceX/status/2134762953823904135\nhttps://x.c
- om/elonmusk/status/2134756778826990060\nhttps://www.nasaspaceflight.com/20
- 26/12/starship-flight-16-catch-ship-booster/\nhttps://x.com/SpaceX/status/
- 2135121847352004900\nhttps://x.com/SpaceX/status/2135123539711697034\nhttp
- s://x.com/SpaceX/status/2135140756843069584\nhttps://x.com/SpaceX/status/2
- 135141196024430752\nhttps://www.space.com/news/live/spacex-starship-flight
- -16-live-updates-december-21-2026-starship-launch-double-landing-attempt\n
- 最後核對：2026-12-22（Asia/Taipei）
-LAST-MODIFIED:20261222T001500Z
+ 候與官方公告。\n重大里程碑完成（2026-12-23 核對）：Ship
+  43 在軌運行約 22 小時後，於美東 2026-12-22 約 13:50（18:50 
+ UTC）完成離軌點火重返大氣層，並於美東 14:45–14:46（19:
+ 45–19:46 UTC，台北時間 2026-12-23 03:45–03:46）由 Starbase Pad 
+ 2 發射塔筷子臂（Mechazilla）成功夾取回收。連同前一日 B
+ ooster 23 返場夾取成功，Starship Flight 16 成為人類航太史上
+ 首次在單次任務中完整回收整枚軌道級火箭兩級的里程
+ 碑（SpaceX 稱「Humanity now has a fully reusable rocket」）；24 顆
+  Starlink V3 衛星均已建立通訊並開始抬升軌道。Elon Musk 於
+  X 確認兩級（Booster 23 與 Ship 43）狀態良好，未來皆將再
+ 度飛行。\n可信度：確定（SpaceX 官方公布窗口，FAA 許可
+ 已於 12-14 生效；實際升空時刻仍可能因天候或技術因素
+ 滑移至 12-21／12-22 或 2027-01-04 之後）。\n進度更新（2026-1
+ 2-19 核對）：SpaceX 於 2026-12-18 宣布 Super Heavy 助推器已運
+ 抵 Starbase 發射台，發射窗口仍維持美中 12/20 15:00 CT 開窗
+  75 分鐘（台北 12/21 05:00–06:15），備份日 12/21–22。\n改
+ 期（2026-12-21 核對）：美中 2026-12-20（週日）推進劑加注
+ 期間因地面端推進劑系統發生明顯洩漏，發射控制團隊
+ 宣布中止當日發射嘗試（Elon Musk 另提及天氣不佳、船隻
+ 過近飛行路徑與發射台小故障）。SpaceX 官網與 X 公布改
+ 期至美中 2026-12-21（週一），維持同一個 75 分鐘發射窗
+ 口：15:00–16:15 CT（美東 16:00–17:15 ET、UTC 12/21 21:00–22:15
+ 、台北 12/22 05:00–06:15）；備用機會為 12/22，若仍無法發
+ 射將暫停並於 2027-01-04 重啟嘗試。前一版：12/20 21:00–22:
+ 15 UTC（台北 12/21 05:00–06:15）。\n發射與軌道進度更新（2
+ 026-12-22 核對）：Starship Flight 16（Booster 23＋Ship 43）已於 2
+ 026-12-21 21:14 UTC（美中 15:14 CST／台北 2026-12-22 05:14）自 Sta
+ rbase Pad 2 順利升空！約升空後 6.5 分鐘，Booster 23 成功由 
+ Pad 2 Mechazilla 機械臂夾取回收（克服降落點火期間單一引
+ 擎熄火），成為 SpaceX 首度回收 V3／Block 3 超重型助推器
+ ，也是 Pad 2 首次夾取與史上第 4 次助推器夾取。Ship 43 
+ 順利進入約 275 公里近地軌道，並於 22:30 UTC（台北 12/22 0
+ 6:30）確認完成部署全部 24 顆 Starlink V3 衛星。目前 Ship 43
+  進入約 21 小時軌道滑行階段，若健康檢查通過，預計於
+  2026-12-22 約 19:45 UTC（美東 14:45 EST／美中 13:45 CST／台北 2
+ 026-12-23 03:45）返回 Starbase 嘗試塔架夾取，挑戰史上首次
+ 軌道級火箭上下兩級同任務完全回收。日曆時段更新為 2
+ 026-12-21 21:14 UTC 至 2026-12-22 20:00 UTC（涵蓋升空至 Ship 43 返
+ 場夾取窗口）。可信度：已發射／進行中（官方即時更
+ 新）。\n參考來源：\nhttps://www.nasaspaceflight.com/2026/11/ship-4
+ 2-catch-future/\nhttps://starshipdesk.com/flights/F16/\nhttps://www.starba
+ seevents.com/flights/16\nhttps://www.nasaspaceflight.com/2026/10/spacex-fl
+ ight-15-16-milestones/\nhttps://thespaceroad.com/articles/when-is-starship
+ -flight-16/\nhttps://starshipdesk.com/week/2026-W48/\nhttps://www.spacex.c
+ om/launches/starship-flight-15/\nhttps://arstechnica.com/space/2026/11/nas
+ as-new-moon-plan-is-taking-shape-but-some-big-questions-remain/\nhttps://c
+ ompass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=0b72ef1
+ 9-79ff-4246-9f6d-123e559d59ec\nhttps://x.com/SpaceNotices/status/212851090
+ 9458899321\nhttps://x.com/NASASpaceflight/status/2128511630166327534\nhttp
+ s://www.youtube.com/watch?v=x_rFxgcgM6U\nhttps://ll.thespacedevs.com/2.3.0
+ /launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nhttps://teslanorth.com/20
+ 26/12/03/starship-flight-16-december-16-target/\nhttps://www.nasaspaceflig
+ ht.com/2026/12/ship-43-static-fire-booster-24-ksc/\nhttps://spacewiredaily
+ .com/article/2026-12-05-ship-43-set-for-static-fire-as-booster-2/\nhttps:/
+ /starshipdesk.com/predictions/\nhttps://www.space.com/space-exploration/la
+ unches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-f
+ ull-duration-upper-stage-engine-test-video\nhttps://starshipdesk.com/week/
+ 2026-W50/\nhttps://driveteslacanada.ca/news/starship-flight-16-hazard-wind
+ ows/\nhttps://api.nextspaceflight.com/launches/agency/upcoming/1/?search=
+ \nhttps://starshipdesk.com/v/B23/\nhttps://www.youtube.com/watch?v=SxKTwwm
+ owts\nhttps://x.com/NASASpaceflight/status/2131465522352975906\nhttps://x.
+ com/SpaceNotices/status/2131353491721650363\nhttps://x.com/SpaceNotices/st
+ atus/2131458352462942714\nhttps://x.com/SpaceX/status/2131794819584491979
+ \nhttps://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arr
+ ives-ksc/\nhttps://x.com/SpaceNotices/status/2132051115382641035\nhttps://
+ www.spacex.com/launches/starship-flight-16\nhttps://x.com/SpaceX/status/21
+ 32551060375933140\nhttps://arstechnica.com/space/2026/12/spacex-sets-next-
+ starship-flight-for-sunday-with-tweaks-to-catch-booster/\nhttps://www.spac
+ e.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-we
+ lcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-vi
+ deo-photos\nhttps://myrgv.com/local-news/2026/12/14/spacex-sets-target-dat
+ e-for-planned-launch-at-boca-chica-beach/\nhttps://x.com/NASASpaceflight/s
+ tatus/2132907746559164575\nhttps://x.com/SpaceNotices/status/2132907382389
+ 063941\nhttps://driveteslacanada.ca/news/faa-starship-licence-flight-16-do
+ uble-catch/\nhttps://starshipdesk.com/filings/\nhttps://x.com/SpaceX/statu
+ s/2133995501670592889\nhttps://x.com/SpaceX/status/2134363928826159404\nht
+ tps://x.com/elonmusk/status/2134415601892540529\nhttps://x.com/elonmusk/st
+ atus/2134429297074925976\nhttps://x.com/SpaceX/status/2134754168870969669
+ \nhttps://x.com/SpaceX/status/2134762953823904135\nhttps://x.com/elonmusk/
+ status/2134756778826990060\nhttps://www.nasaspaceflight.com/2026/12/starsh
+ ip-flight-16-catch-ship-booster/\nhttps://x.com/SpaceX/status/213512184735
+ 2004900\nhttps://x.com/SpaceX/status/2135123539711697034\nhttps://x.com/Sp
+ aceX/status/2135140756843069584\nhttps://x.com/SpaceX/status/2135141196024
+ 430752\nhttps://www.space.com/news/live/spacex-starship-flight-16-live-upd
+ ates-december-21-2026-starship-launch-double-landing-attempt\nhttps://x.co
+ m/SpaceX/status/2135462114399494413\nhttps://x.com/SpaceX/status/213546221
+ 0201907359\nhttps://x.com/SpaceX/status/2135491927021932996\nhttps://x.com
+ /elonmusk/status/2135465970013499459\nhttps://www.space.com/space-explorat
+ ion/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-
+ of-rocketry-success\n最後核對：2026-12-23（Asia/Taipei）
+LAST-MODIFIED:20261223T001200Z
 LOCATION:Pad 2\, Starbase\, Texas
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -522,9 +536,9 @@ SUMMARY:[SPCX] [官方] Starship 上層級（飛船）首次再飛（目
  標 2027 年年初）
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261201T003000Z
+DTSTAMP:20261223T001200Z
 UID:starship-ship-reflight-2027@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -547,17 +561,24 @@ DESCRIPTION:SpaceX 總裁 Gwynne Shotwell 在 2026-10-20 財報電話會
  morrowX 發言，確認 Ship 42 將退役供公開展示（地點未說明
  ，最可能在 Starbase）；Elon 並重申 2030 年約每年 10\,000 次
   Starship 發射的長期目標。首次飛船再飛日期仍未公布，
- 日曆日期不變。\n可信度：預計（公司高層公開目標，非
- 正式發射時間表）。\n參考來源：\nhttps://arstechnica.com/spac
- e/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2
- 027/\nhttps://x.com/elonmusk/status/2122092374016806969\nhttps://x.com/elo
- nmusk/status/2123220899264679988\nhttps://starlust.org/musk-says-spacex-wi
- ll-likely-put-starships-historic-flight-15-upper-stage-on-public-display/
- \nhttps://www.spacexfrance.com/ship-42-exposition/\nhttps://www.space.com/
- space-exploration/launches-spacecraft/spacex-will-retire-1st-starship-uppe
- r-stage-ever-caught-by-chopsticks-elon-musk-says\n最後核對：2026-12-1
- 7（Asia/Taipei）
-LAST-MODIFIED:20261201T003000Z
+ 日曆日期不變。\n補充（2026-12-23 核對）：Flight 16 的 Ship 
+ 43 與 Booster 23 於 2026-12-21 至 12-22 雙雙由發射塔夾取回收
+ 後，Elon Musk 於 2026-12-22 20:02 UTC 在 X 明確表示「Both ship an
+ d booster are in good shape and will be reflown」（飛船與助推器狀
+ 態均良好，將會再飛），確認繼 Ship 42 留作公開展示後
+ ，Ship 43 將成為首批投入再飛的 Starship 上層級候選。再
+ 飛確切日期尚未公布，日曆日期暫不變。\n可信度：預計
+ （公司高層公開目標，非正式發射時間表）。\n參考來源
+ ：\nhttps://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-we
+ ekly-starship-launches-by-early-2027/\nhttps://x.com/elonmusk/status/21220
+ 92374016806969\nhttps://x.com/elonmusk/status/2123220899264679988\nhttps:/
+ /starlust.org/musk-says-spacex-will-likely-put-starships-historic-flight-1
+ 5-upper-stage-on-public-display/\nhttps://www.spacexfrance.com/ship-42-exp
+ osition/\nhttps://www.space.com/space-exploration/launches-spacecraft/spac
+ ex-will-retire-1st-starship-upper-stage-ever-caught-by-chopsticks-elon-mus
+ k-says\nhttps://x.com/elonmusk/status/2135465970013499459\n最後核對：
+ 2026-12-23（Asia/Taipei）
+LAST-MODIFIED:20261223T001200Z
 LOCATION:SpaceX（發射場待公布）
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -727,9 +748,9 @@ SUMMARY:[SPCX] [官方] 2027 年 Starship 持續部署 Starlink V3；Starm
  ind 首批太空運算衛星發射（Elon：約 2027 第三季）
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
-DTSTAMP:20261203T001500Z
+DTSTAMP:20261223T001200Z
 UID:starmind-starlink-v3-2027@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -767,28 +788,33 @@ DESCRIPTION:Shotwell 在 2026-10-20 財報會表示，2027 年 Starship
  盛頓 GTC 發表與 SpaceX 共同設計的太空 AI 伺服器「Kyber Gal
  axy」（約 500 公斤，由 Vera Rubin NVL72 改裝），計畫明年首
  度搭載於 Starmind 衛星發射；呼應 Elon 所稱 2027 第三季首
- 批 Starmind 運算衛星。日曆日期不變。\n可信度：預計（
- 公司公開計畫）／首發時間為 Elon 說法（他自稱是猜測
- ）。\n參考來源：\nhttps://arstechnica.com/space/2026/10/spacex-will
- -attempt-to-reach-weekly-starship-launches-by-early-2027/\nhttps://spacefl
- ightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-s
- tarmind-data-center-satellites/\nhttps://www.investmentnews.com/equities/e
- lon-musk-touts-data-centers-in-space-at-baron-investment-conference/268925
- \nhttps://www.bbc.co.uk/news/articles/cwp836l8n1jgo\nhttps://x.com/elonmus
- k/status/2121501324663832873\nhttps://x.com/elonmusk/status/21216405412217
- 85669\nhttps://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bl
- t3284fad4ee39d97e/6b071287af911015536d731d/FCC_Authorizes_1_Million_Satell
- ites_for_Data_Centers_in_Space_PR_11-25-2026.pdf\nhttps://eu-assets.conten
- tstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506b
- b38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25
- -2026.pdf\nhttps://x.com/BrendanCarrFCC/status/2125623026918002860\nhttps:
- //x.com/elonmusk/status/2125630856140308743\nhttps://techcrunch.com/2026/1
- 1/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/\nhttps://ww
- w.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-millio
- n-satellite-orbital-data-center-constellation/\nhttps://www.chosun.com/eng
- lish/industry-en/2026/12/03/X3VCJNRHIBHRNOHMRRJC77F5VE/\n最後核對：20
- 26-12-17（Asia/Taipei）
-LAST-MODIFIED:20261203T001500Z
+ 批 Starmind 運算衛星。日曆日期不變。\n補充（2026-12-23 核
+ 對）：Flight 16 於 2026-12-21 成功部署 24 顆 Starlink V3 衛星
+ 並均已建立通訊；Elon Musk 於 2026-12-22 03:08 UTC 在 X 表示，
+ 隨著 Starship 運載能力與 Starlink 衛星頻寬同步提升，2028 
+ 年單次發射頻寬將推進至約 100 Tb/flight（高於先前所稱 >5
+ 0 Tb/s）。日曆日期不變。\n可信度：預計（公司公開計畫
+ ）／首發時間為 Elon 說法（他自稱是猜測）。\n參考來源
+ ：\nhttps://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-we
+ ekly-starship-launches-by-early-2027/\nhttps://spaceflightnow.com/2026/11/
+ 26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-
+ satellites/\nhttps://www.investmentnews.com/equities/elon-musk-touts-data-
+ centers-in-space-at-baron-investment-conference/268925\nhttps://www.bbc.co
+ .uk/news/articles/cwp836l8n1jgo\nhttps://x.com/elonmusk/status/21215013246
+ 63832873\nhttps://x.com/elonmusk/status/2121640541221785669\nhttps://eu-as
+ sets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3284fad4ee39d97e/6b
+ 071287af911015536d731d/FCC_Authorizes_1_Million_Satellites_for_Data_Center
+ s_in_Space_PR_11-25-2026.pdf\nhttps://eu-assets.contentstack.com/v3/assets
+ /blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_repo
+ rt_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf\nhttps://x
+ .com/BrendanCarrFCC/status/2125623026918002860\nhttps://x.com/elonmusk/sta
+ tus/2125630856140308743\nhttps://techcrunch.com/2026/11/25/fcc-approves-sp
+ acex-plan-to-put-ai-data-centers-in-space/\nhttps://www.satellitetoday.com
+ /connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-
+ data-center-constellation/\nhttps://www.chosun.com/english/industry-en/202
+ 6/12/03/X3VCJNRHIBHRNOHMRRJC77F5VE/\nhttps://x.com/elonmusk/status/2135210
+ 947665125883\n最後核對：2026-12-23（Asia/Taipei）
+LAST-MODIFIED:20261223T001200Z
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-wee
