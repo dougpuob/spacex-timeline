@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-23（Asia/Taipei）。
+ 12-24（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -1450,12 +1450,13 @@ TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/ussf491
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-21（范登堡，27 顆）
+SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-21（范登堡，27 顆，12/
+ 23 倒數中止待定新日期）
 DTSTART:20261223T200200Z
 DTEND:20261224T000200Z
-DTSTAMP:20261221T001500Z
+DTSTAMP:20261224T001500Z
 UID:starlink-15-21-2026-12@spacex-timeline
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261208T003000Z
@@ -1482,14 +1483,20 @@ DESCRIPTION:Falcon 9 自范登堡 SLC-4E 發射 27 顆 Starlink 衛星（G
  對）：SpaceX 官網任務頁改列美東 2026-12-23 15:02–19:02 ET（
  UTC 12/23 20:02–12/24 00:02，台北 12/24 04:02–08:02）；一級助
  推器仍為第 10 次飛行、降落 OCISLY。前一版：12/20 20:45–1
- 2/21 00:45 UTC（台北 12/21 04:45–08:45）。\n參考來源：\nhttps:
- //www.spacex.com/launches/sl-15-21\nhttps://ll.thespacedevs.com/2.3.0/laun
- ches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nhttps://www.spacex.com/launche
- s/\nhttps://x.com/SpaceflightNow/status/2134695128216605063\n最後核對
- ：2026-12-21（Asia/Taipei）
-LAST-MODIFIED:20261221T001500Z
+ 2/21 00:45 UTC（台北 12/21 04:45–08:45）。\n中止／待改期（20
+ 26-12-24 核對）：原定美西 2026-12-23 15:08 PT（UTC 23:08，台北
+  12/24 07:08）發射的 Falcon 9（B1095-10）於倒數 T-30 秒因飛行
+ 器闖入發射管制空域（Aircraft Range Violation）自動中止發
+ 射（Scrub）。SpaceX 官網任務頁已移除 12/23 發射時間，尚
+ 未公布新發射日期。\n參考來源：\nhttps://www.spacex.com/launc
+ hes/sl-15-21\nhttps://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406
+ c-bbd1-06a219930fb7/\nhttps://www.spacex.com/launches/\nhttps://x.com/Spac
+ eflightNow/status/2134695128216605063\nhttps://x.com/NASASpaceflight/statu
+ s/2135875814420033725\nhttps://x.com/SpaceflightNow/status/213587956484080
+ 0617\n最後核對：2026-12-24（Asia/Taipei）
+LAST-MODIFIED:20261224T001500Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/sl-15-21
 END:VEVENT
