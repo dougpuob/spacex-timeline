@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-24（Asia/Taipei）。
+ 12-25（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -1051,9 +1051,9 @@ SUMMARY:[SPCX] [Elon X] Starship 首次自佛羅里達 LC-39A 發射（Elo
  n：2027 年 1 月，日期未定）
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261221T001500Z
+DTSTAMP:20261225T001000Z
 UID:starship-first-lc39a-launch@spacex-timeline
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1148,45 +1148,52 @@ DESCRIPTION:Starship 首次自甘迺迪太空中心 LC-39A 發射的里程
  羅里達 LC-39A Starship 發射台完成首次推進劑加注操作，接
  下來將運回佛州 Gigabay 安裝引擎，並計畫於 2027 年 1 月
  進行靜態點火測試（Static Fire）。首飛目標仍為 2027 年 1 
- 月（日期未定），日曆日期不變。\n參考來源：\nhttps://ww
- w.nasaspaceflight.com/2026/11/ship-42-catch-future/\nhttps://starshipdesk.
- com/flights/F16/\nhttps://arstechnica.com/space/2026/11/nasas-new-moon-pla
- n-is-taking-shape-but-some-big-questions-remain/\nhttps://x.com/NASASpacef
- light/status/2128511630166327534\nhttps://www.youtube.com/watch?v=x_rFxgcg
- M6U\nhttps://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-2
- 4-ksc/\nhttps://x.com/NASASpaceflight/status/2128949538090025014\nhttps://
- www.spacex.com/updates#starship-to-florida\nhttps://x.com/SpaceX/status/21
- 30051577142538496\nhttps://teslanorth.com/2026/12/07/spacex-starship-flori
- da-starlink-v3/\nhttps://x.com/elonmusk/status/2130100684318290370\nhttps:
- //www.clickorlando.com/news/local/2026/12/08/spacex-starship-will-launch-f
- rom-florida-in-january-2027-elon-musk-says/\nhttps://www.space.com/space-e
- xploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-
- launch-with-full-duration-upper-stage-engine-test-video\nhttps://www.click
- orlando.com/news/local/2026/12/09/kennedy-space-center-director-says-stars
- hip-hardware-arriving-this-weekend-launch-possible-by-late-january/\nhttps
- ://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-
- heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-pho
- tos\nhttps://www.usatoday.com/story/tech/space/2026/12/11/spacex-starship-
- florida-booster-flight-test-16/93142555007/\nhttps://x.com/NASASpaceflight
- /status/2131865506328285642\nhttps://x.com/NASASpaceflight/status/21317732
- 24509964620\nhttps://x.com/SpaceX/status/2132196745656356975\nhttps://www.
- nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/\nhtt
- ps://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound
- -for-a-florida-launch-rolls-off-at-kennedy/\nhttps://www.launchphotography
- .com/Launch_Viewing_Guide.html\nhttps://www.space.com/space-exploration/la
- unches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-
- booster-to-florida-for-1st-space-coast-launch-video-photos\nhttps://ll.the
- spacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/\nhttps:
- //spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arriv
- es-in-florida-for-pre-launch-testing/\nhttps://x.com/SpaceX/status/2133251
- 222199275728\nhttps://teslanorth.com/2026/12/16/spacex-booster-24-vertical
- -florida-starship-pad/\nhttps://spacecoastwire.com/story/kennedy-space-cen
- ter-starship-booster-pad-39a-fuel-test-dec-18\nhttps://www.cbsnews.com/new
- s/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-r
- ocket/\nhttps://x.com/SpaceX/status/2134459230656864631\nhttps://x.com/Spa
- ceflightNow/status/2134456036060750129\n最後核對：2026-12-21（Asia/T
- aipei）
-LAST-MODIFIED:20261221T001500Z
+ 月（日期未定），日曆日期不變。\n補充進度（2026-12-25 
+ 核對）：NASASpaceflight 於 12/24 指出本任務（Flight 17，預期
+  SpaceX 隨發射頻率提升將逐步改用任務名稱取代飛行編號
+ ）由 Booster 24 與 Ship 44 執行；Ship 44 仍須先於 Starbase Masse
+ y's 完成靜態點火再海運赴佛羅里達，Booster 24 將於 Roberts
+  Road Gigabay 安裝 Raptor 引擎並在 LC-39A 進行靜態點火與首
+ 次全箭濕式演練（WDR），1 月底前發射仍有可能，但亦可
+ 能落於 2 月。日期暫維持 1 月底估算。\n參考來源：\nhttp
+ s://www.nasaspaceflight.com/2026/11/ship-42-catch-future/\nhttps://starshi
+ pdesk.com/flights/F16/\nhttps://arstechnica.com/space/2026/11/nasas-new-mo
+ on-plan-is-taking-shape-but-some-big-questions-remain/\nhttps://x.com/NASA
+ Spaceflight/status/2128511630166327534\nhttps://www.youtube.com/watch?v=x_
+ rFxgcgM6U\nhttps://www.nasaspaceflight.com/2026/12/ship-43-static-fire-boo
+ ster-24-ksc/\nhttps://x.com/NASASpaceflight/status/2128949538090025014\nht
+ tps://www.spacex.com/updates#starship-to-florida\nhttps://x.com/SpaceX/sta
+ tus/2130051577142538496\nhttps://teslanorth.com/2026/12/07/spacex-starship
+ -florida-starlink-v3/\nhttps://x.com/elonmusk/status/2130100684318290370\n
+ https://www.clickorlando.com/news/local/2026/12/08/spacex-starship-will-la
+ unch-from-florida-in-january-2027-elon-musk-says/\nhttps://www.space.com/s
+ pace-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-sta
+ rship-launch-with-full-duration-upper-stage-engine-test-video\nhttps://www
+ .clickorlando.com/news/local/2026/12/09/kennedy-space-center-director-says
+ -starship-hardware-arriving-this-weekend-launch-possible-by-late-january/
+ \nhttps://www.space.com/space-exploration/launches-spacecraft/spacex-ships
+ -super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-co
+ ast-photos\nhttps://www.usatoday.com/story/tech/space/2026/12/11/spacex-st
+ arship-florida-booster-flight-test-16/93142555007/\nhttps://x.com/NASASpac
+ eflight/status/2131865506328285642\nhttps://x.com/NASASpaceflight/status/2
+ 131773224509964620\nhttps://x.com/SpaceX/status/2132196745656356975\nhttps
+ ://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ks
+ c/\nhttps://spaceflightnow.com/2026/12/13/watch-live-first-starship-booste
+ r-bound-for-a-florida-launch-rolls-off-at-kennedy/\nhttps://www.launchphot
+ ography.com/Launch_Viewing_Guide.html\nhttps://www.space.com/space-explora
+ tion/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-st
+ arship-booster-to-florida-for-1st-space-coast-launch-video-photos\nhttps:/
+ /ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/
+ \nhttps://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-boost
+ er-arrives-in-florida-for-pre-launch-testing/\nhttps://x.com/SpaceX/status
+ /2133251222199275728\nhttps://teslanorth.com/2026/12/16/spacex-booster-24-
+ vertical-florida-starship-pad/\nhttps://spacecoastwire.com/story/kennedy-s
+ pace-center-starship-booster-pad-39a-fuel-test-dec-18\nhttps://www.cbsnews
+ .com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super
+ -heavy-rocket/\nhttps://x.com/SpaceX/status/2134459230656864631\nhttps://x
+ .com/SpaceflightNow/status/2134456036060750129\nhttps://x.com/NASASpacefli
+ ght/status/2136126486205587559\n最後核對：2026-12-25（Asia/Taipei）
+LAST-MODIFIED:20261225T001000Z
 LOCATION:LC-39A\, Kennedy Space Center\, Florida
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1382,81 +1389,12 @@ URL:https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiv
  53.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 USSF-491（"R-8"，SDN Backbone，范登
- 堡）（已發射）
-DTSTART:20261217T061916Z
-DTEND:20261217T064916Z
-DTSTAMP:20261218T000500Z
-UID:ussf-r8-2026-12@spacex-timeline
-SEQUENCE:6
-CATEGORIES:SpaceX,時間表
-CLASS:PUBLIC
-CREATED:20261208T003000Z
-DESCRIPTION:美國太空軍機密任務 USSF-xxx（代號 "R-8"，正式
- 編號未定）：Falcon 9 自范登堡 SLC-4E 發射，一級預計降落
- 太平洋無人船 OCISLY。Launch Library 於 2026-12-07 依 NASASpacefli
- ght 論壇資訊新增，列 NET 2026-12-16 02:35 UTC（美西 12-15 18:35
-  PT，台北 12-16 10:35），窗口 4 小時（台北 10:35–14:35），
- 狀態「待確認（TBC）」。Launch Library 稱酬載可能是 SDN Bac
- kbone（太空資料網路骨幹）計畫的一批 Starshield 衛星，屬
- 推測、非官方說明。SpaceX 官網核對時尚未列出本任務。
- \n核對（2026-12-09）：Launch Library 仍列 NET 12-16 02:35 UTC（台
- 北 10:35）、狀態 TBC；SpaceX 官網尚未上架。時段不變。\n
- 改期（2026-12-11 核對）：Launch Library 12-10 22:32 UTC 依 FAA 空
- 管系統指揮中心（ATCSCC）太空作業公告，更新為 NET 12-17 
- 02:21 UTC（美西 12-16 18:21 PT，台北 12-17 10:21），窗口 4 小
- 時（台北 10:21–14:21），狀態仍為待確認（TBC）；SpaceX 
- 官網仍未上架本任務。前一版：NET 12-16 02:35 UTC（台北 12-
- 16 10:35–14:35）。\n更名（2026-12-13 核對）：Next Spaceflight 
- 發射清單與任務頁已列本任務正式名稱為 USSF-491（SDN Back
- bone，代號 "R-8"），說明酬載為太空軍 SDN（太空資料網路
- ）骨幹低軌星系。時刻不變：NET 12-17 02:21 UTC（台北 12-17 
- 10:21），窗口 4 小時（台北 10:21–14:21）。SpaceX 官網任務
- 頁截至核對時尚未能讀到內容。前一版標題：USSF-xxx "R-8"
- 。\n官方公布（2026-12-14 核對）：SpaceX 官網已上架 USSF-491
-  任務頁：目標 12-16（週三）18:21 PT 開窗、窗口 4 小時（U
- TC 12-17 02:21–06:21，台北 12-17 10:21–14:21），備份 12-17（
- 週四）18:07 PT（台北 12-18 10:07）；時段與先前追蹤相同。
- Launch Library 12-12 改為 Go，一級 B1093，降落太平洋無人船 O
- CISLY。酬載為 SDN 骨幹的說法仍屬追蹤網站資訊，官網未
- 說明酬載。來源標籤由 [媒體] 改為 [官方]、狀態改為確
- 定。\n改期（2026-12-17 核對）：SpaceX 官網 12-16 把開窗時
- 刻由 18:21 PT 延後到 20:16 PT（12-16 週三），窗口仍 4 小時
- （UTC 12-17 04:16–08:16，台北 12-17 12:16–16:16）；備份 12-17
- （週四）18:07 PT（台北 12-18 10:07）。Launch Library 12-16 記錄
- 先改 02:25 UTC、再改 04:16 UTC（T-0 04:16:56 UTC，狀態 Go）；Sp
- aceflight Now 12-16 14:26 EST 更新同為 20:16 PST（04:16 UTC），一
- 級 B1093 第 19 飛，降落無人船 OCISLY。核對時（台北 12-17 0
- 8:30）尚未發射。前一版：台北 12-17 10:21–14:21。\n可信度
- ：確定（官方已確認發射成功；酬載細節為追蹤網站推
- 測）。\n已發射（2026-12-18 核對）：SpaceX 官網確認 Falcon 9
-  已於美西 12-16（週三）22:19 PT（UTC 12-17 06:19:16，台北 12-1
- 7 14:19:16）自范登堡 SLC-4E 成功升空執行 USSF-491 任務；一
- 級 B1093 完成第 19 次飛行並成功降落太平洋無人船 OCISLY
- 。日曆改為實際升空時刻（台北 12-17 14:19–14:49）。\n參
- 考來源：\nhttps://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417
- e-a36c-905f046c602f/\nhttps://forum.nasaspaceflight.com/index.php?topic=66
- 671.msg2847306#msg2847306\nhttps://www.fly.faa.gov/adv/adv_spt.jsp\nhttps:
- //nextspaceflight.com/launches/details/8338/\nhttps://www.spacex.com/launc
- hes/ussf491\nhttps://spaceflightnow.com/2026/12/16/live-coverage-spacex-fa
- lcon-to-launch-data-satellites-for-the-u-s-space-force/\nhttps://www.space
- .com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-fo
- rce-classified-ussf-491-mission\n最後核對：2026-12-18（Asia/Taipei
- ）
-LAST-MODIFIED:20261218T000500Z
-LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.spacex.com/launches/ussf491
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-21（范登堡，27 顆，12/
- 23 倒數中止待定新日期）
-DTSTART:20261223T200200Z
-DTEND:20261224T000200Z
-DTSTAMP:20261224T001500Z
+SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-21（范登堡，27 顆）
+DTSTART:20261226T191800Z
+DTEND:20261226T231800Z
+DTSTAMP:20261225T001000Z
 UID:starlink-15-21-2026-12@spacex-timeline
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261208T003000Z
@@ -1488,25 +1426,30 @@ DESCRIPTION:Falcon 9 自范登堡 SLC-4E 發射 27 顆 Starlink 衛星（G
   12/24 07:08）發射的 Falcon 9（B1095-10）於倒數 T-30 秒因飛行
  器闖入發射管制空域（Aircraft Range Violation）自動中止發
  射（Scrub）。SpaceX 官網任務頁已移除 12/23 發射時間，尚
- 未公布新發射日期。\n參考來源：\nhttps://www.spacex.com/launc
- hes/sl-15-21\nhttps://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406
- c-bbd1-06a219930fb7/\nhttps://www.spacex.com/launches/\nhttps://x.com/Spac
- eflightNow/status/2134695128216605063\nhttps://x.com/NASASpaceflight/statu
- s/2135875814420033725\nhttps://x.com/SpaceflightNow/status/213587956484080
- 0617\n最後核對：2026-12-24（Asia/Taipei）
-LAST-MODIFIED:20261224T001500Z
+ 未公布新發射日期。\n改期（2026-12-25 核對）：SpaceX 官網
+ 任務頁已重新排定發射窗口為美東 2026-12-26 14:18–18:18 ET
+ （UTC 12/26 19:18–23:18，台北 12/27 03:18–07:18）；一級助推
+ 器仍為第 10 次飛行、降落太平洋無人船 OCISLY。狀態由待
+ 定恢復為確定。前一版：12/23 倒數 T-30 秒中止待定新日
+ 期。\n參考來源：\nhttps://www.spacex.com/launches/sl-15-21\nhttps:/
+ /ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/
+ \nhttps://www.spacex.com/launches/\nhttps://x.com/SpaceflightNow/status/21
+ 34695128216605063\nhttps://x.com/NASASpaceflight/status/213587581442003372
+ 5\nhttps://x.com/SpaceflightNow/status/2135879564840800617\n最後核對
+ ：2026-12-25（Asia/Taipei）
+LAST-MODIFIED:20261225T001000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/sl-15-21
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-19（范登堡，27 顆）
-DTSTART:20261230T182100Z
-DTEND:20261230T222100Z
-DTSTAMP:20261221T001500Z
+DTSTART:20270102T173800Z
+DTEND:20270102T213800Z
+DTSTAMP:20261225T001000Z
 UID:starlink-15-19-2026-12@spacex-timeline
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261209T003000Z
@@ -1539,11 +1482,15 @@ DESCRIPTION:Falcon 9 自范登堡 SLC-4E 發射 27 顆 Starlink 衛星（G
  ：SpaceX 官網任務頁改列美東 2026-12-30 13:21–17:21 ET（UTC 12
  /30 18:21–22:21，台北 12/31 02:21–06:21）；一級助推器仍為
  第 16 次飛行、降落 OCISLY。前一版：12/23 20:02–12/24 00:02 U
- TC（台北 12/24 04:02–08:02）。\n參考來源：\nhttps://www.spacex
- .com/launches/sl-15-19\nhttps://ll.thespacedevs.com/2.3.0/launches/935c53f
- 8-218c-425f-9644-6d083e9aa2fc/\nhttps://www.spacex.com/launches/\n最後
- 核對：2026-12-21（Asia/Taipei）
-LAST-MODIFIED:20261221T001500Z
+ TC（台北 12/24 04:02–08:02）。\n改期（2026-12-25 核對）：Spa
+ ceX 官網發射清單與任務頁更新窗口為美東 2027-01-02 12:38
+ –16:38 ET（UTC 2027-01-02 17:38–21:38，台北 2027-01-03 01:38–05:
+ 38）；一級助推器仍為第 16 次飛行、降落 OCISLY。前一版
+ ：12/30 18:21–22:21 UTC（台北 12/31 02:21–06:21）。\n參考來
+ 源：\nhttps://www.spacex.com/launches/sl-15-19\nhttps://ll.thespacedevs.
+ com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/\nhttps://www.spac
+ ex.com/launches/\n最後核對：2026-12-25（Asia/Taipei）
+LAST-MODIFIED:20261225T001000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1592,11 +1539,11 @@ URL:https://spacecoastwire.com/story/kennedy-space-center-starship-booster
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 USSF-494（范登堡 SLC-4E）
-DTSTART:20261228T014800Z
-DTEND:20261228T054800Z
-DTSTAMP:20261219T001500Z
+DTSTART:20261230T012000Z
+DTEND:20261230T052000Z
+DTSTAMP:20261225T001000Z
 UID:ussf-494-2026-12@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261219T001500Z
@@ -1609,9 +1556,15 @@ DESCRIPTION:美國太空軍國家安全發射任務 USSF-494，Falcon 9
  、Transporter-18、USSF-380 與 22 次 Starlink 任務），發射後降
  落太平洋無人船 Of Course I Still Love You（OCISLY）。\n可信度
  ：確定（SpaceX 官網已公告任務頁與精確發射窗口）。\n
- 參考來源：\nhttps://www.spacex.com/launches/ussf494\nhttps://www.spac
- ex.com/launches/\n最後核對：2026-12-19（Asia/Taipei）
-LAST-MODIFIED:20261219T001500Z
+ 改期（2026-12-25 核對）：SpaceX 官網發射清單與 USSF-494 任
+ 務頁最新窗口更新為美東 2026-12-29 20:20 ET – 12-30 00:20 ET
+ （UTC 12/30 01:20–05:20，台北 12/30 09:20–13:20）；任務頁內
+ 文仍保留原 12/27 文字，惟排程標頭與官網總表均已更新
+ 為 12/29 20:20 ET。前一版：12/28 01:48–05:48 UTC（台北 12/28 09
+ :48–13:48）。\n參考來源：\nhttps://www.spacex.com/launches/ussf49
+ 4\nhttps://www.spacex.com/launches/\n最後核對：2026-12-25（Asia/Taip
+ ei）
+LAST-MODIFIED:20261225T001000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
