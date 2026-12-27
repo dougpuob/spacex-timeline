@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-26（Asia/Taipei）。
+ 12-27（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -108,58 +108,6 @@ LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.nextspaceflight.com/launches/details/7896/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 Amazon Leo LF-04（卡納維爾角 SLC-40
- ）（已發射）
-DTSTART:20261219T111800Z
-DTEND:20261219T114800Z
-DTSTAMP:20261220T001000Z
-UID:amazon-leo-lf-04-2026-12@spacex-timeline
-SEQUENCE:2
-CATEGORIES:SpaceX,時間表
-CLASS:PUBLIC
-CREATED:20261201T003000Z
-DESCRIPTION:Amazon Leo（原 Project Kuiper）衛星組網任務 LF-04，
- 由 Falcon 9 自卡納維爾角 SLC-40 發射。\n時程（2026-11-26 首
- 次列入）：Launch Library／NextLiftoff 於 2026-11-24 更新為 NET 2
- 026 年 12 月（月份精度，狀態 TBD）；Next Spaceflight 亦列 NE
- T 2026 年 12 月。尚無精確時刻，日曆日期 12-31 僅為月份
- 估算，不是發射日。Ars Technica 2026-11 報導 Amazon 因 ULA 交
- 付不足而加重使用 Falcon 9 與 Ariane 6。\n核對（2026-11-30）
- ：Launch Photography 發射觀看指南仍寫「12 月 TBA」，並列出
- 下一批 Amazon Leo（LF-05）為 2027 年 1 月 TBA（另列為獨立事
- 件）。日曆日期不變。\n改期（2026-12-10 核對，官方公布
- ）：SpaceX 官網已上架 LF-04 任務頁，目標 2026-12-19（週六
- ）03:53 ET 升空、窗口至 06:18 ET（UTC 08:53–11:18，台北 12-19
-  16:53–19:18）；備份機會 12-20（週日）03:32 ET 起（台北 12
- -20 16:32）。載 24 顆 Amazon Leo 衛星；一級為第 30 次飛行（
- 曾發射 Ax-2、Euclid、Ax-3、CRS-30 等與 22 次 Starlink），降落
- 大西洋無人船 A Shortfall of Gravitas。Launch Library 12-09 更新
- 為 NET 12-19 08:53 UTC、狀態 Go；Amazon 亦公告下一次任務定
- 於 12-19。前一版：NET 2026 年 12 月（日曆 12-31 為月份估算
- ）。來源標籤 [媒體] → [官方]。\n已發射（2026-12-20 核對
- ）：受天候延後至窗口尾端，Falcon 9（B1080-30，第 30 次飛
- 行）已於美東 2026-12-19 06:18 ET（UTC 11:18，台北 2026-12-19 19:
- 18）自卡納維爾角 SLC-40 成功升空，一級助推器降落大西
- 洋無人船 A Shortfall of Gravitas，24 顆 Amazon Leo 衛星於 12:24 U
- TC 確認全數成功部署。事件時間更新為實際升空時刻。\n
- 可信度：確定（SpaceX 官方已確認發射與衛星部署完成）
- 。\n參考來源：\nhttps://nextliftoff.com/launch/amazon-leo-lf-04-9b9d
- b235\nhttps://www.launchphotography.com/Launch_Viewing_Guide.html\nhttps:/
- /www.nextspaceflight.com/launches/details/8149/\nhttps://ll.thespacedevs.c
- om/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/\nhttps://arstechni
- ca.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fa
- ils-to-deliver/\nhttps://www.spacex.com/launches/lf-04\nhttps://pubt.io/vi
- ew/3D68535021399405D1D463E60F8ACCB565BE45FD\nhttps://x.com/SpaceX/status/2
- 134247092012929032\nhttps://x.com/SpaceX/status/2134263723246211419\nhttps
- ://x.com/SpaceX/status/2134284318491251151\n最後核對：2026-12-20（As
- ia/Taipei）
-LAST-MODIFIED:20261220T001000Z
-LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.spacex.com/launches/lf-04
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Falcon 9 Amazon Leo LF-05（卡納維爾角，NET 
@@ -472,13 +420,13 @@ TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/starship-flight-16
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [媒體] Falcon Heavy Griffin Mission One（NET 2027年1月
- 下旬，日期未定）
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-DTSTAMP:20261208T003000Z
+SUMMARY:[SPCX] [媒體] Falcon Heavy Griffin Mission One（NET 2027年2月
+ ，日期未定）
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261227T002000Z
 UID:griffin-mission-one-2027@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -494,11 +442,17 @@ DESCRIPTION:Astrobotic Griffin 月球著陸器（NASA CLPS）由 Falcon He
  ch Library 狀態 TBD、NET 2027-01。日曆由 2027-01-06（前一版 NET
  ）改為 2027-01-25 全日，僅代表「1 月下旬」估算，非官方
  日期。\n可信度：預計（追蹤來源，官方未公布日期）。
- \n參考來源：\nhttps://www.nextspaceflight.com/launches/details/6759/
- \nhttps://www.launchphotography.com/Launch_Viewing_Guide.html\nhttps://ll.
- thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/\n最
- 後核對：2026-12-17（Asia/Taipei）
-LAST-MODIFIED:20261208T003000Z
+ \n改期（2026-12-27 核對）：Launch Library 於 2026-12-26 11:41 UTC 
+ 依 Spaceflight Now 發射時程，把 Griffin Mission One 由 NET 2027 
+ 年 1 月（下旬）改為 NET 2027 年 2 月（月份精度，狀態 TBD
+ ）。日曆由 2027-01-25 移到 2027-02-28 全日，僅代表「不早
+ 於 2 月、日期未定」的月份估算，非官方日期。前一版
+ ：2027-01-25（1 月下旬估算）。\n參考來源：\nhttps://www.next
+ spaceflight.com/launches/details/6759/\nhttps://www.launchphotography.com/
+ Launch_Viewing_Guide.html\nhttps://ll.thespacedevs.com/2.3.0/launches/d3bd
+ 7fb2-fac6-49fc-ae52-cee07d2fde67/\nhttps://spaceflightnow.com/launch-sched
+ ule/\n最後核對：2026-12-27（Asia/Taipei）
+LAST-MODIFIED:20261227T002000Z
 LOCATION:LC-39A\, Kennedy Space Center\, Florida
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1370,12 +1324,13 @@ URL:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-
  in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-21（范登堡，27 顆）
-DTSTART:20261226T200000Z
-DTEND:20261226T231800Z
-DTSTAMP:20261226T001000Z
+SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-21（已發射：范登堡，
+ 27 顆）
+DTSTART:20261226T222802Z
+DTEND:20261226T233053Z
+DTSTAMP:20261227T002000Z
 UID:starlink-15-21-2026-12@spacex-timeline
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261208T003000Z
@@ -1392,39 +1347,48 @@ DESCRIPTION:Falcon 9 自范登堡 SLC-4E 發射 27 顆 Starlink 衛星（G
  2026-12-19 11:35–15:35 ET（UTC 16:35–20:35，美西 08:35–12:35 PT
  ，台北 12-20 00:35–04:35）；Launch Library 12-10 同步更新為 NE
  T 12-19 16:35 UTC、狀態 Go。前一版：12-18 窗口 21:14–01:14 UTC
- （台北 12-19 05:14–09:14）。\n可信度：確定（官方已公布
- 日期；時刻來自 Launch Library，可能調整）。\n改期（2026-1
- 2-19 核對）：SpaceX 官網任務頁改列美東 2026-12-20 15:45–19:
- 45 ET（UTC 20:45–12/21 00:45，台北 12/21 04:45–08:45）；一級
- 助推器改為第 10 次飛行（曾發射 GPS III-8、USSF-432、OneWeb 
- Launch 21 與 6 次 Starlink，降落 OCISLY）。前一版：12-19 16:35
- –20:35 UTC（台北 12-20 00:35–04:35）。\n改期（2026-12-21 核
- 對）：SpaceX 官網任務頁改列美東 2026-12-23 15:02–19:02 ET（
- UTC 12/23 20:02–12/24 00:02，台北 12/24 04:02–08:02）；一級助
- 推器仍為第 10 次飛行、降落 OCISLY。前一版：12/20 20:45–1
- 2/21 00:45 UTC（台北 12/21 04:45–08:45）。\n中止／待改期（20
- 26-12-24 核對）：原定美西 2026-12-23 15:08 PT（UTC 23:08，台北
-  12/24 07:08）發射的 Falcon 9（B1095-10）於倒數 T-30 秒因飛行
- 器闖入發射管制空域（Aircraft Range Violation）自動中止發
- 射（Scrub）。SpaceX 官網任務頁已移除 12/23 發射時間，尚
- 未公布新發射日期。\n改期（2026-12-25 核對）：SpaceX 官網
- 任務頁已重新排定發射窗口為美東 2026-12-26 14:18–18:18 ET
- （UTC 12/26 19:18–23:18，台北 12/27 03:18–07:18）；一級助推
- 器仍為第 10 次飛行、降落太平洋無人船 OCISLY。狀態由待
- 定恢復為確定。前一版：12/23 倒數 T-30 秒中止待定新日
- 期。\n改期（2026-12-26 核對）：Launch Library／NextLiftoff 於 2
- 026-12-25 20:46 UTC 將目標發射時刻由 19:18 UTC 微調延後至 202
- 6-12-26 20:00 UTC（美西 12/26 12:00 PST，台北 2026-12-27 04:00），
- 窗口尾端維持 23:18 UTC（台北 12/27 07:18）；一級助推器 B10
- 95 第 10 次飛行，擬降落 OCISLY。前一版：2026-12-26 19:18–23
- :18 UTC。\n參考來源：\nhttps://www.spacex.com/launches/sl-15-21\nhtt
- ps://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930f
- b7/\nhttps://www.spacex.com/launches/\nhttps://x.com/SpaceflightNow/status
- /2134695128216605063\nhttps://x.com/NASASpaceflight/status/213587581442003
- 3725\nhttps://x.com/SpaceflightNow/status/2135879564840800617\nhttps://nex
- tliftoff.com/launch/starlink-group-15-21-3cdb9dee\n最後核對：2026-12-
- 26（Asia/Taipei）
-LAST-MODIFIED:20261226T001000Z
+ （台北 12-19 05:14–09:14）。\n可信度：確定（SpaceX 官方已
+ 確認發射與衛星部署完成）。\n改期（2026-12-19 核對）：S
+ paceX 官網任務頁改列美東 2026-12-20 15:45–19:45 ET（UTC 20:45
+ –12/21 00:45，台北 12/21 04:45–08:45）；一級助推器改為第 
+ 10 次飛行（曾發射 GPS III-8、USSF-432、OneWeb Launch 21 與 6 次
+  Starlink，降落 OCISLY）。前一版：12-19 16:35–20:35 UTC（台
+ 北 12-20 00:35–04:35）。\n改期（2026-12-21 核對）：SpaceX 官
+ 網任務頁改列美東 2026-12-23 15:02–19:02 ET（UTC 12/23 20:02–1
+ 2/24 00:02，台北 12/24 04:02–08:02）；一級助推器仍為第 10 
+ 次飛行、降落 OCISLY。前一版：12/20 20:45–12/21 00:45 UTC（
+ 台北 12/21 04:45–08:45）。\n中止／待改期（2026-12-24 核對
+ ）：原定美西 2026-12-23 15:08 PT（UTC 23:08，台北 12/24 07:08）
+ 發射的 Falcon 9（B1095-10）於倒數 T-30 秒因飛行器闖入發射
+ 管制空域（Aircraft Range Violation）自動中止發射（Scrub）。
+ SpaceX 官網任務頁已移除 12/23 發射時間，尚未公布新發射
+ 日期。\n改期（2026-12-25 核對）：SpaceX 官網任務頁已重新
+ 排定發射窗口為美東 2026-12-26 14:18–18:18 ET（UTC 12/26 19:18
+ –23:18，台北 12/27 03:18–07:18）；一級助推器仍為第 10 次
+ 飛行、降落太平洋無人船 OCISLY。狀態由待定恢復為確定
+ 。前一版：12/23 倒數 T-30 秒中止待定新日期。\n改期（202
+ 6-12-26 核對）：Launch Library／NextLiftoff 於 2026-12-25 20:46 UTC 
+ 將目標發射時刻由 19:18 UTC 微調延後至 2026-12-26 20:00 UTC（
+ 美西 12/26 12:00 PST，台北 2026-12-27 04:00），窗口尾端維持 2
+ 3:18 UTC（台北 12/27 07:18）；一級助推器 B1095 第 10 次飛行
+ ，擬降落 OCISLY。前一版：2026-12-26 19:18–23:18 UTC。\n已發
+ 射（2026-12-27 核對）：Launch Library 窗口內再微調後，Falcon
+  9（B1095-10，第 10 次飛行）已於美西 2026-12-26 14:28 PST（UTC
+  22:28，台北 2026-12-27 06:28）自范登堡 SLC-4E 升空；SpaceX 於
+  23:30 UTC（台北 07:30）在 X 確認 27 顆 Starlink 衛星部署成
+ 功。Spaceflight Now 指出這是 10 月 30 日以來首次 Falcon 9 發
+ 射 V2 Mini Starlink。事件時間更新為實際升空至部署確認。
+ \n參考來源：\nhttps://www.spacex.com/launches/sl-15-21\nhttps://ll.th
+ espacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nhttps
+ ://www.spacex.com/launches/\nhttps://x.com/SpaceflightNow/status/213469512
+ 8216605063\nhttps://x.com/NASASpaceflight/status/2135875814420033725\nhttp
+ s://x.com/SpaceflightNow/status/2135879564840800617\nhttps://nextliftoff.c
+ om/launch/starlink-group-15-21-3cdb9dee\nhttps://x.com/NASASpaceflight/sta
+ tus/2136952438892667228\nhttps://x.com/SpaceX/status/2136968018433642959\n
+ https://x.com/SpaceX/status/2136975877590450682\nhttps://spaceflightnow.co
+ m/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-
+ the-west-coast-after-delays/\n最後核對：2026-12-27（Asia/Taipei）
+LAST-MODIFIED:20261227T002000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
