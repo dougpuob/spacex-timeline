@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-27（Asia/Taipei）。
+ 12-28（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -1221,9 +1221,9 @@ SUMMARY:[SPCX] [官方] SpaceX 與 Elon 配捐股份已轉入 920 萬個
  美國兒童 Trump Accounts（12/21 提前完成首批發放）
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261222T001500Z
+DTSTAMP:20261228T001500Z
 UID:spacex-trump-accounts-share-2026-12@spacex-timeline
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -1291,33 +1291,38 @@ DESCRIPTION:SpaceX 2026-11-25（美東）投資人公告：承諾向每一
  -12-31 前出生之符合資格兒童皆可領取，申領期限至 2028 
  年 12 月）。來源標籤由 [Elon X] 升格為 [官方]，日期由 20
  26-12-22 改為 2026-12-21。可信度：已完成（官方與美國財政
- 部公告）。\n參考來源：\nhttps://x.com/elonmusk/status/2125832205
- 301878841\nhttps://x.com/elonmusk/status/2125797463047258119\nhttps://x.co
- m/elonmusk/status/2126064597039997254\nhttps://x.com/SpaceX/status/2125671
- 356339499494\nhttps://ir.spacex.com/updates/releases-details/2026/SpaceX-t
- o-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx
- \nhttps://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts\nhttp
- s://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html\nhttps://
- www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html\nhttps://indiane
- xpress.com/article/world/us-news/elon-musk-2-spacex-shares-every-us-child-
- trump-account-dateline-10979085/\nhttps://x.com/elonmusk/status/2129706654
- 359036267\nhttps://x.com/elonmusk/status/2130386278852198891\nhttps://x.co
- m/michaeldell/status/2130355739101180104\nhttps://www.fool.com/investing/2
- 026/12/13/spacex-shares-have-started-arriving-in-trump-accounts-here-s-whe
- n-to-expect-your-child-s/\nhttps://www.businessinsider.com/check-your-trum
- p-account-a-spacex-share-may-be-waiting-2026-12\nhttps://trumpaccounts.gov
- /news/trump-accounts-receive-first-spacex-shares/\nhttps://www.cbsnews.com
- /news/spacex-shares-deposited-trump-accounts/\nhttps://x.com/elonmusk/stat
- us/2132973758302548014\nhttps://www.cnbc.com/2026/12/17/trump-accounts-spa
- cex-shares.html\nhttps://www.prnewswire.com/news-releases/spacex-announces
- -lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-acc
- ounts-302970153.html\nhttps://x.com/elonmusk/status/2133749787044540649\nh
- ttps://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-th
- e-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/\nhttps://content
- .govdelivery.com/accounts/USTREAS/bulletins/4373b9c\nhttps://x.com/elonmus
- k/status/2135050659636400221\nhttps://www.cnbc.com/2026/12/21/spacex-trump
- -accounts.html\n最後核對：2026-12-22（Asia/Taipei）
-LAST-MODIFIED:20261222T001500Z
+ 部公告）。\n補充（Elon X，2026-12-27 02:15 UTC／台北 10:15）
+ ：Elon 表示 SpaceX 將「盡快」向首批轉移（上週）之後才
+ 完成帳戶認領的每位美國兒童轉入 2 股（公司與他個人
+ 各 1 股的說法延伸）；未給日期，日曆日期不變。\n參考
+ 來源：\nhttps://x.com/elonmusk/status/2125832205301878841\nhttps://x.co
+ m/elonmusk/status/2125797463047258119\nhttps://x.com/elonmusk/status/21260
+ 64597039997254\nhttps://x.com/SpaceX/status/2125671356339499494\nhttps://i
+ r.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Ge
+ neration-of-Americans-2026-r_LYQ5cH94/default.aspx\nhttps://www.axios.com/
+ 2026/11/26/musk-spacex-shares-trump-accounts\nhttps://www.cnbc.com/2026/11
+ /25/spacex-musk-trump-account-stock.html\nhttps://www.cnbc.com/2026/11/27/
+ spacex-shares-musk-donations.html\nhttps://indianexpress.com/article/world
+ /us-news/elon-musk-2-spacex-shares-every-us-child-trump-account-dateline-1
+ 0979085/\nhttps://x.com/elonmusk/status/2129706654359036267\nhttps://x.com
+ /elonmusk/status/2130386278852198891\nhttps://x.com/michaeldell/status/213
+ 0355739101180104\nhttps://www.fool.com/investing/2026/12/13/spacex-shares-
+ have-started-arriving-in-trump-accounts-here-s-when-to-expect-your-child-s
+ /\nhttps://www.businessinsider.com/check-your-trump-account-a-spacex-share
+ -may-be-waiting-2026-12\nhttps://trumpaccounts.gov/news/trump-accounts-rec
+ eive-first-spacex-shares/\nhttps://www.cbsnews.com/news/spacex-shares-depo
+ sited-trump-accounts/\nhttps://x.com/elonmusk/status/2132973758302548014\n
+ https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html\nhttps:/
+ /www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon
+ -musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html\nht
+ tps://x.com/elonmusk/status/2133749787044540649\nhttps://ir.spacex.com/upd
+ ates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-A
+ merican-Children-2026-uB7Rhg_vGQ/\nhttps://content.govdelivery.com/account
+ s/USTREAS/bulletins/4373b9c\nhttps://x.com/elonmusk/status/213505065963640
+ 0221\nhttps://www.cnbc.com/2026/12/21/spacex-trump-accounts.html\nhttps://
+ x.com/elonmusk/status/2137009519335182585\n最後核對：2026-12-28（Asi
+ a/Taipei）
+LAST-MODIFIED:20261228T001500Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-
@@ -1398,9 +1403,9 @@ BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 Starlink 15-19（范登堡，27 顆）
 DTSTART:20270102T173800Z
 DTEND:20270102T213800Z
-DTSTAMP:20261225T001000Z
+DTSTAMP:20261228T001500Z
 UID:starlink-15-19-2026-12@spacex-timeline
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261209T003000Z
@@ -1437,11 +1442,17 @@ DESCRIPTION:Falcon 9 自范登堡 SLC-4E 發射 27 顆 Starlink 衛星（G
  ceX 官網發射清單與任務頁更新窗口為美東 2027-01-02 12:38
  –16:38 ET（UTC 2027-01-02 17:38–21:38，台北 2027-01-03 01:38–05:
  38）；一級助推器仍為第 16 次飛行、降落 OCISLY。前一版
- ：12/30 18:21–22:21 UTC（台北 12/31 02:21–06:21）。\n參考來
+ ：12/30 18:21–22:21 UTC（台北 12/31 02:21–06:21）。\n補充（20
+ 26-12-28 核對）：SpaceX 任務頁窗口不變（美東 2027-01-02 12:3
+ 8–16:38 ET，台北 01-03 01:38–05:38），但一級助推器改為第
+  28 次飛行（曾發射 USSF-62、OneWeb Launch 20、NROL-145、Transpor
+ ter-18、USSF-380 與 22 次 Starlink），仍降落 OCISLY；與 USSF-494
+  對調助推器。Next Spaceflight 亦列 01/02 17:38 UTC。\n參考來
  源：\nhttps://www.spacex.com/launches/sl-15-19\nhttps://ll.thespacedevs.
  com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/\nhttps://www.spac
- ex.com/launches/\n最後核對：2026-12-25（Asia/Taipei）
-LAST-MODIFIED:20261225T001000Z
+ ex.com/launches/\nhttps://nextspaceflight.com/launches/?search=SpaceX\n最
+ 後核對：2026-12-28（Asia/Taipei）
+LAST-MODIFIED:20261228T001500Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1451,9 +1462,9 @@ BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 USSF-494（范登堡 SLC-4E）
 DTSTART:20261230T012000Z
 DTEND:20261230T052000Z
-DTSTAMP:20261225T001000Z
+DTSTAMP:20261228T001500Z
 UID:ussf-494-2026-12@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261219T001500Z
@@ -1471,10 +1482,18 @@ DESCRIPTION:美國太空軍國家安全發射任務 USSF-494，Falcon 9
  （UTC 12/30 01:20–05:20，台北 12/30 09:20–13:20）；任務頁內
  文仍保留原 12/27 文字，惟排程標頭與官網總表均已更新
  為 12/29 20:20 ET。前一版：12/28 01:48–05:48 UTC（台北 12/28 09
- :48–13:48）。\n參考來源：\nhttps://www.spacex.com/launches/ussf49
- 4\nhttps://www.spacex.com/launches/\n最後核對：2026-12-25（Asia/Taip
- ei）
-LAST-MODIFIED:20261225T001000Z
+ :48–13:48）。\n補充（2026-12-28 核對）：SpaceX 任務頁最新
+ 內文確認目標為美西 12-29（週日）17:20 PT 開窗、四小時
+ 窗口（UTC 12/30 01:20–05:20，台北 12/30 09:20–13:20），備份
+ 機會為美西 12-30 17:06 PT（UTC 12/31 01:06，台北 12/31 09:06）
+ 。一級助推器改為第 16 次飛行（曾發射 Sentinel-6B、Twiligh
+ t、NROL-172、Transporter-17、USSF-259、NROL-136、NROL-53 與 8 次 St
+ arlink），仍降落 OCISLY；與 Starlink 15-19 對調助推器。上方
+ 較早的「第 28 次飛行」描述已過時。Next Spaceflight 亦列 1
+ 2/30 01:20 UTC。\n參考來源：\nhttps://www.spacex.com/launches/ussf49
+ 4\nhttps://www.spacex.com/launches/\nhttps://nextspaceflight.com/launches/
+ ?search=SpaceX\n最後核對：2026-12-28（Asia/Taipei）
+LAST-MODIFIED:20261228T001500Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
