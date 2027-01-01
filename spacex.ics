@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
- 年底）會放在估算日期，詳見事件說明。最後核對：2026-
- 12-31（Asia/Taipei）。
+ 年底）會放在估算日期，詳見事件說明。最後核對：2027-
+ 01-01（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -110,13 +110,13 @@ TRANSP:TRANSPARENT
 URL:https://www.nextspaceflight.com/launches/details/7896/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [媒體] Falcon 9 Amazon Leo LF-05（卡納維爾角 SLC-40
+SUMMARY:[SPCX] [官方] Falcon 9 Amazon Leo LF-05（卡納維爾角 SLC-40
  ）
-DTSTART:20270107T234900Z
-DTEND:20270108T004900Z
-DTSTAMP:20261231T002000Z
+DTSTART:20270107T235900Z
+DTEND:20270108T041000Z
+DTSTAMP:20270101T001447Z
 UID:amazon-leo-lf-05-2027-01@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261201T003000Z
@@ -133,17 +133,24 @@ DESCRIPTION:Amazon Leo（原 Project Kuiper）衛星組網任務 LF-05，
  北 01-08 07:49），發射台 SLC-40。SpaceX 官網尚未上架任務頁
  ；日曆時段長度 1 小時僅為佔位，窗口未公布。可信度
  ：預計（追蹤網站，官方未公布）。前一版：2027-01-31 全
- 日（月份估算）。\n參考來源：\nhttps://ll.thespacedevs.com/2.3
- .0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/\nhttps://www.launchphoto
- graphy.com/Launch_Viewing_Guide.html\nhttps://spacenews.com/amazon-buys-10
- -more-falcon-9-launches/\nhttps://www.rocketlaunch.live/launch/amazon-leo-
- lf-05\n最後核對：2026-12-31（Asia/Taipei）
-LAST-MODIFIED:20261231T002000Z
+ 日（月份估算）。\n改期（2027-01-01 核對）：SpaceX 官網發
+ 射清單已公布 LF-05 的正式發射窗口，美東 2027-01-07 18:59
+ –23:10 ET（UTC 01-07 23:59–01-08 04:10，台北 01-08 07:59–12:10
+ ），自卡納維爾角 SLC-40 發射，一級降落海上回收船。Nex
+ t Spaceflight 與 Launch Photography 亦列同一開啟時間。來源標
+ 籤 [媒體] → [官方]。可信度：確定（官方已公布窗口，
+ 仍可能調整）。前一版：UTC 2027-01-07 23:49–01-08 00:49（追
+ 蹤網站時間，結束時間為佔位）。\n參考來源：\nhttps://ll
+ .thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/\nht
+ tps://www.launchphotography.com/Launch_Viewing_Guide.html\nhttps://spacene
+ ws.com/amazon-buys-10-more-falcon-9-launches/\nhttps://www.rocketlaunch.li
+ ve/launch/amazon-leo-lf-05\nhttps://www.spacex.com/launches/\nhttps://api.
+ nextspaceflight.com/launches/\n最後核對：2027-01-01（Asia/Taipei）
+LAST-MODIFIED:20270101T001447Z
 LOCATION:SLC-40\, Cape Canaveral SFS\, Florida
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f3
- 50a2b89ee/
+URL:https://www.spacex.com/launches/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Falcon 9 Amazon Leo LF-06（卡納維爾角 SLC-40
@@ -1134,12 +1141,13 @@ TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/sl-15-19
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 USSF-494（范登堡 SLC-4E）
+SUMMARY:[SPCX] [官方] Falcon 9 USSF-494（范登堡 SLC-4E，追蹤網
+ 站列可能延至台北 1/9）
 DTSTART:20270104T001100Z
 DTEND:20270104T041100Z
-DTSTAMP:20261231T002000Z
+DTSTAMP:20270101T001447Z
 UID:ussf-494-2026-12@spacex-timeline
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261219T001500Z
@@ -1180,27 +1188,39 @@ DESCRIPTION:美國太空軍國家安全發射任務 USSF-494，Falcon 9
  美西 01-04 15:57 PT（UTC 01/04 23:57，台北 01/05 07:57）。一級
  助推器 B1097 第 16 次飛行，降落 OCISLY。RocketLaunch.live 與 N
  SF 論壇亦列 01/04 00:11 UTC。前一版：UTC 12/30 01:28（台北 12/
- 30 09:28）。\n參考來源：\nhttps://www.spacex.com/launches/ussf494\n
- https://www.spacex.com/launches/\nhttps://nextspaceflight.com/launches/?se
- arch=SpaceX\nhttps://spaceflightnow.com/2026/12/29/live-coverage-spacex-fa
- lcon-9-to-launch-data-satellite-for-u-s-space-force/\nhttps://thespace.now
- /launches/vandenberg\nhttps://www.rocketlaunch.live/launch/ussf-494-r-9\nh
- ttps://forum.nasaspaceflight.com/index.php?topic=66737.20\nhttps://www.spa
- cexfrance.com/falcon-9-meteo-report-4-janvier-armee-americaine-avant-starl
- ink/\n最後核對：2026-12-31（Asia/Taipei）
-LAST-MODIFIED:20261231T002000Z
+ 30 09:28）。\n補充來源／來源不一致（2027-01-01 核對）：Sp
+ aceX 官網任務頁與發射清單目前仍列美西 2027-01-03 16:11 PT 
+ 開窗、四小時窗口（UTC 01-04 00:11–04:11，台北 01-04 08:11–
+ 12:11），備份為美西 01-04 15:57 PT。Next Spaceflight、T-ZERO 等
+ 追蹤網站則列 UTC 2027-01-08 23:02–01-09 03:02（美西 01-08 15:02
+  PT，台北 01-09 07:02–11:02）；NotamUpdates 於 2026-12-31 14:48 UT
+ C 回報新增范登堡限制，時間為 UTC 01-08 23:02–01-09 03:45。
+ 火箭運營方尚未在官網確認延期，日曆暫保留官方時間
+ ，標題與狀態改為提示可能延期。可信度：預計（官方
+ 與追蹤資料不一致，發射可能延後）。\n參考來源：\nhttp
+ s://www.spacex.com/launches/ussf494\nhttps://www.spacex.com/launches/\nhtt
+ ps://nextspaceflight.com/launches/?search=SpaceX\nhttps://spaceflightnow.c
+ om/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u
+ -s-space-force/\nhttps://thespace.now/launches/vandenberg\nhttps://www.roc
+ ketlaunch.live/launch/ussf-494-r-9\nhttps://forum.nasaspaceflight.com/inde
+ x.php?topic=66737.20\nhttps://www.spacexfrance.com/falcon-9-meteo-report-4
+ -janvier-armee-americaine-avant-starlink/\nhttps://nextspaceflight.com/lau
+ nches/details/8340/\nhttps://t-0.space/providers/spacex/launch-schedule/\n
+ https://x.com/NotamUpdates/status/2138648418226737409\n最後核對：2027
+ -01-01（Asia/Taipei）
+LAST-MODIFIED:20270101T001447Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/ussf494
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [官方] Falcon 9 NROL-159（范登堡 SLC-4E）
 DTSTART:20270112T182000Z
-DTEND:20270112T192000Z
-DTSTAMP:20261231T002000Z
+DTEND:20270112T185000Z
+DTSTAMP:20270101T001447Z
 UID:nrol-159-2027-01@spacex-timeline
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261230T001500Z
@@ -1215,25 +1235,33 @@ DESCRIPTION:美國國家偵察局（NRO）任務 NROL-159，Falcon 9 自
  單已列 NROL-159：2027-01-12、Falcon 9、SLC-4E、降落 Landing Zone
  （陸地回收）；RocketLaunch.live 列 UTC 01/12 18:20（台北 01/13 
  02:20），一級 B1088。日期不變，來源標籤 [媒體] → [官方
- ]（官方只列日期，時刻仍來自追蹤網站）。\n參考來源
- ：\nhttps://t-0.space/providers/spacex/launch-schedule/\nhttps://thespace
- .now/launches/vandenberg\nhttps://seekinginsight.space/en/launches/month/2
- 027-01\nhttps://www.spacex.com/launches/\nhttps://www.rocketlaunch.live/la
- unch/nrol-159\n最後核對：2026-12-31（Asia/Taipei）
-LAST-MODIFIED:20261231T002000Z
+ ]（官方只列日期，時刻仍來自追蹤網站）。\n窗口更新
+ （2027-01-01 核對）：SpaceX 官網任務頁公布正式窗口為 30 
+ 分鐘，美東 2027-01-12 13:20–13:50 ET（美西 10:20 PT 開窗；UTC
+  01-12 18:20–18:50，台北 01-13 02:20–02:50）。開始時間不變
+ ，日曆結束時間由原本估算的 1 小時改為官方窗口結束
+ 。備份機會為美西 01-13 10:06 PT（台北 01-14 02:06）。一級
+ 助推器第 20 次飛行，返回范登堡 LZ-4。可信度：確定（
+ 官方已公布窗口，仍可能調整）。前一版：UTC 2027-01-12 18
+ :20–19:20。\n參考來源：\nhttps://t-0.space/providers/spacex/launch
+ -schedule/\nhttps://thespace.now/launches/vandenberg\nhttps://seekinginsig
+ ht.space/en/launches/month/2027-01\nhttps://www.spacex.com/launches/\nhttp
+ s://www.rocketlaunch.live/launch/nrol-159\nhttps://www.spacex.com/launches
+ /nrol159\n最後核對：2027-01-01（Asia/Taipei）
+LAST-MODIFIED:20270101T001447Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://t-0.space/providers/spacex/launch-schedule/
+URL:https://www.spacex.com/launches/nrol159
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SPCX] [媒體] Falcon 9 美國太空軍 "R-10"（Starshield，范
  登堡 SLC-4E）
 DTSTART:20270110T024500Z
 DTEND:20270110T034500Z
-DTSTAMP:20261231T002000Z
+DTSTAMP:20270101T001447Z
 UID:ussf-r-10-2027-01@spacex-timeline
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261231T002000Z
@@ -1243,10 +1271,17 @@ DESCRIPTION:美國太空軍任務「R-10」，Falcon 9 自范登堡 SLC-4E
  31 首次列入）：RocketLaunch.live 列 UTC 2027-01-10 02:45（美西 0
  1-09 18:45 PT，台北 01-10 10:45）。SpaceX 官網尚未上架任務頁
  ；日曆時段長度 1 小時僅為佔位。\n可信度：預計（追蹤
- 網站，官方未公布）。\n參考來源：\nhttps://www.rocketlaunch.
- live/launch/ussf-r-10\nhttps://www.rocketlaunch.live/?filter=spacex\n最
- 後核對：2026-12-31（Asia/Taipei）
-LAST-MODIFIED:20261231T002000Z
+ 網站，官方未公布）。\n補充來源／來源不一致（2027-01-0
+ 1 核對）：RocketLaunch.live、T-ZERO、thespace.now 仍列 UTC 2027-01
+ -10 02:45（台北 01-10 10:45），狀態待確認。Next Spaceflight 另
+ 列 UTC 2027-01-12 02:18（台北 01-12 10:18）。多數來源一致，
+ 日曆暫維持 01-10；SpaceX 官網尚未公布此任務。可信度：
+ 預計（追蹤網站時間不一致，官方未公布）。\n參考來源
+ ：\nhttps://www.rocketlaunch.live/launch/ussf-r-10\nhttps://www.rocketlau
+ nch.live/?filter=spacex\nhttps://t-0.space/providers/spacex/launch-schedul
+ e/\nhttps://thespace.now/launches/vandenberg\nhttps://api.nextspaceflight.
+ com/launches/\n最後核對：2027-01-01（Asia/Taipei）
+LAST-MODIFIED:20270101T001447Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
