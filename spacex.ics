@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALDESC:SpaceX 近期發射與中長期計畫時間表。標籤：[
  官方]／[Elon X]／[媒體]／[媒體/傳聞]。模糊目標（季度、
  年底）會放在估算日期，詳見事件說明。最後核對：2027-
- 01-01（Asia/Taipei）。
+ 01-02（Asia/Taipei）。
 X-WR-CALNAME:SpaceX 時間表
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -1141,13 +1141,12 @@ TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/sl-15-19
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SPCX] [官方] Falcon 9 USSF-494（范登堡 SLC-4E，追蹤網
- 站列可能延至台北 1/9）
-DTSTART:20270104T001100Z
-DTEND:20270104T041100Z
-DTSTAMP:20270101T001447Z
+SUMMARY:[SPCX] [官方] Falcon 9 USSF-494（范登堡 SLC-4E）
+DTSTART:20270108T230200Z
+DTEND:20270109T030200Z
+DTSTAMP:20270102T001000Z
 UID:ussf-494-2026-12@spacex-timeline
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:SpaceX,時間表
 CLASS:PUBLIC
 CREATED:20261219T001500Z
@@ -1197,20 +1196,29 @@ DESCRIPTION:美國太空軍國家安全發射任務 USSF-494，Falcon 9
  C 回報新增范登堡限制，時間為 UTC 01-08 23:02–01-09 03:45。
  火箭運營方尚未在官網確認延期，日曆暫保留官方時間
  ，標題與狀態改為提示可能延期。可信度：預計（官方
- 與追蹤資料不一致，發射可能延後）。\n參考來源：\nhttp
- s://www.spacex.com/launches/ussf494\nhttps://www.spacex.com/launches/\nhtt
- ps://nextspaceflight.com/launches/?search=SpaceX\nhttps://spaceflightnow.c
- om/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u
- -s-space-force/\nhttps://thespace.now/launches/vandenberg\nhttps://www.roc
- ketlaunch.live/launch/ussf-494-r-9\nhttps://forum.nasaspaceflight.com/inde
- x.php?topic=66737.20\nhttps://www.spacexfrance.com/falcon-9-meteo-report-4
- -janvier-armee-americaine-avant-starlink/\nhttps://nextspaceflight.com/lau
- nches/details/8340/\nhttps://t-0.space/providers/spacex/launch-schedule/\n
- https://x.com/NotamUpdates/status/2138648418226737409\n最後核對：2027
- -01-01（Asia/Taipei）
-LAST-MODIFIED:20270101T001447Z
+ 與追蹤資料不一致，發射可能延後）。\n改期（2027-01-02 
+ 核對）：SpaceX 官網 USSF-494 任務頁已正式改為美西 2027-01-
+ 08（週五）15:02 PT 開窗、四小時窗口（UTC 01-08 23:02–01-09 
+ 03:02，台北 01-09 07:02–11:02）；備份機會為美西 01-09 14:48 
+ PT（UTC 01-09 22:48，台北 01-10 06:48）。一級助推器第 16 次
+ 飛行，降落 OCISLY。與先前追蹤網站與 NOTAM 所列時間一致
+ （spacexfrance 01-01 一月排程亦列 01-08 15:02 PT）。標題不再
+ 標示「可能延至台北 1/9」。可信度：確定（官方已公布
+ 窗口，仍可能調整）。前一版：UTC 2027-01-04 00:11–04:11（
+ 台北 01-04 08:11–12:11）。\n參考來源：\nhttps://www.spacex.com/
+ launches/ussf494\nhttps://www.spacex.com/launches/\nhttps://nextspacefligh
+ t.com/launches/?search=SpaceX\nhttps://spaceflightnow.com/2026/12/29/live-
+ coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/\nht
+ tps://thespace.now/launches/vandenberg\nhttps://www.rocketlaunch.live/laun
+ ch/ussf-494-r-9\nhttps://forum.nasaspaceflight.com/index.php?topic=66737.2
+ 0\nhttps://www.spacexfrance.com/falcon-9-meteo-report-4-janvier-armee-amer
+ icaine-avant-starlink/\nhttps://nextspaceflight.com/launches/details/8340/
+ \nhttps://t-0.space/providers/spacex/launch-schedule/\nhttps://x.com/Notam
+ Updates/status/2138648418226737409\nhttps://www.spacexfrance.com/lancement
+ s-spacex-janvier/\n最後核對：2027-01-02（Asia/Taipei）
+LAST-MODIFIED:20270102T001000Z
 LOCATION:SLC-4E\, Vandenberg SFB\, California
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.spacex.com/launches/ussf494
 END:VEVENT
